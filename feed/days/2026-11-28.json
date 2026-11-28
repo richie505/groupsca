@@ -1,7 +1,7 @@
 {
  "version": 1,
  "date": "2026-11-28",
- "updated": "2026-11-28T20:44:08.620Z",
+ "updated": "2026-11-28T23:10:27.048Z",
  "sources": [
   {
    "id": "pib",
@@ -36,14 +36,14 @@
   {
    "id": "ie-india",
    "name": "Indian Express — India",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "ie-explained",
    "name": "Indian Express — Explained",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "toi-india",
@@ -54,7 +54,7 @@
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 46,
+   "found": 45,
    "error": null
   },
   {
@@ -96,8 +96,8 @@
   {
    "id": "ie-economy",
    "name": "Indian Express — Economy",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "mint-news",
@@ -174,20 +174,20 @@
   {
    "id": "sakshi",
    "name": "Sakshi",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 10,
+   "error": null
   },
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 98,
+   "found": 102,
    "error": null
   },
   {
    "id": "ie-hyderabad",
    "name": "Indian Express — Hyderabad",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "hindu-telangana",
@@ -662,6 +662,79 @@
    }
   },
   {
+   "id": "181b83e362de",
+   "date": "2026-11-28",
+   "pubDate": "2026-11-29",
+   "time": "03:37",
+   "title": "Bill leaves job of delimiting PoK seats in J&K assembly to Election Commission",
+   "summary": "The Cabinet has approved the Delimitation (Second) Bill, 2026, set for introduction in the Lok Sabha shortly. This legislation forms a delimitation commission that appoints a retired Supreme Court judge to oversee seat allocations.",
+   "facts": [
+    {
+     "angle": "Cabinet decision",
+     "text": "The Cabinet has approved the Delimitation (Second) Bill, 2026, set for introduction in the Lok Sabha shortly."
+    }
+   ],
+   "source": "Times of India — India",
+   "sourceId": "toi-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [
+    "Times of India — Top stories"
+   ],
+   "url": "https://timesofindia.indiatimes.com/india/bill-leaves-job-of-delimiting-pok-seats-in-jk-assembly-to-election-commission/articleshow/136256026.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    },
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M1B-U8",
+     "exam": "G2",
+     "label": "Distribution of Legislative and Executive Powers; Union-State Legislative, Administrative and Financial Relations; Constitutional Bodies; Human Rights Commission; RTI; Lokpal and Lok Ayukta"
+    }
+   ],
+   "topics": [
+    "Supreme Court and judicial review"
+   ],
+   "angles": [
+    "Bill",
+    "Election Commission",
+    "Supreme court",
+    "Allocation"
+   ],
+   "score": 73,
+   "band": "high",
+   "why": {
+    "syllabus": 26,
+    "angles": 20,
+    "ap": 0,
+    "importance": 12,
+    "reuse": 15
+   }
+  },
+  {
    "id": "b752b102c82a",
    "date": "2026-11-28",
    "pubDate": "2026-11-28",
@@ -1057,6 +1130,70 @@
     "angles": 15,
     "ap": 0,
     "importance": 15,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "8f9b378aedeb",
+   "date": "2026-11-28",
+   "pubDate": "2026-11-29",
+   "time": "04:28",
+   "title": "Upper hand for Lower House, Lok Sabha-Rajya Sabha balance to get skewed",
+   "summary": "The proposed Constitution amendment bill seeks to boost the Lok Sabha's size by 50 percent, leading to a larger Council of Ministers. This shift could alter the dynamics between the Lok Sabha and Rajya Sabha, as an expanded Lok Sabha may hinder the latter's legislative influence. The new Parliament building will support this increase in numbers post-delimitation, potentially elevating the minister count to 127.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "The proposed Constitution amendment bill seeks to boost the Lok Sabha's size by 50 percent, leading to a larger Council of Ministers."
+    }
+   ],
+   "source": "Times of India — India",
+   "sourceId": "toi-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/india/upper-hand-for-lower-house-lok-sabha-rajya-sabha-balance-to-get-skewed/articleshow/136257361.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill",
+    "Post",
+    "Constitution",
+    "Amendment"
+   ],
+   "score": 67,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 8,
     "reuse": 15
    }
   },
@@ -1885,6 +2022,130 @@
    }
   },
   {
+   "id": "e972f2debc1d",
+   "date": "2026-11-28",
+   "pubDate": "2026-11-29",
+   "time": "04:27",
+   "title": "పోలవరం ప్రాజెక్టు భద్రతపై ఎన్‌డీఎస్‌ఏ పరిశీలన",
+   "summary": "",
+   "facts": [],
+   "source": "Eenadu — Andhra Pradesh",
+   "sourceId": "eenadu-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/general/1799/126217298",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G1-C5",
+     "exam": "G1",
+     "label": "Andhra Pradesh Economy after Bifurcation (2014) and the A.P. Reorganisation Act, 2014 - Economic Issues, Central Assistance, Special Status and the Controversy"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 59,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 15
+   },
+   "lang": "te"
+  },
+  {
+   "id": "13289ab70a48",
+   "date": "2026-11-28",
+   "pubDate": "2026-11-29",
+   "time": "04:04",
+   "title": "Denmark explores defence cooperation with India",
+   "summary": "India and Denmark have adopted a Joint Action Plan for the years 2027-31 to strengthen their bilateral cooperation. The two nations discussed enhancing collaboration in various sectors, including defence and renewable energy. They recognized the importance of cooperation in emerging technologies, maritime affairs, and health.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "India and Denmark have adopted a Joint Action Plan for the years 2027-31 to strengthen their bilateral cooperation."
+    },
+    {
+     "angle": "Figures",
+     "text": "The two nations discussed enhancing collaboration in various sectors, including defence and renewable energy."
+    },
+    {
+     "angle": "Figures",
+     "text": "They recognized the importance of cooperation in emerging technologies, maritime affairs, and health."
+    }
+   ],
+   "source": "Times of India — Top stories",
+   "sourceId": "toi-top",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/defence/news/denmark-explores-defence-cooperation-with-india/articleshow/136257291.cms",
+   "bucket": "international",
+   "scope": "international",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Science, Tech & Environment",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    },
+    {
+     "code": "G1-F21",
+     "exam": "G1",
+     "label": "Energy Requirement and Efficiency - India's Energy Needs and Deficit, Energy Resources and Dependence, Energy Policy, Government Policies and Programmes, Solar, Wind and Nuclear Energy"
+    },
+    {
+     "code": "G2-M2B-U2",
+     "exam": "G2",
+     "label": "Energy Management - Installed Capacities and Demand, National Energy Policy, National Policy on Biofuels, Bharat Stage Norms, Non-Renewable and Renewable Energy, New Initiatives in the Renewable Sector"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Years",
+    "UN",
+    "Health"
+   ],
+   "score": 58,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 15,
+    "ap": 0,
+    "importance": 4,
+    "reuse": 15
+   }
+  },
+  {
    "id": "cd13ae3a0bdb",
    "date": "2026-11-28",
    "pubDate": "2026-11-28",
@@ -2329,6 +2590,66 @@
    }
   },
   {
+   "id": "43568693ecb2",
+   "date": "2026-11-28",
+   "pubDate": "2026-11-29",
+   "time": "03:28",
+   "title": "Rahul calls Delimitation Bill a blank cheque to PM Modi to destroy democracy, loot nation",
+   "summary": "Rahul Gandhi accused the BJP of attempting to manipulate the electoral landscape by increasing Lok Sabha seats. He argued that this proposed change favors the BJP and undermines democratic processes. Gandhi expressed concerns that the delimitation process would consolidate power and silence minorities. The opposition allies discussed the implications of this potential amendment in their recent meeting.",
+   "facts": [],
+   "source": "Times of India — India",
+   "sourceId": "toi-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [
+    "Times of India — Top stories"
+   ],
+   "url": "https://timesofindia.indiatimes.com/india/rahul-calls-delimitation-bill-a-blank-cheque-to-pm-modi-to-destroy-democracy-loot-nation/articleshow/136255274.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "History & Culture"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill",
+    "Amendment"
+   ],
+   "score": 55,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
    "id": "6759e8bb01ad",
    "date": "2026-11-28",
    "pubDate": "2026-11-28",
@@ -2617,6 +2938,71 @@
     "angles": 10,
     "ap": 0,
     "importance": 3,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "e3b1809a9d99",
+   "date": "2026-11-28",
+   "pubDate": "2026-11-28",
+   "time": "06:00",
+   "title": "Gerrymandering to caste census: The unresolved questions in Centre’s fresh delimitation push",
+   "summary": "",
+   "facts": [],
+   "source": "Indian Express — Explained",
+   "sourceId": "ie-explained",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://indianexpress.com/article/explained/explained-politics/delimitation-bill-opposition-concerns-gerrymandering-caste-census-parliament-10981694/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography",
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C2",
+     "exam": "G1",
+     "label": "National Income and its Concepts; India's National Accounts; Demographic Issues; Poverty and Inequalities; Occupational Structure and Unemployment; Employment and Poverty Eradication Schemes; Rural and Urban Development"
+    },
+    {
+     "code": "G1-D3",
+     "exam": "G1",
+     "label": "Social Geography of the World, India and Andhra Pradesh - Distribution, Density, Growth, Sex Ratio, Literacy, Occupational Structure, SC/ST Population, Rural-Urban Components, Racial/Tribal/Religious/Linguistic Groups, Urbanisation, Migration and Metropolitan Regions"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Caste",
+    "Gerrymandering",
+    "Census"
+   ],
+   "score": 54,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 15,
+    "ap": 0,
+    "importance": 0,
     "reuse": 15
    }
   },
@@ -3099,6 +3485,70 @@
    }
   },
   {
+   "id": "2d94b6891b68",
+   "date": "2026-11-28",
+   "pubDate": "2026-11-28",
+   "time": "17:43",
+   "title": "Sivok-Rangpo railway project: Sikkim moves closer to first-ever rail connectivity as excavation of 14 tunnels completed",
+   "summary": "",
+   "facts": [
+    {
+     "angle": "Firsts / records",
+     "text": "Sivok-Rangpo railway project: Sikkim moves closer to first-ever rail connectivity as excavation of 14 tunnels completed"
+    }
+   ],
+   "source": "Indian Express — India",
+   "sourceId": "ie-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://indianexpress.com/article/india/sivok-rangpo-railway-project-14-tunnels-excavation-completed-10982552/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "History & Culture",
+   "subjects": [
+    "History & Culture",
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G1-A1",
+     "exam": "G1",
+     "label": "Indus Valley Civilization, Vedic Age, Mahajanapadas, Jainism & Buddhism, Magadha, Mauryas, Foreign Invasions, Kushanas, Satavahanas, Sangam Age, Sungas, Gupta Empire"
+    },
+    {
+     "code": "G1-D4",
+     "exam": "G1",
+     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
+    },
+    {
+     "code": "G2-S1",
+     "exam": "G2",
+     "label": "Screening S1. Indian History"
+    }
+   ],
+   "topics": [
+    "Railways and multimodal transport"
+   ],
+   "angles": [
+    "Excavation"
+   ],
+   "score": 50,
+   "band": "medium",
+   "why": {
+    "syllabus": 30,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
    "id": "488ca9be671f",
    "date": "2026-11-28",
    "pubDate": "2026-11-28",
@@ -3369,6 +3819,58 @@
     "angles": 0,
     "ap": 0,
     "importance": 4,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "ffb5f4441ce5",
+   "date": "2026-11-28",
+   "pubDate": "2026-11-28",
+   "time": "07:30",
+   "title": "India’s LNG imports could hit 8-month low in November: Why are shipments down?",
+   "summary": "",
+   "facts": [],
+   "source": "Indian Express — Explained",
+   "sourceId": "ie-explained",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://indianexpress.com/article/explained/explained-economics/indias-lng-imports-could-hit-8-month-low-in-november-why-are-shipments-down-10981116/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Import",
+    "Imports"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
     "reuse": 15
    }
   },
@@ -4167,6 +4669,52 @@
    "digest": true
   },
   {
+   "id": "471b9d12c9cc",
+   "date": "2026-11-28",
+   "pubDate": "2026-11-29",
+   "time": "04:26",
+   "title": "ఫీజు కోసం ఒరిజినల్‌ సర్టిఫికెట్లు ఉంచుకోవడమా?: హైకోర్టు",
+   "summary": "",
+   "facts": [],
+   "source": "Eenadu — Andhra Pradesh",
+   "sourceId": "eenadu-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/general/1799/126217269",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "High court"
+   ],
+   "score": 46,
+   "band": "medium",
+   "why": {
+    "syllabus": 12,
+    "angles": 5,
+    "ap": 20,
+    "importance": 4,
+    "reuse": 5
+   },
+   "lang": "te"
+  },
+  {
    "id": "528f8e8b02e1",
    "date": "2026-11-28",
    "pubDate": "2026-11-28",
@@ -4262,403 +4810,6 @@
    "why": {
     "syllabus": 24,
     "angles": 10,
-    "ap": 0,
-    "importance": 6,
-    "reuse": 5
-   }
-  },
-  {
-   "id": "ce07d36761cc",
-   "date": "2026-11-28",
-   "pubDate": "2026-11-28",
-   "time": "20:37",
-   "title": "Karnataka Chief Minister to meet his Keralam, Telangana counterparts in Delhi to discuss delimitation, women’s reservation",
-   "summary": "",
-   "facts": [],
-   "source": "The Hindu — National",
-   "sourceId": "hindu-national",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-to-meet-his-keralam-telangana-counterparts-in-delhi-to-discuss-delimitation-womens-reservation/article71754335.ece",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR"
-   ],
-   "units": [
-    {
-     "code": "G1-B5",
-     "exam": "G1",
-     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
-    },
-    {
-     "code": "G2-S3",
-     "exam": "G2",
-     "label": "Screening S3. Indian Society"
-    },
-    {
-     "code": "G2-M1B-U9",
-     "exam": "G2",
-     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
-    }
-   ],
-   "topics": [
-    "Reservation and social justice"
-   ],
-   "angles": [],
-   "score": 45,
-   "band": "medium",
-   "why": {
-    "syllabus": 30,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "8f037e0233af",
-   "date": "2026-11-28",
-   "pubDate": "2026-11-28",
-   "time": "12:45",
-   "title": "Namibia moved 575 animals from drought-hit Etosha to restore wildlife populations",
-   "summary": "",
-   "facts": [],
-   "source": "Times of India — Science",
-   "sourceId": "toi-science",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://timesofindia.indiatimes.com/science/wildlife/namibia-moves-575-wild-animals-from-drought-hit-etosha-national-park-to-conservancies-aiming-to-restore-wildlife-populations-and-give-lions-more-prey/articleshow/136131863.cms",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Geography",
-   "subjects": [
-    "Geography",
-    "Science, Tech & Environment"
-   ],
-   "units": [
-    {
-     "code": "G1-D2",
-     "exam": "G1",
-     "label": "Physical Geography of the World, India and Andhra Pradesh - Physical Divisions, Earthquakes, Landslides, Drainage, Climate and Monsoon, Vegetation, Parks and Sanctuaries, Soils, Rocks and Minerals"
-    },
-    {
-     "code": "G1-F22",
-     "exam": "G1",
-     "label": "Environmental Science - Issues and Concerns, Legal Aspects and Treaties, Biodiversity, Climate Change, Forest and Wildlife, Pollution, Disaster Management, Biotechnology and Nanotechnology, Genetic Engineering, Health and Environment"
-    },
-    {
-     "code": "G2-S2",
-     "exam": "G2",
-     "label": "Screening S2. Geography"
-    },
-    {
-     "code": "G2-M2B-U3",
-     "exam": "G2",
-     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
-    }
-   ],
-   "topics": [
-    "Wildlife and forest governance"
-   ],
-   "angles": [],
-   "score": 45,
-   "band": "medium",
-   "why": {
-    "syllabus": 30,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "0c26871a99e0",
-   "date": "2026-11-28",
-   "pubDate": "2026-11-28",
-   "title": "Wildlife Monitoring Technologies and Research Methods",
-   "summary": "Wildlife monitoring combines field observations, biological sampling and technology to measure species presence, abundance, movement and habitat change.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/wildlife-monitoring-technologies-and-research-methods/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Science, Tech & Environment",
-   "subjects": [
-    "Science, Tech & Environment"
-   ],
-   "units": [
-    {
-     "code": "G1-F22",
-     "exam": "G1",
-     "label": "Environmental Science - Issues and Concerns, Legal Aspects and Treaties, Biodiversity, Climate Change, Forest and Wildlife, Pollution, Disaster Management, Biotechnology and Nanotechnology, Genetic Engineering, Health and Environment"
-    },
-    {
-     "code": "G2-M2B-U3",
-     "exam": "G2",
-     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
-    }
-   ],
-   "topics": [
-    "Wildlife and forest governance"
-   ],
-   "angles": [],
-   "score": 45,
-   "band": "medium",
-   "why": {
-    "syllabus": 30,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 15
-   },
-   "digest": true
-  },
-  {
-   "id": "c1a35b58e2e4",
-   "date": "2026-11-28",
-   "pubDate": "2026-11-28",
-   "time": "17:31",
-   "title": "543 to 816: Govt reveals what India’s redrawn electoral map could look like after delimitation",
-   "summary": "Union minister of state (MoS) for Parliamentary Affairs, Arjun Ram Meghwal, shared a map of the redrawn Lok Sabha on Saturday.",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "Union minister of state (MoS) for Parliamentary Affairs, Arjun Ram Meghwal, shared a map of the redrawn Lok Sabha on Saturday."
-    }
-   ],
-   "source": "Hindustan Times — India",
-   "sourceId": "ht-india",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.hindustantimes.com/india-news/543-to-816-govt-reveals-what-india-s-redrawn-electoral-map-could-look-like-post-delimitation-lok-sabha-101795863657172.html",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR"
-   ],
-   "units": [
-    {
-     "code": "G1-B2",
-     "exam": "G1",
-     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
-    },
-    {
-     "code": "G2-M1B-U7",
-     "exam": "G2",
-     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
-    },
-    {
-     "code": "G2-M1B-U9",
-     "exam": "G2",
-     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Union Minister"
-   ],
-   "score": 44,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "a35634879c56",
-   "date": "2026-11-28",
-   "pubDate": "2026-11-28",
-   "title": "Bagadtoli becomes first village to complete 100% self-enumeration for Census 2027",
-   "summary": "Bagadtoli, a village on the Jhulaghat road in Pithoragarh district, completed self-enumeration for all 78 residents in its 18 households.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/bagadtoli-becomes-first-village-to-complete-100-self-enumeration-for-census-2027/",
-   "bucket": "dynamic",
-   "scope": "dynamic",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Geography",
-   "subjects": [
-    "Geography",
-    "Economy"
-   ],
-   "units": [
-    {
-     "code": "G1-C2",
-     "exam": "G1",
-     "label": "National Income and its Concepts; India's National Accounts; Demographic Issues; Poverty and Inequalities; Occupational Structure and Unemployment; Employment and Poverty Eradication Schemes; Rural and Urban Development"
-    },
-    {
-     "code": "G1-D3",
-     "exam": "G1",
-     "label": "Social Geography of the World, India and Andhra Pradesh - Distribution, Density, Growth, Sex Ratio, Literacy, Occupational Structure, SC/ST Population, Rural-Urban Components, Racial/Tribal/Religious/Linguistic Groups, Urbanisation, Migration and Metropolitan Regions"
-    },
-    {
-     "code": "G2-S2",
-     "exam": "G2",
-     "label": "Screening S2. Geography"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Census"
-   ],
-   "score": 44,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 15
-   },
-   "digest": true
-  },
-  {
-   "id": "3c0716c78d5d",
-   "date": "2026-11-28",
-   "pubDate": "2026-11-28",
-   "title": "Beyond Connectivity: Four Army Aircraft Land on Gujarat Highway",
-   "summary": "On November 26, 2026, Union Road Transport and Highways Minister Nitin Gadkari announced that four Indian Army microlight aircraft had landed and taken off from the Amrit",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/beyond-connectivity-four-army-aircraft-land-on-gujarat-highway/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Geography",
-   "subjects": [
-    "Geography",
-    "Science, Tech & Environment"
-   ],
-   "units": [
-    {
-     "code": "G1-D4",
-     "exam": "G1",
-     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
-    },
-    {
-     "code": "G2-S2",
-     "exam": "G2",
-     "label": "Screening S2. Geography"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Highways"
-   ],
-   "score": 44,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 15
-   },
-   "digest": true
-  },
-  {
-   "id": "84e23dc1b710",
-   "date": "2026-11-28",
-   "pubDate": "2026-11-28",
-   "time": "12:56",
-   "title": "Constitution Amendment Bill: April to November what changed",
-   "summary": "The revised Constitution amendment Bill closes legal loopholes, extends the population freeze to 2051 and narrows Parliament’s discretion on delimitation",
-   "facts": [],
-   "source": "The Hindu — National",
-   "sourceId": "hindu-national",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.thehindu.com/news/national/constitution-amendment-bill-april-to-november-what-changed/article71753750.ece",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR"
-   ],
-   "units": [
-    {
-     "code": "G1-B2",
-     "exam": "G1",
-     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
-    },
-    {
-     "code": "G2-M1B-U7",
-     "exam": "G2",
-     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
-    },
-    {
-     "code": "G2-M1B-U9",
-     "exam": "G2",
-     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Bill",
-    "Constitution",
-    "Amendment"
-   ],
-   "score": 44,
-   "band": "medium",
-   "why": {
-    "syllabus": 18,
-    "angles": 15,
     "ap": 0,
     "importance": 6,
     "reuse": 5
