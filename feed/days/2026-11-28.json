@@ -1,12 +1,12 @@
 {
  "version": 1,
  "date": "2026-11-28",
- "updated": "2026-11-28T23:10:27.048Z",
+ "updated": "2026-11-29T08:13:48.845Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 1302,
+   "found": 1309,
    "error": null
   },
   {
@@ -24,7 +24,7 @@
   {
    "id": "air",
    "name": "AIR News",
-   "found": 46,
+   "found": 44,
    "error": null
   },
   {
@@ -36,14 +36,14 @@
   {
    "id": "ie-india",
    "name": "Indian Express — India",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "ie-explained",
    "name": "Indian Express — Explained",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "toi-india",
@@ -54,7 +54,7 @@
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 45,
+   "found": 47,
    "error": null
   },
   {
@@ -96,8 +96,8 @@
   {
    "id": "ie-economy",
    "name": "Indian Express — Economy",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "mint-news",
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 10,
+   "found": 11,
    "error": null
   },
   {
@@ -168,26 +168,26 @@
   {
    "id": "hans-ap",
    "name": "The Hans India — Andhra Pradesh",
-   "found": 48,
+   "found": 53,
    "error": null
   },
   {
    "id": "sakshi",
    "name": "Sakshi",
-   "found": 10,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 102,
+   "found": 147,
    "error": null
   },
   {
    "id": "ie-hyderabad",
    "name": "Indian Express — Hyderabad",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "hindu-telangana",
@@ -498,6 +498,68 @@
    }
   },
   {
+   "id": "0164f586ffe0",
+   "date": "2026-11-28",
+   "pubDate": "2026-11-29",
+   "time": "05:14",
+   "title": "Chambers welcomes MSME and investment protection reforms",
+   "summary": "AP Chambers president Potluri Bhaskara Rao welcomes the Andhra Pradesh cabinet's approval of the AP MSME Right to Business Bill 2026 and the Investment Protection Bill, praising CM Chandrababu Naidu's push for ease of doing business.",
+   "facts": [
+    {
+     "angle": "Cabinet decision",
+     "text": "AP Chambers president Potluri Bhaskara Rao welcomes the Andhra Pradesh cabinet's approval of the AP MSME Right to Business Bill 2026 and the Investment Protection Bill, praising CM Chandrababu Naidu's push for ease of doing business."
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/vijayawada/chambers-welcomes-msme-and-investment-protection-reforms-1146748",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    },
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U5",
+     "exam": "G2",
+     "label": "Agriculture and Allied, Industrial and Services Sectors of Andhra Pradesh - Production Trends, Cropping Pattern, Rural Credit, Agricultural Marketing, Schemes, Industry Policy and Incentives, MSMEs, Industrial Corridors, IT and Electronics"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill"
+   ],
+   "score": 76,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 20,
+    "importance": 12,
+    "reuse": 15
+   }
+  },
+  {
    "id": "97213147f23b",
    "date": "2026-11-28",
    "pubDate": "2026-11-28",
@@ -804,6 +866,64 @@
     "angles": 20,
     "ap": 0,
     "importance": 8,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "b147780766f4",
+   "date": "2026-11-28",
+   "pubDate": "2026-11-29",
+   "time": "05:19",
+   "title": "Telugu MPs urged to oppose Delimitation Bill",
+   "summary": "APCC vice-president Shivaji alleges that Centre is using women’s reservation to push delimitation",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/vijayawada/telugu-mps-urged-to-oppose-delimitation-bill-1146752",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    },
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Bill"
+   ],
+   "score": 72,
+   "band": "high",
+   "why": {
+    "syllabus": 26,
+    "angles": 5,
+    "ap": 20,
+    "importance": 6,
     "reuse": 15
    }
   },
@@ -1440,6 +1560,71 @@
     "ap": 20,
     "importance": 15,
     "reuse": 5
+   }
+  },
+  {
+   "id": "8ad034fc2db6",
+   "date": "2026-11-28",
+   "pubDate": "2026-11-29",
+   "time": "05:08",
+   "title": "Drought And Cyclones: CM Naidu orders speedy input subsidy to farmers",
+   "summary": "Directs officials to quickly disburse input subsidies and crop insurance payouts to drought- and cyclone-affected farmers, with funds credited straight to their bank accounts Rs 2,459 cr from State Disaster Response Fund earmarked: Rs 1,721 cr for El Niño drought losses, Rs 602 cr for Cyclone Arnab, Rs 97 cr for Cyclone Murasu",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Directs officials to quickly disburse input subsidies and crop insurance payouts to drought- and cyclone-affected farmers, with funds credited straight to their bank accounts Rs 2,459 cr from State Disaster Response Fund earmarked: Rs 1,721 cr for El Niño drought losses, Rs 602 cr for Cyclone Arn…"
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/amaravati/drought-and-cyclones-cm-naidu-orders-speedy-input-subsidy-to-farmers-1146740",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    },
+    {
+     "code": "G1-D1",
+     "exam": "G1",
+     "label": "General Geography - Earth in the Solar System, Motions, Time, Seasons, Interior of the Earth, Landforms, Atmosphere, Climate, Oceans, Hydrological Disasters, Marine and Continental Resources"
+    },
+    {
+     "code": "G1-D2",
+     "exam": "G1",
+     "label": "Physical Geography of the World, India and Andhra Pradesh - Physical Divisions, Earthquakes, Landslides, Drainage, Climate and Monsoon, Vegetation, Parks and Sanctuaries, Soils, Rocks and Minerals"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 63,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 0,
+    "ap": 20,
+    "importance": 4,
+    "reuse": 15
    }
   },
   {
@@ -2539,6 +2724,65 @@
    }
   },
   {
+   "id": "573971b3fb4c",
+   "date": "2026-11-28",
+   "pubDate": "2026-11-29",
+   "time": "03:06",
+   "title": "How delimitation Bill will hand NDA a potent weapon in run-up to state polls",
+   "summary": "Lok Sabha has listed three bills aimed at increasing its maximum strength from 550 to 850. Support has come from unlikely sources, including DMK and BRS of Telangana. The opposition appears disorganized, with some factions remaining ambivalent while others express outright support. Discussions among key political figures have intensified as the government's efforts gain traction.",
+   "facts": [],
+   "source": "Times of India — Top stories",
+   "sourceId": "toi-top",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/india/nda-tantalisingly-close-to-mustering-two-thirds-lok-sabha-majority-to-pass-bills/articleshow/136255177.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill",
+    "Bills"
+   ],
+   "score": 55,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
    "id": "d590e41df4df",
    "date": "2026-11-28",
    "pubDate": "2026-11-28",
@@ -3307,6 +3551,59 @@
     "ap": 0,
     "importance": 5,
     "reuse": 5
+   }
+  },
+  {
+   "id": "d6de82bbb417",
+   "date": "2026-11-28",
+   "pubDate": "2026-11-29",
+   "time": "00:05",
+   "title": "Delhi gasps as air quality slips to very poor after two weeks",
+   "summary": "",
+   "facts": [],
+   "source": "Times of India — Top stories",
+   "sourceId": "toi-top",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/city/delhi/delhi-gasps-as-air-quality-slips-to-very-poor-after-two-weeks/articleshow/136252744.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-F22",
+     "exam": "G1",
+     "label": "Environmental Science - Issues and Concerns, Legal Aspects and Treaties, Biodiversity, Climate Change, Forest and Wildlife, Pollution, Disaster Management, Biotechnology and Nanotechnology, Genetic Engineering, Health and Environment"
+    },
+    {
+     "code": "G2-M2B-U4",
+     "exam": "G2",
+     "label": "Waste Management and Pollution Control - Solid Waste Classification and Disposal, Types of Environmental Pollution, Pollution Control and Regulation, Transgenics and their Regulation, Eco-Friendly Technologies, Bioremediation"
+    }
+   ],
+   "topics": [
+    "Air pollution and urban environmental health"
+   ],
+   "angles": [
+    "Air Quality"
+   ],
+   "score": 50,
+   "band": "medium",
+   "why": {
+    "syllabus": 30,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
    }
   },
   {
@@ -4715,74 +5012,22 @@
    "lang": "te"
   },
   {
-   "id": "528f8e8b02e1",
+   "id": "17dc2b1c09dc",
    "date": "2026-11-28",
-   "pubDate": "2026-11-28",
-   "time": "21:02",
-   "title": "Anurag Thakur targets Rahul Gandhi, Tejashwi Yadav over women’s reservation",
-   "summary": "Everyone has witnessed the position Priyanka Gandhi Vadra holds within the Congress. If Tejashwi Yadav could not secure rights for his own sister, how could he possibly advocate for the rights of the daughters and sisters of the rest of the nation? says the Hamirpur MP",
+   "pubDate": "2026-11-29",
+   "time": "05:56",
+   "title": "SC judges visit historic courts in Rajamahendravaram",
+   "summary": "Supreme Court judges visit East Godavari District Court, Rajahmundry Bar Association, and new court complex in Rajamahendravaram marking 222 years of judicial heritage and 131 years of the bar.",
    "facts": [],
-   "source": "The Hindu — National",
-   "sourceId": "hindu-national",
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
    "official": false,
    "ministry": "",
    "alsoIn": [],
-   "url": "https://www.thehindu.com/news/national/bihar/anurag-thakur-targets-rahul-gandhi-tejashwi-yadav-over-womens-reservation/article71754618.ece",
-   "bucket": "national",
+   "url": "https://www.thehansindia.com/news/cities/rajahmundry/sc-judges-visit-historic-courts-in-rajamahendravaram-1146771",
+   "bucket": "ap",
    "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR",
-    "History & Culture"
-   ],
-   "units": [
-    {
-     "code": "G1-B5",
-     "exam": "G1",
-     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
-    },
-    {
-     "code": "G2-S3",
-     "exam": "G2",
-     "label": "Screening S3. Indian Society"
-    }
-   ],
-   "topics": [
-    "Reservation and social justice"
-   ],
-   "angles": [],
-   "score": 45,
-   "band": "medium",
-   "why": {
-    "syllabus": 30,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "a39e9ff54c81",
-   "date": "2026-11-28",
-   "pubDate": "2026-11-28",
-   "time": "17:35",
-   "title": "In Supreme Court-Appointed Judges' Presence, Deepam Lit On Madurai Hilltop Pillar",
-   "summary": "The lamp was lit amid chants of \"Vetrivel Muruganukku Arohara\" and \"Vetrivel, Veeravel\", with devotees celebrating as the flame appeared on the Deepathoon, the stone pillar on the hill.",
-   "facts": [],
-   "source": "NDTV — India",
-   "sourceId": "ndtv-india",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.ndtv.com/india-news/in-supreme-court-appointed-judges-presence-deepam-lit-on-madurai-hilltop-pillar-12389046#publisher=newsstand",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
+   "ap": true,
    "exams": [
     "G1",
     "G2"
@@ -4802,17 +5047,18 @@
     "Supreme Court and judicial review"
    ],
    "angles": [
+    "Years",
     "Supreme court",
-    "Appointed"
+    "SC"
    ],
    "score": 45,
    "band": "medium",
    "why": {
-    "syllabus": 24,
-    "angles": 10,
-    "ap": 0,
-    "importance": 6,
-    "reuse": 5
+    "syllabus": 8,
+    "angles": 15,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 2
    }
   },
   {
@@ -4860,6 +5106,99 @@
     "reuse": 5
    },
    "lang": "te"
+  },
+  {
+   "id": "566f2ecf28ca",
+   "date": "2026-11-28",
+   "pubDate": "2026-11-29",
+   "time": "05:15",
+   "title": "భారీ రాకెట్ల ప్రయోగాలకు ఇస్రో సన్నాహాలు",
+   "summary": "",
+   "facts": [],
+   "source": "Eenadu — Andhra Pradesh",
+   "sourceId": "eenadu-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/isro-prepares-for-the-launch-of-heavy-rockets/1799/126217137",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G2-M2B-U1",
+     "exam": "G2",
+     "label": "Technology Missions, Policies and Applications - National S&T Policy"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "ISRO"
+   ],
+   "score": 42,
+   "band": "medium",
+   "why": {
+    "syllabus": 12,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   },
+   "lang": "te"
+  },
+  {
+   "id": "0431fef16e72",
+   "date": "2026-11-28",
+   "pubDate": "2026-11-29",
+   "time": "05:43",
+   "title": "MITS concludes six-day online FDP",
+   "summary": "MITS Madanapalle concludes a six-day AICTE-ATAL online FDP on emerging technologies for smart manufacturing and Industry 5.0, bringing together 180 faculty members and experts from IITs, NITs, and global universities.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/tirupathi/mits-concludes-six-day-online-fdp-1146764",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Members",
+    "Industry"
+   ],
+   "score": 38,
+   "band": "low",
+   "why": {
+    "syllabus": 6,
+    "angles": 10,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 2
+   }
   }
  ]
 }
