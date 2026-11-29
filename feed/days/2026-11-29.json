@@ -1,7 +1,7 @@
 {
  "version": 1,
  "date": "2026-11-29",
- "updated": "2026-11-29T16:26:24.378Z",
+ "updated": "2026-11-29T21:08:40.883Z",
  "sources": [
   {
    "id": "pib",
@@ -24,7 +24,7 @@
   {
    "id": "air",
    "name": "AIR News",
-   "found": 47,
+   "found": 51,
    "error": null
   },
   {
@@ -36,14 +36,14 @@
   {
    "id": "ie-india",
    "name": "Indian Express — India",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "ie-explained",
    "name": "Indian Express — Explained",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "toi-india",
@@ -54,7 +54,7 @@
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 44,
+   "found": 47,
    "error": null
   },
   {
@@ -96,8 +96,8 @@
   {
    "id": "ie-economy",
    "name": "Indian Express — Economy",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "mint-news",
@@ -108,13 +108,13 @@
   {
    "id": "mint-economy",
    "name": "Mint — Economy",
-   "found": 35,
-   "error": null
+   "found": 0,
+   "error": "no items parsed"
   },
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 10,
+   "found": 6,
    "error": null
   },
   {
@@ -168,26 +168,26 @@
   {
    "id": "hans-ap",
    "name": "The Hans India — Andhra Pradesh",
-   "found": 53,
+   "found": 56,
    "error": null
   },
   {
    "id": "sakshi",
    "name": "Sakshi",
-   "found": 10,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 152,
+   "found": 112,
    "error": null
   },
   {
    "id": "ie-hyderabad",
    "name": "Indian Express — Hyderabad",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "hindu-telangana",
@@ -574,6 +574,65 @@
    }
   },
   {
+   "id": "2805af210495",
+   "date": "2026-11-29",
+   "pubDate": "2026-11-29",
+   "time": "23:23",
+   "title": "Delimitation bill returns to Parliament: Govt eyes 371 votes, Oppn makes last-ditch push to stall bills",
+   "summary": "The government will introduce the Constitution (132nd Amendment) Bill, 2026, and the Delimitation (Second) Bill, 2026, in the Lok Sabha on Monday.",
+   "facts": [],
+   "source": "Hindustan Times — India",
+   "sourceId": "ht-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.hindustantimes.com/india-news/delimitation-bill-returns-to-parliament-on-monday-government-eyes-371-votes-opposition-makes-last-ditch-push-to-stall-bills-101795971370995.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill",
+    "Bills",
+    "Constitution",
+    "Amendment"
+   ],
+   "score": 65,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
    "id": "5444af0465a7",
    "date": "2026-11-29",
    "pubDate": "2026-11-29",
@@ -920,6 +979,55 @@
    }
   },
   {
+   "id": "348fea666780",
+   "date": "2026-11-29",
+   "pubDate": "2026-11-30",
+   "time": "00:16",
+   "title": "Rs 32.49L cr bet post CII Partnership Summit 2026: Naidu with a fire in the belly nudges AP towards an industrial revolution",
+   "summary": "Investment Protection Act, escrow-based incentives and time-bound clearances signal government’s shift from attracting investments to ensuring execution",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/amaravati/rs-3249l-cr-bet-post-cii-partnership-summit-2026-naidu-with-a-fire-in-the-belly-nudges-ap-towards-an-industrial-revolution-1147012",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Post",
+    "Revolution",
+    "Summit"
+   ],
+   "score": 62,
+   "band": "high",
+   "why": {
+    "syllabus": 12,
+    "angles": 15,
+    "ap": 20,
+    "importance": 10,
+    "reuse": 5
+   }
+  },
+  {
    "id": "890390b6a7dc",
    "date": "2026-11-29",
    "pubDate": "2026-11-29",
@@ -1108,6 +1216,61 @@
    }
   },
   {
+   "id": "1e2c307eddd5",
+   "date": "2026-11-29",
+   "pubDate": "2026-11-29",
+   "time": "15:40",
+   "title": "Hindustan Copper aims to triple production in 3 years to cut imports: CMD",
+   "summary": "Addressing a gathering on the company's foundation day here, Misra said the company remains optimistic about achieving the target, despite the scale of the challenge",
+   "facts": [],
+   "source": "Business Standard",
+   "sourceId": "bs-top",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.business-standard.com/companies/news/hindustan-copper-aims-to-triple-production-in-3-years-to-cut-imports-cmd-126112900347_1.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Import",
+    "Years",
+    "Remains",
+    "Imports"
+   ],
+   "score": 59,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
    "id": "1748406131a4",
    "date": "2026-11-29",
    "pubDate": "2026-11-29",
@@ -1160,6 +1323,62 @@
     "ap": 0,
     "importance": 4,
     "reuse": 15
+   }
+  },
+  {
+   "id": "6c19f19399aa",
+   "date": "2026-11-29",
+   "pubDate": "2026-11-30",
+   "time": "00:15",
+   "title": "VOX POPULI: Industry Leaders Hail CII Partnership Summit for Boosting Vizag Infrastructure and Youth Jobs in Andhra Pradesh",
+   "summary": "Business and education leaders highlight how Andhra Pradesh’s CII Partnership Summit in Visakhapatnam is driving youth employment, rapid land allotment, escrow incentives, and major urban infrastructure upgrades.",
+   "facts": [
+    {
+     "angle": "Summit / exercise",
+     "text": "Business and education leaders highlight how Andhra Pradesh’s CII Partnership Summit in Visakhapatnam is driving youth employment, rapid land allotment, escrow incentives, and major urban infrastructure upgrades."
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/vox-populi-industry-leaders-hail-cii-partnership-summit-for-boosting-vizag-infrastructure-and-youth-jobs-in-andhra-pradesh-1147010",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    }
+   ],
+   "topics": [
+    "Visakhapatnam Economic Region",
+    "AP urban infrastructure and ULBs"
+   ],
+   "angles": [
+    "Industry",
+    "Summit"
+   ],
+   "score": 59,
+   "band": "medium",
+   "why": {
+    "syllabus": 20,
+    "angles": 10,
+    "ap": 20,
+    "importance": 4,
+    "reuse": 5
    }
   },
   {
@@ -1356,6 +1575,70 @@
    }
   },
   {
+   "id": "c18509a96a1c",
+   "date": "2026-11-29",
+   "pubDate": "2026-11-30",
+   "time": "01:30",
+   "title": "Will support 50% reservation for women if there is sub-quota for vulnerable sections: Tejashwi",
+   "summary": "\"Those who are criticising us on the issue of women's reservation must first remember that the bill was passed in 2023 itself,\" said the RJD leader, referring to the Nari Shakti Vandan Adhiniyam",
+   "facts": [
+    {
+     "angle": "Law / Bill",
+     "text": "\"Those who are criticising us on the issue of women's reservation must first remember that the bill was passed in 2023 itself,\" said the RJD leader, referring to the Nari Shakti Vandan Adhiniyam"
+    }
+   ],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/will-support-50-reservation-for-women-if-there-is-sub-quota-for-vulnerable-sections-tejashwi/article71758709.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Bill",
+    "Section"
+   ],
+   "score": 55,
+   "band": "medium",
+   "why": {
+    "syllabus": 30,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
    "id": "d41edc9176d6",
    "date": "2026-11-29",
    "pubDate": "2026-11-29",
@@ -1471,6 +1754,91 @@
     "ap": 0,
     "importance": 0,
     "reuse": 15
+   }
+  },
+  {
+   "id": "912c9749f85a",
+   "date": "2026-11-29",
+   "pubDate": "2026-11-29",
+   "time": "21:04",
+   "title": "English rendering of PM’s address during closing ceremony of birth centenary celebrations of Dr. Bhupen Hazarika",
+   "summary": "Moi Bhupen Da Loi Gobhir Shraddha Jonaisu, Ei Oitihasik Anusthanot Upasthit Thaki, Moi Khubei Anondito Hoisu. Today’s event is a celebration not only of Assam and the North East, but also of India’s art and our collective consciousness. It is also heartening that the birth centenary celebration of Bharat Ratna Bhupen Hazarika ji began in Guwahati, but is concluding in the national capital.",
+   "facts": [
+    {
+     "angle": "Award",
+     "text": "It is also heartening that the birth centenary celebration of Bharat Ratna Bhupen Hazarika ji began in Guwahati, but is concluding in the national capital."
+    },
+    {
+     "angle": "Award",
+     "text": "In memory of Bhupen Hazarika ji, the Assam Government has instituted a new award."
+    },
+    {
+     "angle": "Figures",
+     "text": "In my village there were two daughters, Tana and Riri, who were greatly renowned in the world of music during the time of Akbar."
+    },
+    {
+     "angle": "Figures",
+     "text": "The World Bank has stated that 50 crore Indians have emerged from extreme poverty in recent years."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Prime Minister's Office",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343591&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy",
+    "Geography",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    },
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M2A-U4",
+     "exam": "G2",
+     "label": "Structure of the Andhra Pradesh Economy and Public Finance - GSDP and Sectoral Contribution, Per Capita Income, State Revenue, Expenditure, Debt, Central Assistance, External Assistance, Recent AP Budget"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Associated with",
+    "PERSONALITIES",
+    "Governor",
+    "Members",
+    "Family"
+   ],
+   "score": 52,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 3,
+    "reuse": 5
    }
   },
   {
@@ -1652,6 +2020,63 @@
    }
   },
   {
+   "id": "b059cd713d1b",
+   "date": "2026-11-29",
+   "pubDate": "2026-11-30",
+   "time": "01:00",
+   "title": "Delimitation Bill updates: Fight is on, says Rahul Gandhi ahead of Parliament special session",
+   "summary": "Sharad Pawar gave no commitment after Opposition leaders met him; Supriya Sule, Mr. Pawar’s daughter, was not present and updated her WhatsApp status to ‘Delhi’ after the meet",
+   "facts": [],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "History & Culture"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill"
+   ],
+   "score": 50,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
    "id": "3840e26981c5",
    "date": "2026-11-29",
    "pubDate": "2026-11-29",
@@ -1708,6 +2133,129 @@
     "angles": 5,
     "ap": 0,
     "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "b59690d92cc7",
+   "date": "2026-11-29",
+   "pubDate": "2026-11-29",
+   "time": "23:41",
+   "title": "Saying it as it is: on the Supreme Court’s directions to the FSSAI",
+   "summary": "The Supreme Court’s directions to FSSAI must be implemented immediately",
+   "facts": [],
+   "source": "The Hindu — Editorial",
+   "sourceId": "hindu-editorial",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/opinion/editorial/saying-it-as-it-is-on-the-supreme-courts-directions-to-the-fssai/article71757756.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-B4",
+     "exam": "G1",
+     "label": "Impact of Liberalization, Privatization and Globalization on Governance; Statutory, Regulatory and Quasi-Judicial Bodies"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M2B-U5",
+     "exam": "G2",
+     "label": "Environment and Health - Global Warming, Climate Change, Acid Rain, Ozone Depletion, Ocean Acidification; International Initiatives and India's Role; Sustainable Development; Disease Burden, Epidemics and Pandemics; Healthcare Delivery and Public Health Initiatives"
+    }
+   ],
+   "topics": [
+    "Supreme Court and judicial review"
+   ],
+   "angles": [
+    "Supreme court"
+   ],
+   "score": 50,
+   "band": "medium",
+   "why": {
+    "syllabus": 30,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "96643ac13183",
+   "date": "2026-11-29",
+   "pubDate": "2026-11-30",
+   "time": "01:50",
+   "title": "2,900-year-old pottery found at Greek mountaintop sanctuary with burnt bones",
+   "summary": "An exciting archaeological find has unveiled a long-lost sanctuary atop Elatias. Nestled in Euboea, this remarkable site boasts artifacts like pottery and animal bones that suggest it was used for religious rituals as far back as the ninth century BC.",
+   "facts": [],
+   "source": "Times of India — Top stories",
+   "sourceId": "toi-top",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/science/archaeology/on-a-greek-island-mountaintop-archaeologists-found-a-sanctuary-used-for-centuries-with-pottery-dating-back-2900-years-and-burnt-animal-bones-suggesting-worshippers-made-a-difficult-climb-to-leave-offerings/articleshow/136254763.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "History & Culture",
+   "subjects": [
+    "History & Culture",
+    "Geography",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-D2",
+     "exam": "G1",
+     "label": "Physical Geography of the World, India and Andhra Pradesh - Physical Divisions, Earthquakes, Landslides, Drainage, Climate and Monsoon, Vegetation, Parks and Sanctuaries, Soils, Rocks and Minerals"
+    },
+    {
+     "code": "G2-M2B-U3",
+     "exam": "G2",
+     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
+    },
+    {
+     "code": "G1-A1",
+     "exam": "G1",
+     "label": "Indus Valley Civilization, Vedic Age, Mahajanapadas, Jainism & Buddhism, Magadha, Mauryas, Foreign Invasions, Kushanas, Satavahanas, Sangam Age, Sungas, Gupta Empire"
+    },
+    {
+     "code": "G2-S1",
+     "exam": "G2",
+     "label": "Screening S1. Indian History"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Ritual",
+    "Found at"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
     "reuse": 15
    }
   },
@@ -1832,6 +2380,58 @@
     "angles": 5,
     "ap": 0,
     "importance": 3,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "6d7d5f6d7b5e",
+   "date": "2026-11-29",
+   "pubDate": "2026-11-30",
+   "time": "00:14",
+   "title": "Lok Sabha May Get Bigger But Rajya Sabha Won't. What This Means",
+   "summary": "The two Houses perform different constitutional functions, and their composition determines not only how legislation is scrutinised and passed but also how states are represented.",
+   "facts": [],
+   "source": "NDTV — India",
+   "sourceId": "ndtv-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.ndtv.com/india-news/delimitation-lok-sabha-may-get-bigger-but-rajya-sabha-wont-what-this-means-12393745#publisher=newsstand",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "States",
+    "functions"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
     "reuse": 15
    }
   },
@@ -2634,6 +3234,62 @@
    }
   },
   {
+   "id": "e0e94ad4bde5",
+   "date": "2026-11-29",
+   "pubDate": "2026-11-29",
+   "time": "07:01",
+   "title": "Delimitation bill highlights: Oppn makes final push to block delimitation bill before special Parliament session",
+   "summary": "Delimitation bill highlights: Stalin on Sunday said the DMK would continue to prioritise Tamil Nadu's interests and would not compromise on its stand. His party had earlier said they would support delimitation, saying their core demands had been met.",
+   "facts": [],
+   "source": "Hindustan Times — India",
+   "sourceId": "ht-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.hindustantimes.com/india-news/parliament-session-live-updates-delimitation-bill-womens-quota-bjp-congress-india-bloc-dmk-lok-sabha-rajya-sabha-news-101795913250861.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
    "id": "d0a948c31f45",
    "date": "2026-11-29",
    "pubDate": "2026-11-29",
@@ -2839,6 +3495,69 @@
    "topics": [],
    "angles": [
     "RBI"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "96643ac13183",
+   "date": "2026-11-29",
+   "pubDate": "2026-11-30",
+   "time": "01:50",
+   "title": "On a Greek island mountaintop, archaeologists found a sanctuary used for centuries",
+   "summary": "An exciting archaeological find has unveiled a long-lost sanctuary atop Elatias. Nestled in Euboea, this remarkable site boasts artifacts like pottery and animal bones that suggest it was used for religious rituals as far back as the ninth century BC.",
+   "facts": [],
+   "source": "Times of India — Science",
+   "sourceId": "toi-science",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/science/archaeology/on-a-greek-island-mountaintop-archaeologists-found-a-sanctuary-used-for-centuries-with-pottery-dating-back-2900-years-and-burnt-animal-bones-suggesting-worshippers-made-a-difficult-climb-to-leave-offerings/articleshow/136254763.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "History & Culture",
+   "subjects": [
+    "History & Culture",
+    "Geography",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-D2",
+     "exam": "G1",
+     "label": "Physical Geography of the World, India and Andhra Pradesh - Physical Divisions, Earthquakes, Landslides, Drainage, Climate and Monsoon, Vegetation, Parks and Sanctuaries, Soils, Rocks and Minerals"
+    },
+    {
+     "code": "G2-M2B-U3",
+     "exam": "G2",
+     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
+    },
+    {
+     "code": "G1-A1",
+     "exam": "G1",
+     "label": "Indus Valley Civilization, Vedic Age, Mahajanapadas, Jainism & Buddhism, Magadha, Mauryas, Foreign Invasions, Kushanas, Satavahanas, Sangam Age, Sungas, Gupta Empire"
+    },
+    {
+     "code": "G2-S1",
+     "exam": "G2",
+     "label": "Screening S1. Indian History"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Ritual"
    ],
    "score": 44,
    "band": "medium",
@@ -3240,6 +3959,130 @@
    }
   },
   {
+   "id": "9755188e0825",
+   "date": "2026-11-29",
+   "pubDate": "2026-11-29",
+   "time": "22:11",
+   "title": "Delimitation or 'the limitation'? Round 2 puts NDA's floor math and INDIA unity to test",
+   "summary": "Parliament is preparing for a special session focused on a legislative package designed to expand the Lok Sabha. Key elements of this package include provisions for women's reservation and a delimitation exercise. Following the previous failed attempt at legislation, the government claims to have garnered more support.",
+   "facts": [],
+   "source": "Times of India — India",
+   "sourceId": "toi-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/india/delimitation-or-the-limitation-round-2-puts-ndas-floor-math-and-india-unity-to-test/articleshow/136271684.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    },
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [],
+   "score": 41,
+   "band": "medium",
+   "why": {
+    "syllabus": 26,
+    "angles": 0,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "9755188e0825",
+   "date": "2026-11-29",
+   "pubDate": "2026-11-29",
+   "time": "22:11",
+   "title": "Delimitation or 'the limitation'? Round 2 tests NDA's numbers, INDIA bloc unity",
+   "summary": "Parliament is preparing for a special session focused on a legislative package designed to expand the Lok Sabha. Key elements of this package include provisions for women's reservation and a delimitation exercise. Following the previous failed attempt at legislation, the government claims to have garnered more support.",
+   "facts": [],
+   "source": "Times of India — Top stories",
+   "sourceId": "toi-top",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/india/delimitation-or-the-limitation-round-2-puts-ndas-floor-math-and-india-unity-to-test/articleshow/136271684.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    },
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [],
+   "score": 41,
+   "band": "medium",
+   "why": {
+    "syllabus": 26,
+    "angles": 0,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
    "id": "110aacfc02eb",
    "date": "2026-11-29",
    "pubDate": "2026-11-29",
@@ -3293,6 +4136,57 @@
     "ap": 0,
     "importance": 3,
     "reuse": 15
+   }
+  },
+  {
+   "id": "2d7fcbc3bef9",
+   "date": "2026-11-29",
+   "pubDate": "2026-11-29",
+   "time": "23:38",
+   "title": "Mineral melee: on Mines and Minerals (Development and Regulation) Amendment Act 2026",
+   "summary": "Taxes must not be raised at the cost of development of mining regions",
+   "facts": [],
+   "source": "The Hindu — Editorial",
+   "sourceId": "hindu-editorial",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/opinion/editorial/mineral-melee-on-mines-and-minerals-development-and-regulation-amendment-act-2026/article71757746.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography",
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-D2",
+     "exam": "G1",
+     "label": "Physical Geography of the World, India and Andhra Pradesh - Physical Divisions, Earthquakes, Landslides, Drainage, Climate and Monsoon, Vegetation, Parks and Sanctuaries, Soils, Rocks and Minerals"
+    }
+   ],
+   "topics": [
+    "MMDR Act and mineral governance"
+   ],
+   "angles": [
+    "mines",
+    "Amendment"
+   ],
+   "score": 41,
+   "band": "medium",
+   "why": {
+    "syllabus": 20,
+    "angles": 10,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 5
    }
   },
   {
@@ -3404,6 +4298,51 @@
    }
   },
   {
+   "id": "c995f4ab4bc0",
+   "date": "2026-11-29",
+   "pubDate": "2026-11-30",
+   "time": "00:15",
+   "title": "Name Of The Game Is Speed Of Doing Business...State gets into mission-mode to emerge as industrial juggernaut",
+   "summary": "With Chief Minister N Chandrababu Naidu aiming for a 100 percent conversion rate, up from 74 per cent in the previous edition, a total of 109 MoUs worth Rs 9.02 lakh crore with a promise to generate over 2 lakh jobs were signed during the two-day-long ‘CII Partnership Summit-2026’",
+   "facts": [
+    {
+     "angle": "Agreement / MoU",
+     "text": "With Chief Minister N Chandrababu Naidu aiming for a 100 percent conversion rate, up from 74 per cent in the previous edition, a total of 109 MoUs worth Rs 9.02 lakh crore with a promise to generate over 2 lakh jobs were signed during the two-day-long ‘CII Partnership Summit-2026’"
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/visakhapatnam/name-of-the-game-is-speed-of-doing-businessstate-gets-into-mission-mode-to-emerge-as-industrial-juggernaut-1147011",
+   "bucket": "ap",
+   "scope": "dynamic",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [],
+   "topics": [],
+   "angles": [
+    "Summit"
+   ],
+   "score": 37,
+   "band": "low",
+   "why": {
+    "syllabus": 4,
+    "angles": 5,
+    "ap": 20,
+    "importance": 8,
+    "reuse": 0
+   }
+  },
+  {
    "id": "b01ad65c167e",
    "date": "2026-11-29",
    "pubDate": "2026-11-29",
@@ -3509,599 +4448,6 @@
     "ap": 0,
     "importance": 0,
     "reuse": 5
-   },
-   "digest": true
-  },
-  {
-   "id": "e656b962f800",
-   "date": "2026-11-29",
-   "pubDate": "2026-11-29",
-   "title": "Telangana to hold climate conclave at Invest Telangana Global Summit 2026",
-   "summary": "Telangana will hold the main Telangana Climate Conclave 2026 at Bharat Future City from December 7 to 9 as part of the Invest Telangana Global Summit.",
-   "facts": [
-    {
-     "angle": "Summit / exercise",
-     "text": "Telangana will hold the main Telangana Climate Conclave 2026 at Bharat Future City from December 7 to 9 as part of the Invest Telangana Global Summit."
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/telangana-to-hold-climate-conclave-at-invest-telangana-global-summit-2026/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR",
-    "Science, Tech & Environment"
-   ],
-   "units": [
-    {
-     "code": "G1-B6",
-     "exam": "G1",
-     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Summit"
-   ],
-   "score": 26,
-   "band": "low",
-   "why": {
-    "syllabus": 12,
-    "angles": 5,
-    "ap": 0,
-    "importance": 4,
-    "reuse": 5
-   },
-   "digest": true
-  },
-  {
-   "id": "2a2e452f309c",
-   "date": "2026-11-29",
-   "pubDate": "2026-11-29",
-   "title": "India’s Proposed NSQ Drug Rules and Licence Suspension",
-   "summary": "The Union Health Ministry issued draft amendments to the Drugs Rules, 1945, on October 28, 2026. They would allow immediate suspension of a manufacturing licence after a",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/indias-proposed-nsq-drug-rules-and-licence-suspension/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy",
-    "Polity, Society & IR"
-   ],
-   "units": [
-    {
-     "code": "G2-M2A-U3",
-     "exam": "G2",
-     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Amendments",
-    "Health",
-    "Amendment"
-   ],
-   "score": 23,
-   "band": "low",
-   "why": {
-    "syllabus": 6,
-    "angles": 15,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 2
-   },
-   "digest": true
-  },
-  {
-   "id": "45963fdce6af",
-   "date": "2026-11-29",
-   "pubDate": "2026-11-29",
-   "title": "CSIR-CRRI Wins CII 4R Awards 2026 for Steel Slag Road Technology",
-   "summary": "On 26 November 2026, the CSIR-Central Road Research Institute (CSIR-CRRI) won the CII 4R Awards 2026 for its steel slag-based road technologies and ECOFIX&reg;.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/csir-crri-wins-cii-4r-awards-2026-for-steel-slag-road-technology/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Science, Tech & Environment",
-   "subjects": [
-    "Science, Tech & Environment"
-   ],
-   "units": [
-    {
-     "code": "G1-F18",
-     "exam": "G1",
-     "label": "Science and Technology - Nature and Scope, Relevance to Daily Life, National S&T Policy"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Award"
-   ],
-   "score": 22,
-   "band": "low",
-   "why": {
-    "syllabus": 12,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 5
-   },
-   "digest": true
-  },
-  {
-   "id": "dc0bb730c70b",
-   "date": "2026-11-29",
-   "pubDate": "2026-11-29",
-   "title": "Olive Ridley Conservation Expands Across Key Sites",
-   "summary": "Olive Ridley sea turtle conservation and research expanded across several regions in 2026. In September, two nests discovered at Seal Beach and Huntington Beach in Southe",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/olive-ridley-conservation-expands-across-key-sites/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Science, Tech & Environment",
-   "subjects": [
-    "Science, Tech & Environment"
-   ],
-   "units": [
-    {
-     "code": "G2-M2B-U3",
-     "exam": "G2",
-     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Discovered"
-   ],
-   "score": 22,
-   "band": "low",
-   "why": {
-    "syllabus": 12,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 5
-   },
-   "digest": true
-  },
-  {
-   "id": "45008bdc82e6",
-   "date": "2026-11-29",
-   "pubDate": "2026-11-29",
-   "title": "₹8,000 crore announced for four-laning of Jessore Road in West Bengal",
-   "summary": "The Union government announced an allocation of ₹8,000 crore to expand National Highway 112, known locally as Jessore Road, between Barasat and the Petrapole border cross",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "The Union government announced an allocation of ₹8,000 crore to expand National Highway 112, known locally as Jessore Road, between Barasat and the Petrapole border cross"
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/%e2%82%b98000-crore-announced-for-four-laning-of-jessore-road-in-west-bengal/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Geography",
-   "subjects": [
-    "Geography",
-    "Economy"
-   ],
-   "units": [
-    {
-     "code": "G1-D4",
-     "exam": "G1",
-     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
-    }
-   ],
-   "topics": [
-    "National Highways and land use"
-   ],
-   "angles": [
-    "Allocation"
-   ],
-   "score": 21,
-   "band": "low",
-   "why": {
-    "syllabus": 8,
-    "angles": 5,
-    "ap": 0,
-    "importance": 6,
-    "reuse": 2
-   },
-   "digest": true
-  },
-  {
-   "id": "d048a5691d64",
-   "date": "2026-11-29",
-   "pubDate": "2026-11-29",
-   "title": "Three Repatriated Antiquities Handed Over to Tamil Nadu",
-   "summary": "The Archaeological Survey of India (ASI) handed over three repatriated antiquities to the Idol Wing CID of Tamil Nadu Police on November 26, 2026.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/three-repatriated-antiquities-handed-over-to-tamil-nadu/",
-   "bucket": "dynamic",
-   "scope": "dynamic",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "History & Culture",
-   "subjects": [
-    "History & Culture"
-   ],
-   "units": [
-    {
-     "code": "G1-A1",
-     "exam": "G1",
-     "label": "Indus Valley Civilization, Vedic Age, Mahajanapadas, Jainism & Buddhism, Magadha, Mauryas, Foreign Invasions, Kushanas, Satavahanas, Sangam Age, Sungas, Gupta Empire"
-    },
-    {
-     "code": "G2-S1",
-     "exam": "G2",
-     "label": "Screening S1. Indian History"
-    }
-   ],
-   "topics": [],
-   "angles": [],
-   "score": 17,
-   "band": "low",
-   "why": {
-    "syllabus": 12,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 5
-   },
-   "digest": true
-  },
-  {
-   "id": "b4fe9b8500c5",
-   "date": "2026-11-29",
-   "pubDate": "2026-11-29",
-   "title": "TRAI Expands 1601-Series Calls to More Sectors",
-   "summary": "The Telecom Regulatory Authority of India (TRAI) announced on November 27, 2026, that Phase II of the 1601-series will extend the numbering series for service and transac",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/trai-expands-1601-series-calls-to-more-sectors/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR"
-   ],
-   "units": [
-    {
-     "code": "G1-B4",
-     "exam": "G1",
-     "label": "Impact of Liberalization, Privatization and Globalization on Governance; Statutory, Regulatory and Quasi-Judicial Bodies"
-    }
-   ],
-   "topics": [],
-   "angles": [],
-   "score": 17,
-   "band": "low",
-   "why": {
-    "syllabus": 12,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 5
-   },
-   "digest": true
-  },
-  {
-   "id": "961bdb94c123",
-   "date": "2026-11-29",
-   "pubDate": "2026-11-29",
-   "title": "Vidyasagar University signs MoUs with IIT Kharagpur and Calcutta University",
-   "summary": "Vidyasagar University signed separate memoranda of understanding with IIT Kharagpur and Calcutta University on 26 November 2026. The agreements were signed at the opening",
-   "facts": [
-    {
-     "angle": "Agreement / MoU",
-     "text": "Vidyasagar University signed separate memoranda of understanding with IIT Kharagpur and Calcutta University on 26 November 2026."
-    },
-    {
-     "angle": "Agreement / MoU",
-     "text": "The agreements were signed at the opening"
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/vidyasagar-university-signs-mous-with-iit-kharagpur-and-calcutta-university/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Agreement",
-    "University",
-    "IIT"
-   ],
-   "score": 15,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 15,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "41298ec81f5b",
-   "date": "2026-11-29",
-   "pubDate": "2026-11-29",
-   "title": "Two New Tardigrade Species Discovered in Atlantic Ocean",
-   "summary": "An international team of marine biologists discovered two new tardigrade species on Senghor Seamount in the Eastern Tropical Atlantic, off Cape Verde.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/two-new-tardigrade-species-discovered-in-atlantic-ocean/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Discovered",
-    "Findings"
-   ],
-   "score": 14,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 10,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "d8dfca93ea9e",
-   "date": "2026-11-29",
-   "pubDate": "2026-11-29",
-   "title": "Assam Cabinet approves industrial projects, proposed forest reserves and urban changes",
-   "summary": "The Assam Cabinet approved special incentives for two industrial projects: a Rs 101 crore project by Godrej Agrovet in Panchgram, Cachar, and a Rs 152 crore project by Ga",
-   "facts": [
-    {
-     "angle": "Cabinet decision",
-     "text": "The Assam Cabinet approved special incentives for two industrial projects: a Rs 101 crore project by Godrej Agrovet in Panchgram, Cachar, and a Rs 152 crore project by Ga"
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/assam-cabinet-approves-industrial-projects-proposed-forest-reserves-and-urban-changes/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [],
-   "score": 12,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 0,
-    "ap": 0,
-    "importance": 8,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "97c81f82d624",
-   "date": "2026-11-29",
-   "pubDate": "2026-11-29",
-   "title": "Perovskite Materials: Structure, Properties and Applications",
-   "summary": "Perovskite materials share a crystal framework associated with calcium titanate, but their compositions and properties vary widely.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/perovskite-materials-structure-properties-and-applications/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Associated with",
-    "Applications"
-   ],
-   "score": 10,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 10,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "0ff411061895",
-   "date": "2026-11-29",
-   "pubDate": "2026-11-29",
-   "title": "Australia Raises Onshore Student Visa Charge",
-   "summary": "Australia introduced an additional A1,500 onshore application charge on 28 November 2026 under the Migration Amendment (Onshore Application Charge and Other Measures) Reg",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/australia-raises-onshore-student-visa-charge/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Amendment"
-   ],
-   "score": 9,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "5cdbbab489d2",
-   "date": "2026-11-29",
-   "pubDate": "2026-11-29",
-   "title": "UPASICON 2026 conference and AI workshop held at AIIMS Gorakhpur",
-   "summary": "AIIMS Gorakhpur hosted UPASICON 2026, the 51st annual conference of the Uttar Pradesh-Uttarakhand chapter of the Association of Surgeons of India, from 27 to 29 November.",
-   "facts": [
-    {
-     "angle": "Summit / exercise",
-     "text": "AIIMS Gorakhpur hosted UPASICON 2026, the 51st annual conference of the Uttar Pradesh-Uttarakhand chapter of the Association of Surgeons of India, from 27 to 29 November."
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/upasicon-2026-conference-and-ai-workshop-held-at-aiims-gorakhpur/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Science, Tech & Environment",
-   "subjects": [
-    "Science, Tech & Environment"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "AIIMS"
-   ],
-   "score": 9,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
    },
    "digest": true
   }
