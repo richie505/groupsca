@@ -1,12 +1,12 @@
 {
  "version": 1,
  "date": "2026-12-01",
- "updated": "2026-12-01T03:31:41.843Z",
+ "updated": "2026-12-01T08:14:10.751Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 1,
+   "found": 8,
    "error": null
   },
   {
@@ -24,7 +24,7 @@
   {
    "id": "air",
    "name": "AIR News",
-   "found": 54,
+   "found": 48,
    "error": null
   },
   {
@@ -36,25 +36,25 @@
   {
    "id": "ie-india",
    "name": "Indian Express — India",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "ie-explained",
    "name": "Indian Express — Explained",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "toi-india",
    "name": "Times of India — India",
-   "found": 20,
+   "found": 19,
    "error": null
   },
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 44,
+   "found": 46,
    "error": null
   },
   {
@@ -96,8 +96,8 @@
   {
    "id": "ie-economy",
    "name": "Indian Express — Economy",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "mint-news",
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 8,
+   "found": 11,
    "error": null
   },
   {
@@ -168,26 +168,26 @@
   {
    "id": "hans-ap",
    "name": "The Hans India — Andhra Pradesh",
-   "found": 50,
+   "found": 32,
    "error": null
   },
   {
    "id": "sakshi",
    "name": "Sakshi",
-   "found": 10,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 160,
+   "found": 161,
    "error": null
   },
   {
    "id": "ie-hyderabad",
    "name": "Indian Express — Hyderabad",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "hindu-telangana",
@@ -209,6 +209,185 @@
   }
  ],
  "items": [
+  {
+   "id": "a88714fb0ef1",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "11:37",
+   "title": "Andhra plans ‘Nari Shakti’ reception for Modi in Tirupati to thank him for women’s reservation Bill",
+   "summary": "‘Nari Shakti–Harathi’ programme to be organised to thank Prime Minister for women’s reservation legislation",
+   "facts": [],
+   "source": "The Hindu — Andhra Pradesh",
+   "sourceId": "hindu-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [
+    "The Hindu — National"
+   ],
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-plans-nari-shakti-reception-for-modi-in-tirupati-to-thank-him-for-womens-reservation-bill/article71763603.ece",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Bill"
+   ],
+   "score": 76,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 5,
+    "ap": 20,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "99cbf6847b28",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "12:42",
+   "title": "Andhra Pradesh plans grand welcome for Modi at Tirupati to celebrate Women’s Reservation Bill",
+   "summary": "Modi will be in Tirupati to participate in the All India Conference of Directors General and Inspectors General of Police",
+   "facts": [
+    {
+     "angle": "Summit / exercise",
+     "text": "Modi will be in Tirupati to participate in the All India Conference of Directors General and Inspectors General of Police"
+    }
+   ],
+   "source": "Hindustan Times — India",
+   "sourceId": "ht-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.hindustantimes.com/india-news/andhra-pradesh-plans-grand-welcome-for-modi-at-tirupati-to-celebrate-women-s-reservation-bill-101796109152552.html",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Bill"
+   ],
+   "score": 76,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 5,
+    "ap": 20,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "822bf1385370",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "12:03",
+   "title": "Constitution amendment bills that got a second chance: From privy purses to Panchayati Raj",
+   "summary": "Contention over Constitution amendment bills come in the wake of proposed delimitation bills which would increase the strength of the Lok Sabha to 850 MPs.",
+   "facts": [],
+   "source": "Hindustan Times — India",
+   "sourceId": "ht-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.hindustantimes.com/india-news/constitution-amendment-bills-that-got-a-second-chance-from-privy-purses-to-panchayati-raj-101796105998240.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [
+    "AP Panchayati Raj and local bodies"
+   ],
+   "angles": [
+    "Bill",
+    "Bills",
+    "Constitution",
+    "Amendment"
+   ],
+   "score": 71,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 20,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
   {
    "id": "430db794ef31",
    "date": "2026-12-01",
@@ -270,6 +449,400 @@
     "angles": 20,
     "ap": 0,
     "importance": 9,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "ba734324b236",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "10:53",
+   "title": "India's gross GST collection rises over 27% to Rs 2.16 lakh crore in Nov, refunds double",
+   "summary": "India's Goods and Services Tax (GST) collections hit a remarkable Rs 2.16 lakh crore in November 2026, marking a stellar year-on-year growth of 27.2 percent. Notably, revenue from imports surged, paired with robust domestic collections. Additionally, the refunds issued doubled compared to last year, indicating a significant improvement.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "India's Goods and Services Tax (GST) collections hit a remarkable Rs 2.16 lakh crore in November 2026, marking a stellar year-on-year growth of 27.2 percent."
+    }
+   ],
+   "source": "Times of India — Top stories",
+   "sourceId": "toi-top",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/business/india-business/indias-gross-gst-collection-rises-over-27-to-rs-2-16-lakh-crore-in-november-refunds-double-from-last-year/articleshow/136314796.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C4",
+     "exam": "G1",
+     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
+    },
+    {
+     "code": "G2-M2A-U2",
+     "exam": "G2",
+     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Import",
+    "GST",
+    "Imports",
+    "Services"
+   ],
+   "score": 67,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 8,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "b27e3dc216bf",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "12:16",
+   "title": "India’s Progress towards Poverty Reduction and Inclusive Growth",
+   "summary": "01 DEC 2026 12:16PM by PIB Delhi India’s economic journey has increasingly brought together growth, wider financial inclusion and improvements in household living standards. Greater access to banking and digital services, alongside public support for livelihoods and essential needs, has strengthened the foundations for broader economic participation. The decline in poverty has also been recognised globally.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "According to the World Bank Poverty & Equity Brief (October, 2026) , India’s extreme poverty rate, measured at $3.00 per day, declined from 27.1% in 2011 to 2.6% in 2023 . ~30.7 crore people were lifted out of extreme poverty."
+    },
+    {
+     "angle": "Figures",
+     "text": "An estimated 49.6 crore people were lifted out of poverty from 2011 to 2023 ."
+    },
+    {
+     "angle": "Index / rank",
+     "text": "A Narrowing Inequality Gap: The Gini index has reduced to 23.0 in 2023 from 28.8 in 2011 , which indicates reducing inequality in India."
+    },
+    {
+     "angle": "Figures",
+     "text": "The estimated reduction of 49.6 crore people is 1.45 times the United States’ population ."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "PIB Backgrounder",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344145&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Polity, Society & IR",
+    "Geography",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-C2",
+     "exam": "G1",
+     "label": "National Income and its Concepts; India's National Accounts; Demographic Issues; Poverty and Inequalities; Occupational Structure and Unemployment; Employment and Poverty Eradication Schemes; Rural and Urban Development"
+    },
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    },
+    {
+     "code": "G2-M2A-U1",
+     "exam": "G2",
+     "label": "Structure of the Indian Economy, Economic Planning and Policy - National Income, Occupational Pattern, Growth vs Development, Planning Strategy, New Economic Reforms 1991, Decentralization of Financial Resources, NITI Aayog"
+    },
+    {
+     "code": "G2-M2A-U4",
+     "exam": "G2",
+     "label": "Structure of the Andhra Pradesh Economy and Public Finance - GSDP and Sectoral Contribution, Per Capita Income, State Revenue, Expenditure, Debt, Central Assistance, External Assistance, Recent AP Budget"
+    }
+   ],
+   "topics": [
+    "RBI and monetary policy"
+   ],
+   "angles": [
+    "Services",
+    "Financial Inclusion",
+    "Inclusive growth"
+   ],
+   "score": 65,
+   "band": "high",
+   "why": {
+    "syllabus": 26,
+    "angles": 15,
+    "ap": 0,
+    "importance": 9,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "e6f62496140e",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "11:30",
+   "title": "Gross GST collections rise over 27% to ₹2.16 lakh crore in November",
+   "summary": "The country’s gross Goods and Services Tax (GST) collections grew by over 27 per cent to more than 2.16 lakh crore rupees in November this year, compared to the same month last year. The total gross GST revenue in November last year stood at over 1.70 lakh crore rupees.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "The country’s gross Goods and Services Tax (GST) collections grew by over 27 per cent to more than 2.16 lakh crore rupees in November this year, compared to the same month last year."
+    },
+    {
+     "angle": "Figures",
+     "text": "The total gross GST revenue in November last year stood at over 1.70 lakh crore rupees."
+    }
+   ],
+   "source": "AIR News — Business",
+   "sourceId": "air-business",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [
+    "The Hindu — Economy",
+    "The Hindu — Business",
+    "Mint — Economy"
+   ],
+   "url": "https://newsonair.gov.in/gross-gst-collections-rise-over-27-to-%e2%82%b92-16-lakh-crore-in-november/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C4",
+     "exam": "G1",
+     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
+    },
+    {
+     "code": "G2-M2A-U2",
+     "exam": "G2",
+     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "GST",
+    "Services"
+   ],
+   "score": 63,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 14,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "cc15787670cf",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "07:20",
+   "title": "Delimitation bill LIVE: ‘Are you calling Sharad Pawar, MK Stalin cowards?’ Amit Shah targets Rahul Gandhi",
+   "summary": "Delimitation bill LIVE: Day one saw heated exchanges over delimitation, women's reservation and states' representation. Gaurav Gogoi questioned the timing of the exercise, Amit Shah clashed with KC Venugopal over SC/ST seats, and Akhilesh Yadav challenged the government's intentions.",
+   "facts": [],
+   "source": "Hindustan Times — India",
+   "sourceId": "ht-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.hindustantimes.com/india-news/delimitation-bill-live-updates-parliament-special-sitting-discussion-pm-modi-rahul-gandhi-akhilesh-yadav-bjp-congress-sp-101796088859032.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "History & Culture"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    },
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Bill",
+    "States",
+    "SC",
+    "ST"
+   ],
+   "score": 61,
+   "band": "high",
+   "why": {
+    "syllabus": 26,
+    "angles": 20,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "d37e80fa91b8",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "11:27",
+   "title": "Net GST mop-up rises 16.8% in November despite doubling of refunds",
+   "summary": "Gross GST receipts increased 27.2 per cent to Rs 2.17 trillion, led by a 40.7 per cent surge in import-related revenue, even as refunds more than doubled",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Gross GST receipts increased 27.2 per cent to Rs 2.17 trillion, led by a 40.7 per cent surge in import-related revenue, even as refunds more than doubled"
+    }
+   ],
+   "source": "Business Standard",
+   "sourceId": "bs-top",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.business-standard.com/finance/news/net-gst-mop-up-rises-16-8-in-november-despite-doubling-of-refunds-126120100285_1.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C4",
+     "exam": "G1",
+     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
+    },
+    {
+     "code": "G2-M2A-U2",
+     "exam": "G2",
+     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
+    }
+   ],
+   "topics": [
+    "Railways and multimodal transport"
+   ],
+   "angles": [
+    "Import",
+    "GST"
+   ],
+   "score": 61,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 10,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "1311511b00e2",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "09:35",
+   "title": "PM Modi invokes Mahabharata verse on women’s dignity amid Lok Sabha debate on women’s reservation Bill",
+   "summary": "Voting for the passage of the bills is expected to take place in the House on December 1, 2026",
+   "facts": [],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/pm-modi-invokes-mahabharata-verse-on-womens-dignity-amid-lok-sabha-debate-on-womens-reservation-bill/article71763703.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Bill",
+    "Bills"
+   ],
+   "score": 61,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 10,
+    "ap": 0,
+    "importance": 6,
     "reuse": 15
    }
   },
@@ -347,6 +920,69 @@
    }
   },
   {
+   "id": "250a5633d888",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "12:17",
+   "title": "Parliamentary Affairs Minister denies allegations of MPs being barred from Lok Sabha",
+   "summary": "Parliamentary Affairs Minister Kiren Rijiju has rejected allegations by Congress President and Leader of the Opposition in the Rajya Sabha, Mallikarjun Kharge, that MPs are being prevented from attending the Lok Sabha proceedings during the discussion and voting on the Constitutional Amendment Bill. Talking to reporters on the Parliament premises, the Minister termed the allegations […]",
+   "facts": [],
+   "source": "AIR News — National",
+   "sourceId": "air-national",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/parliamentary-affairs-minister-denies-allegations-of-mps-being-barred-from-lok-sabha/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G1-B1",
+     "exam": "G1",
+     "label": "Indian Constitution - Evolution, Features, Preamble, Fundamental Rights, Fundamental Duties, DPSP, Amendments, Significant Provisions and Basic Structure"
+    },
+    {
+     "code": "G2-M1B-U6",
+     "exam": "G2",
+     "label": "Nature of the Indian Constitution, Constitutional Development, Salient Features, Preamble, Fundamental Rights, DPSP and their Relationship, Fundamental Duties, Amendment, Basic Structure"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill",
+    "Amendment"
+   ],
+   "score": 58,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 9,
+    "reuse": 15
+   }
+  },
+  {
    "id": "bb14e9a9683a",
    "date": "2026-12-01",
    "pubDate": "2026-12-01",
@@ -411,6 +1047,174 @@
    }
   },
   {
+   "id": "a1e8427e0553",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "11:52",
+   "title": "Horse-trading ahead of delimitation bill vote, MPs offered up to ₹130 crore: Rohit Pawar",
+   "summary": "Rohit Pawar raised concerns over the health of Bhiwandi Lok Sabha MP Suresh Mhatre, following reports of his travel to New Delhi for the ongoing Parliament session despite medical warnings",
+   "facts": [],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/maharashtra/horse-trading-ahead-of-delimitation-bill-vote-mps-offered-up-to-130-crore-rohit-pawar/article71763920.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill",
+    "Health",
+    "Reports"
+   ],
+   "score": 56,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 15,
+    "ap": 0,
+    "importance": 2,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "257749b6e9c5",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "11:13",
+   "title": "GST collection jumps 27% to ₹2.16 lakh crore in November on festive demand",
+   "summary": "The latest figures reflect October consumption, with domestic and import-related receipts registering strong growth even as refunds increased sharply",
+   "facts": [],
+   "source": "BusinessLine — Economy",
+   "sourceId": "bl-economy",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindubusinessline.com/economy/gst-collection-jumps-27-to-216-lakh-crore-in-november-on-festive-demand/article71763843.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C4",
+     "exam": "G1",
+     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
+    },
+    {
+     "code": "G2-M2A-U2",
+     "exam": "G2",
+     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Import",
+    "GST"
+   ],
+   "score": 55,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "5c0768e53fbd",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "12:21",
+   "title": "GST collections rise 27% to ₹2.17 trillion in November, driven by import, domestic revenue",
+   "summary": "November marked the fifth month in the current fiscal year in which GST collections crossed the ₹2 trillion-mark.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "November marked the fifth month in the current fiscal year in which GST collections crossed the ₹2 trillion-mark."
+    }
+   ],
+   "source": "Mint — Economy",
+   "sourceId": "mint-economy",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.livemint.com/economy/india-gst-collections-november-2026-rise-27-percent-11796102689947.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C4",
+     "exam": "G1",
+     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
+    },
+    {
+     "code": "G2-M2A-U2",
+     "exam": "G2",
+     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Import",
+    "GST"
+   ],
+   "score": 53,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 4,
+    "reuse": 15
+   }
+  },
+  {
    "id": "776bd2fd4a5b",
    "date": "2026-12-01",
    "pubDate": "2026-12-01",
@@ -456,6 +1260,118 @@
     "reuse": 5
    },
    "lang": "te"
+  },
+  {
+   "id": "bc099fec829c",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "12:03",
+   "title": "Vice President administers oath to ten Rajya Sabha members",
+   "summary": "Vice President and Rajya Sabha Chairman C. Radhakrishnan administered the oath to ten newly elected and re-elected members of the Rajya Sabha at Parliament House in New Delhi. The members from Uttar Pradesh included Shruti Gangwar, Radha Kant Ojha, Ram Prakash Pal, Gopi Krishna Panday, Dharampal Singh, Ram Pratap Singh, Vidya Sagar Sonkar and […]",
+   "facts": [
+    {
+     "angle": "Appointed",
+     "text": "Radhakrishnan administered the oath to ten newly elected and re-elected members of the Rajya Sabha at Parliament House in New Delhi."
+    }
+   ],
+   "source": "AIR News — National",
+   "sourceId": "air-national",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/vice-president-administers-oath-to-ten-rajya-sabha-members/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Vice President",
+    "Members"
+   ],
+   "score": 52,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 3,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "4309ec1e059f",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "12:58",
+   "title": "CM Chandrababu directs officials for wide range of arrangements for visit to Tirupati",
+   "summary": "CM Chandrababu Naidu directs party leaders to organize a grand ‘Nari Shakti-Harathi’ women’s welcome at Daminidu near Tirupati airport for PM Narendra Modi’s December 4 visit after the Women’s Reservation Bill.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/tirupathi/cm-chandrababu-directs-officials-for-wide-range-of-arrangements-for-visit-to-tirupati-1147469",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Geography",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Bill"
+   ],
+   "score": 50,
+   "band": "medium",
+   "why": {
+    "syllabus": 14,
+    "angles": 5,
+    "ap": 20,
+    "importance": 6,
+    "reuse": 5
+   }
   },
   {
    "id": "3e6f99fece49",
@@ -514,6 +1430,165 @@
    }
   },
   {
+   "id": "f100adeeacb3",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "12:46",
+   "title": "Delimitation Bill showdown in Parliament: Fiery showdown in Lok Sabha; PM Modi, Rahul Gandhi set to address; top developments",
+   "summary": "",
+   "facts": [],
+   "source": "Times of India — India",
+   "sourceId": "toi-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/india/delimitation-bill-showdown-in-parliament-fiery-showdown-in-lok-sabha-pm-modi-rahul-gandhi-set-to-address-top-developments/articleshow/136317950.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "History & Culture"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill"
+   ],
+   "score": 50,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "84a0267749d5",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "13:20",
+   "title": "No tap, no toilet, no electricity: families with Tamil roots left behind in a Vijayawada slum for 60 years",
+   "summary": "More than 150 families living opposite the State Housing Corporation’s headquarters finish their dinner before dark, and their children their homework before 7 p.m.",
+   "facts": [],
+   "source": "The Hindu — Andhra Pradesh",
+   "sourceId": "hindu-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [
+    "The Hindu — National",
+    "The Hindu — Vijayawada"
+   ],
+   "url": "https://www.thehindu.com/news/cities/Vijayawada/no-tap-no-toilet-no-electricity-families-with-tamil-roots-left-behind-in-a-vijayawada-slum-for-60-years/article71761746.ece",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G2-M2B-U2",
+     "exam": "G2",
+     "label": "Energy Management - Installed Capacities and Demand, National Energy Policy, National Policy on Biofuels, Bharat Stage Norms, Non-Renewable and Renewable Energy, New Initiatives in the Renewable Sector"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Years",
+    "headquarters"
+   ],
+   "score": 50,
+   "band": "medium",
+   "why": {
+    "syllabus": 12,
+    "angles": 10,
+    "ap": 20,
+    "importance": 3,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "b24410b158f9",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "title": "Centre Moves to Unify Public Health Staffing",
+   "summary": "On 29 November 2026, the Union health ministry directed states and Union Territories to end programme-specific hiring under the National Health Mission and adopt facility",
+   "facts": [],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/centre-moves-to-unify-public-health-staffing/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-F22",
+     "exam": "G1",
+     "label": "Environmental Science - Issues and Concerns, Legal Aspects and Treaties, Biodiversity, Climate Change, Forest and Wildlife, Pollution, Disaster Management, Biotechnology and Nanotechnology, Genetic Engineering, Health and Environment"
+    },
+    {
+     "code": "G2-M2B-U5",
+     "exam": "G2",
+     "label": "Environment and Health - Global Warming, Climate Change, Acid Rain, Ozone Depletion, Ocean Acidification; International Initiatives and India's Role; Sustainable Development; Disease Burden, Epidemics and Pandemics; Healthcare Delivery and Public Health Initiatives"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "States",
+    "Health"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   },
+   "digest": true
+  },
+  {
    "id": "393b718ca86f",
    "date": "2026-12-01",
    "pubDate": "2026-12-01",
@@ -554,6 +1629,58 @@
    "angles": [
     "Export",
     "Exports"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "d125024a25c3",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "11:12",
+   "title": "Parliament proceeding: Speaker breaks away from convention",
+   "summary": "House adjourned only till 2 p.m. at death of LJP member Ram Chandra Paswan",
+   "facts": [],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/parliament-proceeding-speaker-breaks-away-from-convention/article61592897.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Speaker",
+    "Convention"
    ],
    "score": 49,
    "band": "medium",
@@ -619,6 +1746,137 @@
     "angles": 10,
     "ap": 0,
     "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "54ff82f4fe25",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "10:27",
+   "title": "Rahul Gandhi expresses ‘fondness’ for Rijiju in brief late-night meet over delimitation bills",
+   "summary": "LoP Rahul Gandhi tried to convince Kiren Rijiju that he was on the “wrong side” and asked him to consider the implications of an 850-member Parliament.",
+   "facts": [],
+   "source": "Hindustan Times — India",
+   "sourceId": "ht-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.hindustantimes.com/india-news/rahul-gandhi-expresses-fondness-for-kiren-rijiju-in-brief-meet-over-delimitation-bills-parliament-bjp-congress-101796100474369.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "History & Culture"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill",
+    "Bills"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "f4d95e413e36",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "12:23",
+   "title": "Tamil Nadu: CM launches cashless health insurance scheme for senior citizens",
+   "summary": "Tamil Nadu Chief Minister Joseph Vijay launched the Chief Minister’s Senior Citizens Health Insurance Scheme (CMEHIS) at the Mahatma Gandhi Memorial Government Hospital in Tiruchirappalli, where he distributed insurance cards to the first set of beneficiaries. The scheme provides cashless medical treatment without any income ceiling to approximately 38 lakh senior citizens aged 70 and […]",
+   "facts": [
+    {
+     "angle": "Scheme / launch",
+     "text": "Tamil Nadu Chief Minister Joseph Vijay launched the Chief Minister’s Senior Citizens Health Insurance Scheme (CMEHIS) at the Mahatma Gandhi Memorial Government Hospital in Tiruchirappalli, where he distributed insurance cards to the first set of beneficiaries."
+    },
+    {
+     "angle": "Figures",
+     "text": "The scheme provides cashless medical treatment without any income ceiling to approximately 38 lakh senior citizens aged 70 and […]"
+    }
+   ],
+   "source": "AIR News — Regional",
+   "sourceId": "air-national",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/tamil-nadu-cm-launches-cashless-health-insurance-scheme-for-senior-citizens/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "History & Culture",
+   "subjects": [
+    "History & Culture",
+    "Economy",
+    "Science, Tech & Environment",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U2",
+     "exam": "G2",
+     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
+    },
+    {
+     "code": "G2-M2B-U5",
+     "exam": "G2",
+     "label": "Environment and Health - Global Warming, Climate Change, Acid Rain, Ozone Depletion, Ocean Acidification; International Initiatives and India's Role; Sustainable Development; Disease Burden, Epidemics and Pandemics; Healthcare Delivery and Public Health Initiatives"
+    },
+    {
+     "code": "G1-A6",
+     "exam": "G1",
+     "label": "Mahatma Gandhi - Thoughts, Principles, Philosophy and Satyagrahas; Sardar Patel and Subhas Chandra Bose; Dr. B.R. Ambedkar; India after Independence and Reorganisation of States"
+    },
+    {
+     "code": "G2-S1",
+     "exam": "G2",
+     "label": "Screening S1. Indian History"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Health"
+   ],
+   "score": 47,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 3,
     "reuse": 15
    }
   },
@@ -768,6 +2026,57 @@
    "lang": "te"
   },
   {
+   "id": "35c5609f6f67",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "12:16",
+   "title": "Who Is Shyam Sankar? Palantir CTO Shyam Sankar's Reservation Remarks Sparks Row",
+   "summary": "",
+   "facts": [],
+   "source": "NDTV — India",
+   "sourceId": "ndtv-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.ndtv.com/india-news/servile-liar-palantir-cto-shyam-sankars-reservation-comment-sparks-row-12400148#publisher=newsstand",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [],
+   "score": 45,
+   "band": "medium",
+   "why": {
+    "syllabus": 30,
+    "angles": 0,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
    "id": "9b5f397ecdf0",
    "date": "2026-12-01",
    "pubDate": "2026-12-01",
@@ -819,6 +2128,300 @@
    "digest": true
   },
   {
+   "id": "f0197903aa5c",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "10:52",
+   "title": "India eyes early-2027 launch of PSLV workhorse rocket after two failures",
+   "summary": "India’s space agency plans to try again at launching its workhorse rocket early next year, people familiar with the matter told Bloomberg.",
+   "facts": [],
+   "source": "Hindustan Times — India",
+   "sourceId": "ht-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.hindustantimes.com/india-news/india-isro-eyes-early-january-2027-launch-of-pslv-workhorse-rocket-after-two-failures-101796102107776.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-F20",
+     "exam": "G1",
+     "label": "Technology in Space and Defence - Indian Space Programme, ISRO, Satellite Programmes, IRNSS, IRS, Defence and Academic Satellites, DRDO"
+    },
+    {
+     "code": "G2-M2B-U1",
+     "exam": "G2",
+     "label": "Technology Missions, Policies and Applications - National S&T Policy"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Rocket"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "ac2d56f3ff39",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "11:47",
+   "title": "Nomura pegs India 2027 GDP growth at 6.8%; warns of inflation risk",
+   "summary": "Inflation pressures, Nomura said, are likely to continue at least till mid-2027 led by higher food prices.",
+   "facts": [],
+   "source": "Business Standard",
+   "sourceId": "bs-top",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.business-standard.com/markets/news/nomura-pegs-india-2027-gdp-growth-at-6-8-warns-of-inflation-risk-126120100322_1.html",
+   "bucket": "dynamic",
+   "scope": "dynamic",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C4",
+     "exam": "G1",
+     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
+    },
+    {
+     "code": "G2-M2A-U2",
+     "exam": "G2",
+     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
+    },
+    {
+     "code": "G1-C2",
+     "exam": "G1",
+     "label": "National Income and its Concepts; India's National Accounts; Demographic Issues; Poverty and Inequalities; Occupational Structure and Unemployment; Employment and Poverty Eradication Schemes; Rural and Urban Development"
+    },
+    {
+     "code": "G2-M2A-U1",
+     "exam": "G2",
+     "label": "Structure of the Indian Economy, Economic Planning and Policy - National Income, Occupational Pattern, Growth vs Development, Planning Strategy, New Economic Reforms 1991, Decentralization of Financial Resources, NITI Aayog"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "GDP"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "1cdfd9481d38",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "11:30",
+   "title": "RBI trims record short dollar forward book to $231.38 billion in October",
+   "summary": "The position declined for the first time since June as the central bank reduced contracts maturing within one year, while longer-dated shorts remained broadly unchanged",
+   "facts": [
+    {
+     "angle": "Firsts / records",
+     "text": "The position declined for the first time since June as the central bank reduced contracts maturing within one year, while longer-dated shorts remained broadly unchanged"
+    }
+   ],
+   "source": "Business Standard",
+   "sourceId": "bs-top",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.business-standard.com/finance/news/rbi-net-short-dollar-forward-position-october-2026-126120100288_1.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-C4",
+     "exam": "G1",
+     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
+    },
+    {
+     "code": "G2-M2A-U2",
+     "exam": "G2",
+     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "RBI"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "edf9db1f9ec4",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "13:43",
+   "title": "Powerful storm threatens Southern California; flash flood warning issued",
+   "summary": "Residents of Los Angeles and other parts of California in the US are bracing for a powerful storm threatening the region. The National Weather Service has warned of significant flash flooding across parts of Southern California and urged people to take the warnings seriously. Evacuation warnings have been issued for several areas in Los Angeles […]",
+   "facts": [],
+   "source": "AIR News — International",
+   "sourceId": "air-international",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/powerful-storm-threatens-southern-california-flash-flood-warning-issued/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G1-D2",
+     "exam": "G1",
+     "label": "Physical Geography of the World, India and Andhra Pradesh - Physical Divisions, Earthquakes, Landslides, Drainage, Climate and Monsoon, Vegetation, Parks and Sanctuaries, Soils, Rocks and Minerals"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 42,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 0,
+    "ap": 0,
+    "importance": 3,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "0841888e1d7b",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "12:40",
+   "title": "MY Bharats Week 11 of Nasha Mukt Yuva for Viksit Bharat campaign mobilises over 2.68 lakh participants across 36 States/UTs",
+   "summary": "A key highlight of the week was the 100th edition of Fit India Sundays on Cycle , which drew 2,59,754 participants across 787 programmes. Union Minister of Youth Affairs and Sports and Labour & Employment, Dr. Mansukh Mandaviya, joined participants at Pune, Maharashtra, to mark the occasion. Week 11 also featured ‘Nasha Mukt Yuva for Viksit Bharat Par Paricharcha’ under the Neighbourhood Youth Parliament initiative.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Programmes marking 100th edition of Fit India Sundays on Cycle draw over 2.59 lakh participants MY Bharat, in collaboration with the Sports Authority of India (SAI) and partner organisations, organised the 100th edition of Fit India Sundays on Cycle at 785 locations across 36 States and Union Ter…"
+    },
+    {
+     "angle": "Figures",
+     "text": "A total of 592 key dignitaries were recorded across various categories, including 12 Ministers, Governors and Lieutenant Governors, 115 elected representatives and 57 sportspersons, athletes and youth icons."
+    },
+    {
+     "angle": "Figures",
+     "text": "The celebrations featured 89 flagship locations in collaboration with Fit India/SAI, the engagement of 903 MY Bharat Youth Volunteers and 496 local social media influencers."
+    },
+    {
+     "angle": "Figures",
+     "text": "Launched on 17.12.2024 with the message ‘Pollution Ka Solution’, Fit India Sundays on Cycle has evolved into a nationwide fitness movement, recording cumulative participation of over 40 lakh across 100 editions."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Youth Affairs and Sports",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344154&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Features",
+    "Union Minister",
+    "States"
+   ],
+   "score": 41,
+   "band": "medium",
+   "why": {
+    "syllabus": 18,
+    "angles": 15,
+    "ap": 0,
+    "importance": 3,
+    "reuse": 5
+   }
+  },
+  {
    "id": "300e4ef90d60",
    "date": "2026-12-01",
    "pubDate": "2026-12-01",
@@ -866,6 +2469,61 @@
     "reuse": 15
    },
    "digest": true
+  },
+  {
+   "id": "eddedf278fec",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "09:27",
+   "title": "Andhra woman gets Rs 5.13 lakh over MBA refund after quitting course",
+   "summary": "A consumer commission in Andhra Pradesh directed Vishva Vishwani Institute to refund Rs 5.13 lakh to a student. The refund includes Rs 2.63 lakh paid for the MBA course and an additional Rs 2.5 lakh for mental distress. The student complained about the lack of separate classrooms and inconvenient transport services. Despite repeated requests, the institute failed to refund the amount, leading to the complaint.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "A consumer commission in Andhra Pradesh directed Vishva Vishwani Institute to refund Rs 5.13 lakh to a student."
+    },
+    {
+     "angle": "Figures",
+     "text": "The refund includes Rs 2.63 lakh paid for the MBA course and an additional Rs 2.5 lakh for mental distress."
+    }
+   ],
+   "source": "Times of India — Top stories",
+   "sourceId": "toi-top",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/city/vijayawada/andhra-woman-quits-hyderabad-mba-course-citing-mixed-classrooms-and-two-hour-bus-commute-that-aggravated-her-back-pain-institute-fails-to-refund-rs-2-63-lakh-commission-panel-orders-rs-2-63-lakh-refund-and-rs-2-5-lakh-compensation-with-9-interest/articleshow/136312966.cms",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G1-D4",
+     "exam": "G1",
+     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Services"
+   ],
+   "score": 35,
+   "band": "low",
+   "why": {
+    "syllabus": 6,
+    "angles": 5,
+    "ap": 20,
+    "importance": 2,
+    "reuse": 2
+   }
   },
   {
    "id": "b01ad65c167e",
@@ -2053,120 +3711,6 @@
    "ministry": "",
    "alsoIn": [],
    "url": "https://www.gktoday.in/netanyahu-offers-eisenkot-first-place-in-israeli-unity-government/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [],
-   "score": 0,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "7439423788b7",
-   "date": "2026-12-01",
-   "pubDate": "2026-12-01",
-   "title": "Regulations on Commercial Communications in India",
-   "summary": "Commercial communication rules balance legitimate business and service-related calls with protection from unsolicited commercial communication (UCC).",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/regulations-on-commercial-communications-in-india/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [],
-   "score": 0,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "02e69fe6ae38",
-   "date": "2026-12-01",
-   "pubDate": "2026-12-01",
-   "title": "Study Proposes Earth-Mass Planet Beyond Neptune",
-   "summary": "A study published on 23 November 2026 in Monthly Notices of the Royal Astronomical Society proposes a hypothetical planet beyond Neptune, dubbed Planet X2 or PX2.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/study-proposes-earth-mass-planet-beyond-neptune/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [],
-   "score": 0,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "5dd094914ea4",
-   "date": "2026-12-01",
-   "pubDate": "2026-12-01",
-   "title": "Types of Industrial Waste and Their Utilisation in India",
-   "summary": "Industrial waste includes solid, liquid and gaseous byproducts from industrial activity. Managing these materials through reduction, reuse, recycling and resource recover",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/types-of-industrial-waste-and-their-utilisation-in-india/",
    "bucket": "national",
    "scope": "national",
    "ap": false,
