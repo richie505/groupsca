@@ -1,12 +1,12 @@
 {
  "version": 1,
  "date": "2026-12-02",
- "updated": "2026-12-02T04:49:00.207Z",
+ "updated": "2026-12-02T11:33:10.917Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 46,
+   "found": 61,
    "error": null
   },
   {
@@ -18,8 +18,8 @@
   {
    "id": "pib-hyderabad",
    "name": "PIB Hyderabad",
-   "found": 0,
-   "error": "no items parsed"
+   "found": 3,
+   "error": null
   },
   {
    "id": "air",
@@ -54,7 +54,7 @@
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 45,
+   "found": 47,
    "error": null
   },
   {
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 9,
+   "found": 10,
    "error": null
   },
   {
@@ -180,7 +180,7 @@
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 152,
+   "found": 154,
    "error": null
   },
   {
@@ -209,6 +209,66 @@
   }
  ],
  "items": [
+  {
+   "id": "8cffbb05e2cc",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "13:52",
+   "title": "Culture Minister Gajendra Singh Shekhawat announces digitisation of inscriptions at Tirumala temple",
+   "summary": "Culture Minister Gajendra Singh Shekhawat has informed that the Archaeological Survey of India (ASI) has commenced the work of copying inscriptions at the sacred Śrī Veṅkaṭeśvara Temple, Tirumala. 25 members of ASI’s Epigraphy Branch are participating in this exercise. In a social media post, Mr Shekhawat said that these inscriptions, carrying the legacy of […]",
+   "facts": [],
+   "source": "AIR News — Regional",
+   "sourceId": "air-national",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/culture-minister-gajendra-singh-shekhawat-announces-digitisation-of-inscriptions-at-tirumala-temple/",
+   "bucket": "ap",
+   "scope": "dynamic",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "History & Culture",
+   "subjects": [
+    "History & Culture"
+   ],
+   "units": [
+    {
+     "code": "G2-S1",
+     "exam": "G2",
+     "label": "Screening S1. Indian History"
+    },
+    {
+     "code": "G1-A1",
+     "exam": "G1",
+     "label": "Indus Valley Civilization, Vedic Age, Mahajanapadas, Jainism & Buddhism, Magadha, Mauryas, Foreign Invasions, Kushanas, Satavahanas, Sangam Age, Sungas, Gupta Empire"
+    },
+    {
+     "code": "G2-M1A-U2",
+     "exam": "G2",
+     "label": "Major and Minor Dynasties of Andhradesa between the 11th and 16th Centuries A.D. - Socio-Religious and Economic Conditions, Growth of Telugu Language and Literature, Art and Architecture"
+    }
+   ],
+   "topics": [
+    "Tirumala Tirupati Devasthanams (TTD)"
+   ],
+   "angles": [
+    "Inscription",
+    "Members",
+    "Post"
+   ],
+   "score": 83,
+   "band": "critical",
+   "why": {
+    "syllabus": 30,
+    "angles": 15,
+    "ap": 20,
+    "importance": 3,
+    "reuse": 15
+   }
+  },
   {
    "id": "acc5d5ece69c",
    "date": "2026-12-02",
@@ -346,6 +406,184 @@
    }
   },
   {
+   "id": "1fc351c77ffb",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "10:40",
+   "title": "AP CM Chandrababu Naidu urges leaders to promote women reservation bill",
+   "summary": "Chandrababu Naidu said that the Telugu Desam Party had promoted women for the last four and a half decades.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/ap-cm-chandrababu-naidu-urges-leaders-to-promote-women-reservation-bill-1147732",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Bill"
+   ],
+   "score": 70,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "49331a701798",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "14:04",
+   "title": "Leaders across parties express views on passage of Women’s Reservation Bill in Lok Sabha",
+   "summary": "Union Cabinet Minister Shivraj Singh Chouhan congratulated Prime Minister Narendra Modi on the passage of the Constitution 132nd Amendment Bill, also named Nari Shakti Vandan Adhiniyam, in the Lok Sabha, describing it as complete justice for women of the country. Talking to the media at the Parliament premises, Mr Chouhan criticised the Leader of […]",
+   "facts": [],
+   "source": "AIR News — National",
+   "sourceId": "air-national",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/leaders-across-parties-express-views-on-passage-of-nari-shakti-vandan-adhiniyam/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Bill",
+    "Constitution",
+    "Amendment"
+   ],
+   "score": 69,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 15,
+    "ap": 0,
+    "importance": 9,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "50b82a738b45",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "16:58",
+   "title": "Rajya Sabha takes up Constitution (132nd Amendment), Delimitation & UTs Laws Bills for consideration and passing",
+   "summary": "The Rajya Sabha has taken up the Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, the Delimitation Bill, 2026 and the Union Territories Laws (Amendment) Bill, 2026 for consideration and passing. Law and Justice Minister Arjun Ram Meghwal moved the Constitution Amendment Bill and the Delimitation Bill, 2026. Union Minister of State for Home Nityanand […]",
+   "facts": [],
+   "source": "AIR News — National",
+   "sourceId": "air-national",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/rajya-sabha-takes-up-constitution-132nd-amendment-delimitation-uts-laws-bills-for-consideration-and-passing/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill",
+    "Bills",
+    "Union Minister",
+    "Constitution",
+    "Amendment"
+   ],
+   "score": 68,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 9,
+    "reuse": 15
+   }
+  },
+  {
    "id": "cc03f8fd0273",
    "date": "2026-12-02",
    "pubDate": "2026-12-02",
@@ -405,6 +643,190 @@
    }
   },
   {
+   "id": "9582a000bbba",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "14:54",
+   "title": "Pernod takes India to court over bulk Scotch imports amid India-UK standoff",
+   "summary": "The liquor maker has challenged the terms for releasing bulk Scotch shipments from Indian ports, even as a dispute over tariff concessions under the India-UK trade pact remains unresolved",
+   "facts": [
+    {
+     "angle": "Agreement / MoU",
+     "text": "The liquor maker has challenged the terms for releasing bulk Scotch shipments from Indian ports, even as a dispute over tariff concessions under the India-UK trade pact remains unresolved"
+    }
+   ],
+   "source": "Business Standard",
+   "sourceId": "bs-top",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.business-standard.com/industry/news/pernod-takes-india-to-court-over-bulk-scotch-imports-amid-india-uk-standoff-126120200588_1.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "trade",
+    "Import",
+    "Remains",
+    "Pact",
+    "Imports"
+   ],
+   "score": 63,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 4,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "b3de0bd286ec",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "14:18",
+   "title": "After Lok Sabha passage, Delimitation Bill heads to Rajya Sabha",
+   "summary": "The focus shifts to the Rajya Sabha as the 132nd Constitutional Amendment Bill, linked to women’s reservation and delimitation, comes up for debate. With the NDA appearing short of the two-thirds majority required for a constitutional amendment on its own, attention has turned to support from regional parties, possible cross-voting and the Opposition’s strategy in the Upper House.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "This explainer breaks down the numbers, the political stakes, and what to watch for as Parliament debates one of the most consequential constitutional measures in recent years."
+    }
+   ],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/videos/after-lok-sabha-passage-delimitation-bill-heads-to-rajya-sabha/article71768432.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G1-B1",
+     "exam": "G1",
+     "label": "Indian Constitution - Evolution, Features, Preamble, Fundamental Rights, Fundamental Duties, DPSP, Amendments, Significant Provisions and Basic Structure"
+    },
+    {
+     "code": "G2-M1B-U6",
+     "exam": "G2",
+     "label": "Nature of the Indian Constitution, Constitutional Development, Salient Features, Preamble, Fundamental Rights, DPSP and their Relationship, Fundamental Duties, Amendment, Basic Structure"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Years",
+    "Bill",
+    "Amendment"
+   ],
+   "score": 62,
+   "band": "high",
+   "why": {
+    "syllabus": 26,
+    "angles": 15,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "3d803918003c",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "11:22",
+   "title": "AP Panchayat Elections 2026: Third-phase panchayat polls peaceful in NTR district",
+   "summary": "AP Panchayat Elections 2026: Tribal women turn out in large numbers; 40 per cent polling recorded in Tiruvuru division by 10 am",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "AP Panchayat Elections 2026: Tribal women turn out in large numbers; 40 per cent polling recorded in Tiruvuru division by 10 am"
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/ap-panchayat-elections-2026-third-phase-panchayat-polls-peaceful-in-ntr-district-1147738",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    },
+    {
+     "code": "G2-M1B-U10",
+     "exam": "G2",
+     "label": "Centralization vs Decentralization; Community Development Programme; Balwant Rai Mehta and Ashok Mehta Committees; 73rd and 74th Constitutional Amendment Acts and their Implementation"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 61,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 0,
+    "ap": 20,
+    "importance": 2,
+    "reuse": 15
+   }
+  },
+  {
    "id": "e5c438849a3b",
    "date": "2026-12-02",
    "pubDate": "2026-12-02",
@@ -451,6 +873,129 @@
     "Bill",
     "Constitution",
     "Amendment"
+   ],
+   "score": 60,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 15,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "ad0e5f9935b7",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "16:15",
+   "title": "Meghwal tables three bills on women’s reservation and delimitation in Rajya Sabha",
+   "summary": "Law Minister urges members to pass the legislation by consensus, describing women’s reservation as a historic step towards political justice",
+   "facts": [],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/meghwal-on-womens-reservation/article71768617.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Bill",
+    "Members",
+    "Bills"
+   ],
+   "score": 60,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 15,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "9d544fba2a02",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "14:38",
+   "title": "Palaniswami expresses happiness over Lok Sabha passing delimitation Bill",
+   "summary": "Thanking Union Minister for Home Amit Shah, Mr. Palaniswami congratulated Prime Minister Narendra Modi for the passage of the Bills, which, he called, a “significant milestone”",
+   "facts": [],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-expresses-happiness-over-lok-sabha-passing-delimitation-bill/article71767834.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill",
+    "Bills",
+    "Union Minister"
    ],
    "score": 60,
    "band": "high",
@@ -569,6 +1114,231 @@
     "angles": 0,
     "ap": 20,
     "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "cce23c690e5c",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "15:10",
+   "title": "Stable governments, 40 pc women MPs soon in Parliament: Andhra CM Naidu",
+   "summary": "Stable governments, 40 pc women MPs soon in Parliament: Andhra CM Naidu",
+   "facts": [],
+   "source": "Hindustan Times — India",
+   "sourceId": "ht-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.hindustantimes.com/india-news/stable-governments-40-pc-women-mps-soon-in-parliament-andhra-cm-naidu-101796204417946.html",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 59,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "13bb184cabe5",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "16:01",
+   "title": "NCP (SP) Supriya Sule defends party’s support for Delimitation Bill in Parliament",
+   "summary": "NCP (SP) leader Supriya Sule today defended her party’s decision to support the Delimitation Bill in Parliament, asserting that the legislation serves the national interest and advances women’s representation. Amid growing friction with opposition allies after it supported the delimitation bill, Ms Sule maintained that she remains firmly a part of the INDIA bloc. […]",
+   "facts": [],
+   "source": "AIR News — Regional",
+   "sourceId": "air-national",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/ncp-sp-supriya-sule-defends-partys-support-for-delimitation-bill-in-parliament/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Remains",
+    "Bill"
+   ],
+   "score": 58,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 9,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "c660f271f52f",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "13:58",
+   "title": "Parliamentary Affairs Minister Kiren Rijiju calls passage of Women’s Reservation Bills a victory for entire country",
+   "summary": "Union Parliamentary Affairs Minister Kiren Rijiju said that the Women’s Reservation and Delimitation Bills, which increase the number of seats in Parliament and State Assemblies, should not be seen as a victory of the BJP or the NDA but as a victory for the entire country. Speaking to reporters at Parliament premises, Mr Rijiju expressed […]",
+   "facts": [],
+   "source": "AIR News — National",
+   "sourceId": "air-national",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/parliamentary-affairs-minister-kiren-rijiju-calls-passage-of-womens-reservation-bills-a-victory-for-entire-country/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Bill",
+    "Bills"
+   ],
+   "score": 58,
+   "band": "medium",
+   "why": {
+    "syllabus": 30,
+    "angles": 10,
+    "ap": 0,
+    "importance": 3,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "315aa570df9d",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "13:36",
+   "title": "PM Modi calls Women’s Reservation bill as landmark moment for women in India",
+   "summary": "Prime Minister Narendra Modi has described the passing of the Women’s Reservation bill as a landmark moment for women in India and for generations to come. The Prime Minister said this while sharing an article written by Union Minister Nirmala Sitharaman. In her article, the Union Minister writes about the long journey towards women’s […]",
+   "facts": [],
+   "source": "AIR News — National",
+   "sourceId": "air-national",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/pm-modi-calls-womens-reservation-bill-as-landmark-moment-for-women-in-india/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Bill",
+    "Union Minister"
+   ],
+   "score": 58,
+   "band": "medium",
+   "why": {
+    "syllabus": 30,
+    "angles": 10,
+    "ap": 0,
+    "importance": 3,
     "reuse": 15
    }
   },
@@ -774,6 +1544,295 @@
    }
   },
   {
+   "id": "71a72f72fc5d",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "12:57",
+   "title": "Madhya Pradesh HC cancels 2 poaching cases against wildlife conservationist group’s CEO",
+   "summary": "The high court cancelled two Preliminary Offence Reports registered against Kartick Satyanarayan, chief executive of the conservation group Wildlife SOS",
+   "facts": [],
+   "source": "Hindustan Times — India",
+   "sourceId": "ht-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.hindustantimes.com/india-news/madhya-pradesh-hc-cancels-2-poaching-cases-against-wildlife-conservationist-group-s-ceo-101796196469423.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment",
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-M2B-U3",
+     "exam": "G2",
+     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
+    },
+    {
+     "code": "G1-F22",
+     "exam": "G1",
+     "label": "Environmental Science - Issues and Concerns, Legal Aspects and Treaties, Biodiversity, Climate Change, Forest and Wildlife, Pollution, Disaster Management, Biotechnology and Nanotechnology, Genetic Engineering, Health and Environment"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [
+    "Wildlife and forest governance",
+    "High Courts and judicial infrastructure"
+   ],
+   "angles": [
+    "High Court",
+    "Reports"
+   ],
+   "score": 55,
+   "band": "medium",
+   "why": {
+    "syllabus": 30,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "4e05d4f7df5d",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "13:03",
+   "title": "Prudent debt management: Average maturity of Centre’s securities rises to 19 years: RBI Dy Guv Jain",
+   "summary": "RBI Deputy Governor Rohit Jain has called for stronger market liquidity and collaboration to support India’s expanding domestic debt market.",
+   "facts": [],
+   "source": "BusinessLine — Economy",
+   "sourceId": "bl-economy",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindubusinessline.com/money-and-banking/prudent-debt-management-average-maturity-of-centres-securities-rises-to-19-years-rbi-dy-guv-jain/article71768172.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-C4",
+     "exam": "G1",
+     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
+    },
+    {
+     "code": "G2-M2A-U2",
+     "exam": "G2",
+     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Years",
+    "Governor",
+    "RBI"
+   ],
+   "score": 54,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 15,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "637e4334a0c4",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "16:10",
+   "title": "Amazon rejects engineer over Iranian citizenship; tribunal awards him C$15k",
+   "summary": "Mohammadhasan Owlia, an engineer from Canada, was denied a position at Amazon due to the company's adherence to US export regulations affecting citizens from specific nations, including Iran. Following a ruling from Ontario's Human Rights Tribunal, Amazon was deemed to have discriminated against Owlia unlawfully.",
+   "facts": [],
+   "source": "Times of India — Top stories",
+   "sourceId": "toi-top",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/world/rest-of-world/a-software-engineer-with-a-valid-canadian-work-permit-passed-amazons-technical-assessment-but-was-dropped-over-his-iranian-citizenship-an-ontario-tribunal-has-awarded-him-c15000-and-ordered-policy-changes/articleshow/136367389.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-B4",
+     "exam": "G1",
+     "label": "Impact of Liberalization, Privatization and Globalization on Governance; Statutory, Regulatory and Quasi-Judicial Bodies"
+    },
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Award",
+    "Export",
+    "Tribunal",
+    "Human Rights"
+   ],
+   "score": 53,
+   "band": "medium",
+   "why": {
+    "syllabus": 18,
+    "angles": 20,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "ee5839de920a",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "11:36",
+   "title": "Prime Minister shares an article on the journey towards women’s reservation and its significance",
+   "summary": "02 DEC 2026 11:36AM by PIB Delhi The Prime Minister, Shri Narendra Modi has shared an article written by Union Minister, Smt. Nirmala Sitharaman. The article highlights the long journey towards women’s reservation and the significance of the recent Lok Sabha vote.",
+   "facts": [],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Prime Minister's Office",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344618&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice",
+    "AP Panchayati Raj and local bodies"
+   ],
+   "angles": [
+    "Union Minister"
+   ],
+   "score": 53,
+   "band": "medium",
+   "why": {
+    "syllabus": 30,
+    "angles": 5,
+    "ap": 0,
+    "importance": 3,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "665c7c648a06",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "15:35",
+   "title": "Mint Explainer | RBI’s dilemma: 25-bps or 50-bps rate hike?",
+   "summary": "India’s economy has surprised on the upside, while inflation remains above the RBI’s comfort zone. That combination could prompt the Monetary Policy Committee to deliver a larger rate hike. The question is whether it would be 25 bps or 50 bps",
+   "facts": [],
+   "source": "Mint — Economy",
+   "sourceId": "mint-economy",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.livemint.com/economy/rbi-mpc-repo-rate-hike-interest-rate-hike-inflation-india-gdp-growth-11796196893134.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C4",
+     "exam": "G1",
+     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
+    },
+    {
+     "code": "G2-M2A-U2",
+     "exam": "G2",
+     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
+    }
+   ],
+   "topics": [
+    "RBI and monetary policy"
+   ],
+   "angles": [
+    "Remains",
+    "RBI"
+   ],
+   "score": 51,
+   "band": "medium",
+   "why": {
+    "syllabus": 26,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
    "id": "53771b200bf2",
    "date": "2026-12-02",
    "pubDate": "2026-12-02",
@@ -834,6 +1893,184 @@
     "angles": 10,
     "ap": 0,
     "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "59b8f97c581e",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "16:16",
+   "title": "Waiting for Census would have delayed women's quota beyond next Lok Sabha polls: Sitharaman",
+   "summary": "“Today, as we bring this bill forward to make 33% reservation for women a reality, this House is not conferring a favour to our women,” Sitharaman said.",
+   "facts": [],
+   "source": "Hindustan Times — India",
+   "sourceId": "ht-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.hindustantimes.com/india-news/waiting-for-census-would-have-delayed-womens-quota-beyond-next-lok-sabha-polls-sitharaman-101796208080063.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Geography",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G1-C2",
+     "exam": "G1",
+     "label": "National Income and its Concepts; India's National Accounts; Demographic Issues; Poverty and Inequalities; Occupational Structure and Unemployment; Employment and Poverty Eradication Schemes; Rural and Urban Development"
+    },
+    {
+     "code": "G1-D3",
+     "exam": "G1",
+     "label": "Social Geography of the World, India and Andhra Pradesh - Distribution, Density, Growth, Sex Ratio, Literacy, Occupational Structure, SC/ST Population, Rural-Urban Components, Racial/Tribal/Religious/Linguistic Groups, Urbanisation, Migration and Metropolitan Regions"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Bill",
+    "Census"
+   ],
+   "score": 51,
+   "band": "medium",
+   "why": {
+    "syllabus": 26,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "ac5d1bd7b892",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "13:57",
+   "title": "BJD announces support for delimitation Bill in Rajya Sabha",
+   "summary": "",
+   "facts": [],
+   "source": "Times of India — India",
+   "sourceId": "toi-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/india/bjd-announces-support-for-delimitation-bill-in-rajya-sabha/articleshow/136365965.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill"
+   ],
+   "score": 50,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "590caa0dac06",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "14:31",
+   "title": "Delimitation Bill in Lok Sabha: All our MPs voted against it, says Tejashwi Yadav",
+   "summary": "Tejashwi Yadav added that no leaders in the country have sacrificed more than RJD and his father Lalu Prasad",
+   "facts": [],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/bihar/delimitation-bill-in-lok-sabha-all-our-mps-voted-against-it-says-tejashwi-yadav/article71768442.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill"
+   ],
+   "score": 50,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 6,
     "reuse": 15
    }
   },
@@ -947,6 +2184,120 @@
    }
   },
   {
+   "id": "43b58d860f49",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "14:53",
+   "title": "ADAPT honours 14 achievers, disability rights advocates at annual awards in Mumbai",
+   "summary": "Award recipients highlight the need for accessible infrastructure, equal opportunities and greater social inclusion for persons with disabilities",
+   "facts": [
+    {
+     "angle": "Award",
+     "text": "Award recipients highlight the need for accessible infrastructure, equal opportunities and greater social inclusion for persons with disabilities"
+    }
+   ],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/cities/mumbai/adapt-honours-14-achievers-disability-rights-advocates-at-annual-awards-in-mumbai/article71766386.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Award",
+    "PERSONS"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "826beff36a6a",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "11:29",
+   "title": "Rajya Sabha begins session on delimitation Bills; PM Modi, Nadda present in house",
+   "summary": "",
+   "facts": [],
+   "source": "Times of India — India",
+   "sourceId": "toi-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/india/rajya-sabha-begins-session-on-delimitation-bills-pm-modi-nadda-present-in-house/articleshow/136360901.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill",
+    "Bills"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
    "id": "e031982621b4",
    "date": "2026-12-02",
    "pubDate": "2026-12-02",
@@ -1000,6 +2351,194 @@
     "angles": 10,
     "ap": 0,
     "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "f19b0768552b",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "14:41",
+   "title": "Unwell Sharad Pawar wouldn’t attend Rajya Sabha for vote on delimitation-linked bills: Supriya Sule",
+   "summary": "Supriya Sule, who flew to Mumbai from Delhi and met her father, said doctors advised Sharad Pawar against travelling",
+   "facts": [],
+   "source": "Hindustan Times — India",
+   "sourceId": "ht-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.hindustantimes.com/india-news/unwell-sharad-pawar-wouldn-t-attend-rajya-sabha-for-vote-on-delimitation-linked-bills-supriya-sule-101796202710571.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill",
+    "Bills"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "9a7ba4b47082",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "12:09",
+   "title": "Chief Labour Commissioner (Central) engages with Hindustan Petroleum Corporation Limited to strengthen implementation of Labour Codes and enhance stakeholder consultation",
+   "summary": "The meeting was organised as part of the series of one-to-one interactions being undertaken by the Office of the CLC(C) with various Ministries, Departments and Central Public Sector Undertakings to facilitate effective implementation of the Labour Codes, promote compliance and strengthen institutional coordination. Hindustan Petroleum Corporation Limited (HPCL) was represented by Shri K.S.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Emphasis was also laid on strengthening occupational safety practices through timely accident reporting, enhancing welfare measures for workers, particularly women workers and contract workers, including appropriate facilities for night shifts."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Labour & Employment",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344629&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-B4",
+     "exam": "G1",
+     "label": "Impact of Liberalization, Privatization and Globalization on Governance; Statutory, Regulatory and Quasi-Judicial Bodies"
+    },
+    {
+     "code": "G1-F19",
+     "exam": "G1",
+     "label": "Information and Communication Technology - Nature and Scope, ICT in Daily Life, ICT and Industry, ICT and Governance, Netiquettes, Cyber Security"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [
+    "Labour codes and industrial relations"
+   ],
+   "angles": [],
+   "score": 48,
+   "band": "medium",
+   "why": {
+    "syllabus": 30,
+    "angles": 0,
+    "ap": 0,
+    "importance": 3,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "175f06342dcf",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "15:48",
+   "title": "India’s food security programmes reach nearly 100 crore people: NITI Aayog",
+   "summary": "India’s food and nutrition security programmes are now reaching nearly 100 crore people, marking a significant expansion of the country’s social protection network. NITI Aayog Vice-Chairperson Dr. Ashok Kumar Lahiri highlighted this achievement while releasing a compendium developed jointly by NITI Aayog and the United Nations World Food Programme. Addressing the gathering, Dr. Lahiri […]",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "India’s food and nutrition security programmes are now reaching nearly 100 crore people, marking a significant expansion of the country’s social protection network."
+    }
+   ],
+   "source": "AIR News — National",
+   "sourceId": "air-national",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/indias-food-security-programmes-reach-nearly-100-crore-people-niti-aayog/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Polity, Society & IR",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-C1",
+     "exam": "G1",
+     "label": "Basic Characteristics of the Indian Economy; Planning since Independence; NITI Aayog; Growth and Distributive Justice; HDI; Environmental Degradation; Sustainable Development"
+    },
+    {
+     "code": "G2-M2A-U1",
+     "exam": "G2",
+     "label": "Structure of the Indian Economy, Economic Planning and Policy - National Income, Occupational Pattern, Growth vs Development, Planning Strategy, New Economic Reforms 1991, Decentralization of Financial Resources, NITI Aayog"
+    },
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    },
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "NITI Aayog"
+   ],
+   "score": 47,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 3,
     "reuse": 15
    }
   },
@@ -1073,6 +2612,250 @@
    }
   },
   {
+   "id": "5935434c19cb",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "14:47",
+   "title": "TRAI hosts ITU Workshop on Telecommunication Service Quality and ITU Regional Group meeting",
+   "summary": "02 DEC 2026 2:47PM by PIB Delhi The Telecom Regulatory Authority of India (TRAI), in collaboration with the International Telecommunication Union (ITU), today held a workshop on “Telecommunication Service Quality” in Hyderabad. The International Telecommunication Union (ITU) is a body under the United Nations for information and communication technologies (ICTs).",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "The workshop brought together representatives from governments and regulatory authorities, the ITU, service providers, standards bodies, academia, measurement solution providers, and other experts from around the world to discuss evolving approaches to measuring, assuring, and improving Quality o…"
+    },
+    {
+     "angle": "Figures",
+     "text": "The workshop and the inaugural meeting of the ITU-T Study Group 12 Regional Group for Asia and the Pacific are expected to strengthen cooperation among administrations and stakeholders, facilitate exchange of implementation experience and contribute Asia-Pacific perspectives to global standardisa…"
+    },
+    {
+     "angle": "Figures",
+     "text": "Over 150 delegates are attending, including representatives from ITU, DoT, service providers, measurement tool vendors such as Opensignal, Infovista, Mozark, RedMango, Rohde & Schwarz and Keysight Technologies, and senior officials from India and peer nations across the ITU membership."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Communications",
+   "alsoIn": [
+    "PIB Hyderabad"
+   ],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344707&reg=3&lang=1",
+   "bucket": "international",
+   "scope": "international",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-B4",
+     "exam": "G1",
+     "label": "Impact of Liberalization, Privatization and Globalization on Governance; Statutory, Regulatory and Quasi-Judicial Bodies"
+    },
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    },
+    {
+     "code": "G1-F19",
+     "exam": "G1",
+     "label": "Information and Communication Technology - Nature and Scope, ICT in Daily Life, ICT and Industry, ICT and Governance, Netiquettes, Cyber Security"
+    },
+    {
+     "code": "G2-M2B-U1",
+     "exam": "G2",
+     "label": "Technology Missions, Policies and Applications - National S&T Policy"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Communication technologies"
+   ],
+   "score": 47,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 3,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "b5e7bfdfc40e",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "title": "MoRTH Revises Highway Tender Rules to Screen Out Weak Contractors",
+   "summary": "The Ministry of Road Transport and Highways (MoRTH) has proposed a comprehensive revision of tender rules for national highway projects.",
+   "facts": [],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/morth-revises-highway-tender-rules-to-screen-out-weak-contractors/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G1-D4",
+     "exam": "G1",
+     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [
+    "National Highways and land use"
+   ],
+   "angles": [
+    "Highways"
+   ],
+   "score": 46,
+   "band": "medium",
+   "why": {
+    "syllabus": 26,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   },
+   "digest": true
+  },
+  {
+   "id": "25de13eb5cad",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "11:51",
+   "title": "Over 7,700 trees buried, water channels choked as landslide wreaks havoc in Chhattisgarh forest",
+   "summary": "The estimated loss of trees and forest land could be between ₹5 crore and ₹6 crore, officials said.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "The estimated loss of trees and forest land could be between ₹5 crore and ₹6 crore, officials said."
+    }
+   ],
+   "source": "Hindustan Times — India",
+   "sourceId": "ht-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.hindustantimes.com/india-news/over-7-700-trees-buried-water-channels-choked-as-landslide-wreaks-havoc-in-chhattisgarh-forest-101796190106746.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-D2",
+     "exam": "G1",
+     "label": "Physical Geography of the World, India and Andhra Pradesh - Physical Divisions, Earthquakes, Landslides, Drainage, Climate and Monsoon, Vegetation, Parks and Sanctuaries, Soils, Rocks and Minerals"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Channel"
+   ],
+   "score": 46,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 2,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "2182f08cae15",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "11:51",
+   "title": "Telangana seeks ₹20,000 crore drought assistance, Central teams assess El Nino-caused situation",
+   "summary": "A central team arrived in Telangana on Monday to assess the extent of drought-related damage and evaluate the state's requirements for financial assistance.",
+   "facts": [],
+   "source": "Hindustan Times — India",
+   "sourceId": "ht-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.hindustantimes.com/india-news/telangana-seeks-rs-20-000-crore-drought-assistance-central-teams-assess-el-nino-caused-situation-101796191932678.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-D2",
+     "exam": "G1",
+     "label": "Physical Geography of the World, India and Andhra Pradesh - Physical Divisions, Earthquakes, Landslides, Drainage, Climate and Monsoon, Vegetation, Parks and Sanctuaries, Soils, Rocks and Minerals"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    },
+    {
+     "code": "G1-D1",
+     "exam": "G1",
+     "label": "General Geography - Earth in the Solar System, Motions, Time, Seasons, Interior of the Earth, Landforms, Atmosphere, Climate, Oceans, Hydrological Disasters, Marine and Continental Resources"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "financial assistance"
+   ],
+   "score": 46,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 2,
+    "reuse": 15
+   }
+  },
+  {
    "id": "12a5266cbb2e",
    "date": "2026-12-02",
    "pubDate": "2026-12-02",
@@ -1121,6 +2904,62 @@
    "why": {
     "syllabus": 20,
     "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "86ec84bc5dd1",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "16:23",
+   "title": "Himachal minister supports women's reservation, questions 'political motive' over delimitation",
+   "summary": "Himachal minister supports women's reservation, questions 'political motive' over delimitation",
+   "facts": [],
+   "source": "Hindustan Times — India",
+   "sourceId": "ht-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.hindustantimes.com/india-news/himachal-minister-supports-women-s-reservation-questions-political-motive-over-delimitation-101796208784448.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [],
+   "score": 45,
+   "band": "medium",
+   "why": {
+    "syllabus": 30,
+    "angles": 0,
     "ap": 0,
     "importance": 0,
     "reuse": 15
@@ -1176,6 +3015,113 @@
     "reuse": 15
    },
    "digest": true
+  },
+  {
+   "id": "86a16820ecff",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "16:42",
+   "title": "Misha Bharti among MPs who cross-voted on delimitation bill in Lok Sabha",
+   "summary": "The cross-voting came as the BJP-led government secured the Lok Sabha's approval for the delimitation bill with 363 votes in favour.",
+   "facts": [],
+   "source": "Hindustan Times — India",
+   "sourceId": "ht-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.hindustantimes.com/india-news/misa-bharti-among-mps-who-cross-voted-on-delimitation-bill-full-list-misha-bharti-101796209733482.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "92229932d8f1",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "12:04",
+   "title": "Rising inflation tests RBI MPC ahead of December policy",
+   "summary": "With food accounting for a rising share of inflation, household inflation expectations inching up and price pressures broadening across the CPI basket, the RBI MPC faces mounting challenges at its December policy meeting.",
+   "facts": [],
+   "source": "Mint — Economy",
+   "sourceId": "mint-economy",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.livemint.com/economy/india-inflation-rbi-mpc-rate-hike-food-fuel-prices-11796187139360.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U2",
+     "exam": "G2",
+     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
+    },
+    {
+     "code": "G1-C4",
+     "exam": "G1",
+     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "RBI"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
   },
   {
    "id": "e64c1b44528d",
@@ -1285,6 +3231,205 @@
     "angles": 10,
     "ap": 0,
     "importance": 4,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "73296664d108",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "13:34",
+   "title": "India’s rice procurement drops 10%, but Punjab supplies 23% more to Centre",
+   "summary": "Agriculture Ministry data show lower purchases across several major rice-producing States, with procurement particularly weak in southern India.",
+   "facts": [],
+   "source": "BusinessLine — Economy",
+   "sourceId": "bl-economy",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-rice-procurement-drops-10-but-punjab-supplies-23-more-to-centre/article71768076.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    },
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Agriculture",
+    "States"
+   ],
+   "score": 43,
+   "band": "medium",
+   "why": {
+    "syllabus": 18,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "ecb9a26372d2",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "11:07",
+   "title": "India–Switzerland Roundtable Explores Collaborative Pathways for Public, Inclusive and Trustworthy AI Infrastructure",
+   "summary": "The roundtable was held at the Council Chamber, Main Building, Indian Institute of Science (IISc), Bengaluru, on the sidelines of Technology Dialogue 2026. Dr. Parvinder Maini, Scientific Secretary, Office of the Principal Scientific Adviser (OPSA) to the Government of India, highlighted the potential for enhanced collaboration between India and Switzerland.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "The roundtable highlighted how India's AI ecosystem, anchored in digital public infrastructure, a vibrant startup ecosystem, and strong academic institutions, offers a scalable foundation for co-development and innovation with Swiss partners."
+    },
+    {
+     "angle": "Summit / exercise",
+     "text": "The roundtable discussions are expected to inform and strengthen India–Switzerland cooperation in the lead-up to the AI Summit 2027 in Geneva."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Office of Principal Scientific Advisor to GoI",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344602&reg=3&lang=1",
+   "bucket": "international",
+   "scope": "international",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment",
+    "Economy",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    },
+    {
+     "code": "G1-F18",
+     "exam": "G1",
+     "label": "Science and Technology - Nature and Scope, Relevance to Daily Life, National S&T Policy"
+    },
+    {
+     "code": "G1-F19",
+     "exam": "G1",
+     "label": "Information and Communication Technology - Nature and Scope, ICT in Daily Life, ICT and Industry, ICT and Governance, Netiquettes, Cyber Security"
+    },
+    {
+     "code": "G2-M2B-U3",
+     "exam": "G2",
+     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Summit"
+   ],
+   "score": 41,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 7,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "01459c1cee83",
+   "date": "2026-12-02",
+   "pubDate": "2026-12-02",
+   "time": "15:58",
+   "title": "IndiaAI Mission and National Cancer Grid Launch CATCH 2.0 to Accelerate AI-Driven Innovation in Cancer Care",
+   "summary": "The launch was announced by Shri Sudeep Shrivastava, Joint Secretary, MeitY and Chief Operating Officer, IndiaAI Mission, and Dr C. Pramesh, Convener, National Cancer Grid, and Director, Tata Memorial Hospital, Mumbai.",
+   "facts": [
+    {
+     "angle": "Firsts / records",
+     "text": "The first edition, launched at the NCG Annual Meeting in August 2025, received 299 applications."
+    },
+    {
+     "angle": "Summit / exercise",
+     "text": "Ten solutions were selected for grant support of up to ₹50 lakh each, and the winners were announced at the India AI Impact Summit in February 2026."
+    },
+    {
+     "angle": "Figures",
+     "text": "CATCH 2.0 addresses these requirements by bringing together technology innovators, clinical institutions and research organisations to develop solutions grounded in real-world healthcare needs."
+    },
+    {
+     "angle": "Figures",
+     "text": "Shri Sudeep Shrivastava, Joint Secretary, MeitY and Chief Operating Officer, IndiaAI Mission, said, \"CATCH 2.0 is an invitation to technology developers, clinicians, hospitals and researchers to build AI that is clinically validated, interoperable and ready for the NCG network."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Electronics & IT",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344747&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment",
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-F19",
+     "exam": "G1",
+     "label": "Information and Communication Technology - Nature and Scope, ICT in Daily Life, ICT and Industry, ICT and Governance, Netiquettes, Cyber Security"
+    },
+    {
+     "code": "G2-M2B-U1",
+     "exam": "G2",
+     "label": "Technology Missions, Policies and Applications - National S&T Policy"
+    },
+    {
+     "code": "G2-M2B-U3",
+     "exam": "G2",
+     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Grant"
+   ],
+   "score": 41,
+   "band": "medium",
+   "why": {
+    "syllabus": 18,
+    "angles": 5,
+    "ap": 0,
+    "importance": 13,
     "reuse": 5
    }
   },
@@ -1850,816 +3995,6 @@
    "why": {
     "syllabus": 4,
     "angles": 10,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "d54555ce1d0a",
-   "date": "2026-12-02",
-   "pubDate": "2026-12-02",
-   "title": "United States Loses Measles Elimination Status",
-   "summary": "The United States lost measles elimination status on 17 November 2026, after retaining it since 2000. The Pan American Health Organization (PAHO), the World Health Organi",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/united-states-loses-measles-elimination-status/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "States",
-    "Health"
-   ],
-   "score": 14,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 10,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "e3470272036f",
-   "date": "2026-12-02",
-   "pubDate": "2026-12-02",
-   "title": "Major Global Disease Elimination and Eradication Initiatives",
-   "summary": "Global disease initiatives seek to reduce infectious-disease burdens through vaccination, surveillance and coordinated public-health action.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/major-global-disease-elimination-and-eradication-initiatives/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Science, Tech & Environment",
-   "subjects": [
-    "Science, Tech & Environment",
-    "Polity, Society & IR"
-   ],
-   "units": [
-    {
-     "code": "G2-M2B-U5",
-     "exam": "G2",
-     "label": "Environment and Health - Global Warming, Climate Change, Acid Rain, Ozone Depletion, Ocean Acidification; International Initiatives and India's Role; Sustainable Development; Disease Burden, Epidemics and Pandemics; Healthcare Delivery and Public Health Initiatives"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Health"
-   ],
-   "score": 13,
-   "band": "low",
-   "why": {
-    "syllabus": 6,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 2
-   },
-   "digest": true
-  },
-  {
-   "id": "97c81f82d624",
-   "date": "2026-12-02",
-   "pubDate": "2026-12-02",
-   "title": "Perovskite Materials: Structure, Properties and Applications",
-   "summary": "Perovskite materials share a crystal framework associated with calcium titanate, but their compositions and properties vary widely.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/perovskite-materials-structure-properties-and-applications/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Associated with",
-    "Applications"
-   ],
-   "score": 10,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 10,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "0ff411061895",
-   "date": "2026-12-02",
-   "pubDate": "2026-12-02",
-   "title": "Australia Raises Onshore Student Visa Charge",
-   "summary": "Australia introduced an additional A1,500 onshore application charge on 28 November 2026 under the Migration Amendment (Onshore Application Charge and Other Measures) Reg",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/australia-raises-onshore-student-visa-charge/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Amendment"
-   ],
-   "score": 9,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "55d944ba6555",
-   "date": "2026-12-02",
-   "pubDate": "2026-12-02",
-   "title": "Colossal Biosciences Reports Two More Dire Wolf Pups",
-   "summary": "Dallas-based Colossal Biosciences announced on 1 December 2026 that two more genetically engineered dire wolf pups, Baer and Ghost, had been born, taking its total to fiv",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/colossal-biosciences-reports-two-more-dire-wolf-pups/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Reports"
-   ],
-   "score": 9,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "ea7f4cf62f16",
-   "date": "2026-12-02",
-   "pubDate": "2026-12-02",
-   "title": "Ganga Treaty Nears Expiry as Renewal Talks Remain Unscheduled",
-   "summary": "The 30-year Ganga Water Sharing Treaty between India and Bangladesh is due to expire on 12 December 2026. Signed on 12 December 1996, it governs the sharing of the Ganga’",
-   "facts": [
-    {
-     "angle": "Agreement / MoU",
-     "text": "The 30-year Ganga Water Sharing Treaty between India and Bangladesh is due to expire on 12 December 2026."
-    },
-    {
-     "angle": "Agreement / MoU",
-     "text": "Signed on 12 December 1996, it governs the sharing of the Ganga’"
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/ganga-treaty-nears-expiry-as-renewal-talks-remain-unscheduled/",
-   "bucket": "international",
-   "scope": "international",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Treaty"
-   ],
-   "score": 9,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 5,
-    "ap": 0,
-    "importance": 4,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "062d57cb75f2",
-   "date": "2026-12-02",
-   "pubDate": "2026-12-02",
-   "title": "Important Airborne Infectious Diseases and Their Prevention",
-   "summary": "Transmission of Airborne Infections Airborne infectious diseases spread when pathogens are carried in respiratory particles and inhaled by susceptible people.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/important-airborne-infectious-diseases-and-their-prevention/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy",
-    "Science, Tech & Environment"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Diseases"
-   ],
-   "score": 9,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "e5e435fc34a3",
-   "date": "2026-12-02",
-   "pubDate": "2026-12-02",
-   "title": "Israel Approves Pilot ISF Entry into Gaza",
-   "summary": "Israel’s Security Cabinet on 29 November 2026 approved the entry into Gaza of an initial pilot of the International Stabilization Force (ISF).",
-   "facts": [
-    {
-     "angle": "Cabinet decision",
-     "text": "Israel’s Security Cabinet on 29 November 2026 approved the entry into Gaza of an initial pilot of the International Stabilization Force (ISF)."
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/israel-approves-pilot-isf-entry-into-gaza/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [],
-   "score": 6,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 0,
-    "ap": 0,
-    "importance": 6,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "635e5fd9bc68",
-   "date": "2026-12-02",
-   "pubDate": "2026-12-02",
-   "title": "China’s Grey-Zone Strategy and the Use of Persistent Maritime Pressure",
-   "summary": "By August 2026, China had transformed Antelope Reef in the Paracel Islands through extensive land reclamation, creating an artificial island of about 1,458–1,500 acres wi",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "By August 2026, China had transformed Antelope Reef in the Paracel Islands through extensive land reclamation, creating an artificial island of about 1,458–1,500 acres wi"
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/chinas-grey-zone-strategy-and-the-use-of-persistent-maritime-pressure/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Islands"
-   ],
-   "score": 5,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "f4d9959b1e53",
-   "date": "2026-12-02",
-   "pubDate": "2026-12-02",
-   "title": "Rishabh Pant Sets World Test Championship Sixes Record",
-   "summary": "Rishabh Pant became the leading six-hitter in World Test Championship (WTC) history on 28 November 2026, passing Ben Stokes during India’s second Test against New Zealand",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/rishabh-pant-sets-world-test-championship-sixes-record/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Championship"
-   ],
-   "score": 5,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "da4bc48e83fb",
-   "date": "2026-12-02",
-   "pubDate": "2026-12-02",
-   "title": "Nuclear Weapons in Earth Orbit and the Questions Space Law Raises",
-   "summary": "An October 2026 US Defense Intelligence Agency report identified Russian development of Sputnik-S, allegedly intended to carry a nuclear weapon; Russia denies the allegat",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/nuclear-weapons-in-earth-orbit-and-the-questions-space-law-raises/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy",
-    "Science, Tech & Environment"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [],
-   "score": 4,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "6ab5b256ec74",
-   "date": "2026-12-02",
-   "pubDate": "2026-12-02",
-   "title": "Pentagon Confirms China’s Test of Space-Based Weapon",
-   "summary": "On 2 December 2026, the Pentagon confirmed that China had recently tested a space-based weapon system in Earth’s orbit. Reuters reported that the test took place in late",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/pentagon-confirms-chinas-test-of-space-based-weapon/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy",
-    "Science, Tech & Environment"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [],
-   "score": 4,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "f1adaa97c5ba",
-   "date": "2026-12-02",
-   "pubDate": "2026-12-02",
-   "title": "Seamounts: Formation, Distribution and Ecological Importance",
-   "summary": "Seamounts are submerged elevations rising from the ocean floor without reaching the surface. Their volcanic origins and distinctive relief shape local ocean conditions, w",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/seamounts-formation-distribution-and-ecological-importance/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [],
-   "score": 4,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "0e99a9daa878",
-   "date": "2026-12-02",
-   "pubDate": "2026-12-02",
-   "title": "Dhruv Jurel Matches Rare Indian Test Record in New Zealand",
-   "summary": "On 29 November 2026, Dhruv Jurel became the third Indian batter to score multiple Test half-centuries at No. 7 or lower in New Zealand.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/dhruv-jurel-matches-rare-indian-test-record-in-new-zealand/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [],
-   "score": 0,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "e46357b569a7",
-   "date": "2026-12-02",
-   "pubDate": "2026-12-02",
-   "title": "IDF Completes Fortifications Along Gaza’s Yellow Line",
-   "summary": "The Israel Defense Forces (IDF) announced on 1 December 2026 that it had completed a defensive barrier along the Yellow Line in the southern Gaza Strip.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/idf-completes-fortifications-along-gazas-yellow-line/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [],
-   "score": 0,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "f24d9b6ec07d",
-   "date": "2026-12-02",
-   "pubDate": "2026-12-02",
-   "title": "India and Denmark Adopt Five-Year Green Partnership Plan",
-   "summary": "India and Denmark adopted a Joint Action Plan for 2027–31 on 28 November 2026, at the fifth India–Denmark Joint Commission Meeting in New Delhi.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/india-and-denmark-adopt-five-year-green-partnership-plan/",
-   "bucket": "international",
-   "scope": "international",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [],
-   "score": 0,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "ba272cd8565a",
-   "date": "2026-12-02",
-   "pubDate": "2026-12-02",
-   "title": "Major Groups of Marine Invertebrates and Their Characteristics",
-   "summary": "Marine invertebrates lack a backbone and include animals with very different body plans, from simple filter-feeders to active predators.",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "Marine invertebrates lack a backbone and include animals with very different body plans, from simple filter-feeders to active predators."
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/major-groups-of-marine-invertebrates-and-their-characteristics/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [],
-   "score": 0,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "323144f205ca",
-   "date": "2026-12-02",
-   "pubDate": "2026-12-02",
-   "title": "Netanyahu Offers Eisenkot First Place in Israeli Unity Government",
-   "summary": "Israeli caretaker Prime Minister Benjamin Netanyahu offered rival Gadi Eisenkot the chance to serve first as prime minister in a proposed unity government on 28 November",
-   "facts": [
-    {
-     "angle": "Firsts / records",
-     "text": "Israeli caretaker Prime Minister Benjamin Netanyahu offered rival Gadi Eisenkot the chance to serve first as prime minister in a proposed unity government on 28 November"
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/netanyahu-offers-eisenkot-first-place-in-israeli-unity-government/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [],
-   "score": 0,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "7439423788b7",
-   "date": "2026-12-02",
-   "pubDate": "2026-12-02",
-   "title": "Regulations on Commercial Communications in India",
-   "summary": "Commercial communication rules balance legitimate business and service-related calls with protection from unsolicited commercial communication (UCC).",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/regulations-on-commercial-communications-in-india/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [],
-   "score": 0,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "02e69fe6ae38",
-   "date": "2026-12-02",
-   "pubDate": "2026-12-02",
-   "title": "Study Proposes Earth-Mass Planet Beyond Neptune",
-   "summary": "A study published on 23 November 2026 in Monthly Notices of the Royal Astronomical Society proposes a hypothetical planet beyond Neptune, dubbed Planet X2 or PX2.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/study-proposes-earth-mass-planet-beyond-neptune/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [],
-   "score": 0,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 0,
     "ap": 0,
     "importance": 0,
     "reuse": 0
