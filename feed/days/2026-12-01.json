@@ -1,12 +1,12 @@
 {
  "version": 1,
  "date": "2026-12-01",
- "updated": "2026-12-01T16:57:00.681Z",
+ "updated": "2026-12-02T04:49:00.207Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 43,
+   "found": 46,
    "error": null
   },
   {
@@ -24,7 +24,7 @@
   {
    "id": "air",
    "name": "AIR News",
-   "found": 56,
+   "found": 53,
    "error": null
   },
   {
@@ -54,7 +54,7 @@
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 48,
+   "found": 45,
    "error": null
   },
   {
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 10,
+   "found": 9,
    "error": null
   },
   {
@@ -168,7 +168,7 @@
   {
    "id": "hans-ap",
    "name": "The Hans India — Andhra Pradesh",
-   "found": 34,
+   "found": 60,
    "error": null
   },
   {
@@ -180,7 +180,7 @@
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 164,
+   "found": 152,
    "error": null
   },
   {
@@ -292,6 +292,68 @@
     "angles": 20,
     "ap": 12,
     "importance": 15,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "cb2db9bdcc99",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-02",
+   "time": "03:24",
+   "title": "NDA hails Delimitation Bill passage",
+   "summary": "Cleared alongside the Constitution (132nd Amendment) Bill, the legislation paves the way for operationalising one-third reservation for women and expanding parliamentary and Assembly seats.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [
+    "The Hindu — National"
+   ],
+   "url": "https://www.thehansindia.com/andhra-pradesh/nda-hails-delimitation-bill-passage-1147686",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Bill",
+    "Constitution",
+    "Amendment"
+   ],
+   "score": 82,
+   "band": "critical",
+   "why": {
+    "syllabus": 26,
+    "angles": 15,
+    "ap": 20,
+    "importance": 6,
     "reuse": 15
    }
   },
@@ -733,6 +795,77 @@
    }
   },
   {
+   "id": "0113fab1b872",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "23:02",
+   "title": "Prime Minister hails passage of landmark Bills in Lok Sabha; calls it fulfillment of aspirations pending for 30-40 years",
+   "summary": "In a special video message to the nation following the passage of the Bills, the Prime Minister congratulated all citizens, particularly mothers, sisters, and daughters across the country. He noted that an issue which had remained contested in political corridors for the past 30 to 40 years has today received the full backing of the Lok Sabha, fulfilling the long-cherished aspirations of women.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "In a special video message to the nation following the passage of the Bills, the Prime Minister congratulated all citizens, particularly mothers, sisters, and daughters across the country."
+    },
+    {
+     "angle": "Figures",
+     "text": "Emphasising that the decision injects fresh strength into realising the vision of a Viksit Bharat, the Prime Minister stated that the government had resolved to accomplish this task and expressed deep satisfaction that, with the blessings of the nation’s mothers and sisters, it has been achieved …"
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Prime Minister's Office",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344574&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Years",
+    "Bill",
+    "Lines",
+    "Bills",
+    "Constitution",
+    "Amendment"
+   ],
+   "score": 68,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 9,
+    "reuse": 15
+   }
+  },
+  {
    "id": "ba734324b236",
    "date": "2026-12-01",
    "pubDate": "2026-12-01",
@@ -792,6 +925,72 @@
    }
   },
   {
+   "id": "5f7a0f177e49",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "23:52",
+   "title": "There are some grey areas, but southern States stand to gain from Delimitation Bill: Anbumani Ramadoss",
+   "summary": "If the women’s reservations have to be implemented based on the 2027 Census, it would take close to 6 years to implement it. But, now, the women’s reservations in Assemblies and Lok Sabha would be implemented immediately, he said",
+   "facts": [],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/there-are-some-grey-areas-but-southern-states-stand-to-gain-from-delimitation-bill-anbumani-ramadoss/article71766548.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Years",
+    "Bill",
+    "Census",
+    "States"
+   ],
+   "score": 67,
+   "band": "high",
+   "why": {
+    "syllabus": 26,
+    "angles": 20,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
    "id": "45eb0c9e3861",
    "date": "2026-12-01",
    "pubDate": "2026-12-01",
@@ -838,6 +1037,67 @@
     "Bill",
     "Bills",
     "Constitution",
+    "Amendment"
+   ],
+   "score": 65,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "78d6c5417c38",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "20:25",
+   "title": "How Modi govt flipped the script in 7 months to pass delimitation Bill in Lok Sabha",
+   "summary": "After initial challenges in passing the delimitation Bill, the Modi government made significant amendments that eased concerns from regional parties, especially those in the southern states. This strategic realignment led to key opposition groups like the DMK and NCP (SP) reversing their position, resulting in a strong majority in the Lok Sabha.",
+   "facts": [],
+   "source": "Times of India — Top stories",
+   "sourceId": "toi-top",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/india/the-great-opposition-split-how-modi-govt-flipped-the-script-in-7-months-to-pass-delimitation-bill-in-lok-sabha/articleshow/136336873.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill",
+    "Bills",
+    "Amendments",
+    "State assembly",
+    "States",
     "Amendment"
    ],
    "score": 65,
@@ -1264,6 +1524,130 @@
    }
   },
   {
+   "id": "654059790b4c",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-02",
+   "time": "02:37",
+   "title": "14 employees suspended for absence from election duties",
+   "summary": "Among those suspended, five employees belong to the DWMA (District Water Management Agency), five to the Women and Child Welfare Department, three from the Panchayat Raj Department and one to the Public Health and Family Welfare Department.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/amaravati/14-employees-suspended-for-absence-from-election-duties-1147671",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    },
+    {
+     "code": "G1-F22",
+     "exam": "G1",
+     "label": "Environmental Science - Issues and Concerns, Legal Aspects and Treaties, Biodiversity, Climate Change, Forest and Wildlife, Pollution, Disaster Management, Biotechnology and Nanotechnology, Genetic Engineering, Health and Environment"
+    },
+    {
+     "code": "G2-M1B-U10",
+     "exam": "G2",
+     "label": "Centralization vs Decentralization; Community Development Programme; Balwant Rai Mehta and Ashok Mehta Committees; 73rd and 74th Constitutional Amendment Acts and their Implementation"
+    },
+    {
+     "code": "G2-M2B-U5",
+     "exam": "G2",
+     "label": "Environment and Health - Global Warming, Climate Change, Acid Rain, Ozone Depletion, Ocean Acidification; International Initiatives and India's Role; Sustainable Development; Disease Burden, Epidemics and Pandemics; Healthcare Delivery and Public Health Initiatives"
+    }
+   ],
+   "topics": [
+    "AP Panchayati Raj and local bodies"
+   ],
+   "angles": [
+    "Family",
+    "Health"
+   ],
+   "score": 61,
+   "band": "high",
+   "why": {
+    "syllabus": 26,
+    "angles": 10,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "e570738127f4",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-02",
+   "time": "02:11",
+   "title": "Bill for women’s empowerment: Yamini",
+   "summary": "In a statement, she described the passage of the historic bills relating to women’s reservation and delimitation as a golden chapter in India’s democratic history, fulfilling a long-pending aspiration of millions of women.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/bill-for-womens-empowerment-yamini-1147659",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Bill",
+    "Bills"
+   ],
+   "score": 61,
+   "band": "high",
+   "why": {
+    "syllabus": 20,
+    "angles": 10,
+    "ap": 20,
+    "importance": 6,
+    "reuse": 5
+   }
+  },
+  {
    "id": "cc15787670cf",
    "date": "2026-12-01",
    "pubDate": "2026-12-01",
@@ -1321,6 +1705,131 @@
     "syllabus": 26,
     "angles": 20,
     "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "2bbabacee683",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-02",
+   "time": "04:55",
+   "title": "HS2 excavation uncovers Roman settlement with 28kg of pottery and ancient corn dryers at cricket ground",
+   "summary": "Recent excavations at Wendover Cricket Ground, part of the HS2 railway project's preparations, unearthed a significant Roman settlement. Archaeologists found over 28kg of pottery, showcasing extensive trade networks. The discovery also included corn dryers, highlighting local agriculture, and several infant burials that reveal burial customs shaped by Roman influence.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "The discovery also included corn dryers, highlighting local agriculture, and several infant burials that reveal burial customs shaped by Roman influence."
+    }
+   ],
+   "source": "Times of India — Science",
+   "sourceId": "toi-science",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/science/archaeology/an-excavation-ahead-of-britains-hs2-railway-project-uncovered-the-remains-of-a-roman-settlement-at-a-cricket-ground-with-more-than-28kg-of-ancient-pottery-and-three-stone-built-corn-dryers-among-the-finds/articleshow/136334685.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "History & Culture",
+   "subjects": [
+    "History & Culture",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-A1",
+     "exam": "G1",
+     "label": "Indus Valley Civilization, Vedic Age, Mahajanapadas, Jainism & Buddhism, Magadha, Mauryas, Foreign Invasions, Kushanas, Satavahanas, Sangam Age, Sungas, Gupta Empire"
+    },
+    {
+     "code": "G2-S1",
+     "exam": "G2",
+     "label": "Screening S1. Indian History"
+    },
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [
+    "Railways and multimodal transport"
+   ],
+   "angles": [
+    "trade",
+    "Excavation",
+    "Settlement",
+    "Agriculture",
+    "Cricket"
+   ],
+   "score": 61,
+   "band": "high",
+   "why": {
+    "syllabus": 26,
+    "angles": 20,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "5a6eda033f8c",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-02",
+   "time": "02:31",
+   "title": "Multi-stakeholder workshop to advance disability-inclusive climate resilience",
+   "summary": "The PI4Cities project focuses on bridging critical gaps across urban infrastructure, participatory data, and local governance",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/visakhapatnam/multi-stakeholder-workshop-to-advance-disability-inclusive-climate-resilience-1147667",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    }
+   ],
+   "topics": [
+    "AP urban infrastructure and ULBs"
+   ],
+   "angles": [],
+   "score": 61,
+   "band": "high",
+   "why": {
+    "syllabus": 26,
+    "angles": 0,
+    "ap": 20,
     "importance": 0,
     "reuse": 15
    }
@@ -1594,6 +2103,55 @@
    }
   },
   {
+   "id": "ef603fb811ae",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-02",
+   "time": "03:22",
+   "title": "Arrangements in place for third-phase gram panchayat polls in Nandyal",
+   "summary": "Out of 158 Gram Panchayats in the nine mandals, 25 have been elected unanimously, and 133 panchayats going to polls",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/arrangements-in-place-for-third-phase-gram-panchayat-polls-in-nandyal-1147685",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    },
+    {
+     "code": "G2-M1B-U10",
+     "exam": "G2",
+     "label": "Centralization vs Decentralization; Community Development Programme; Balwant Rai Mehta and Ashok Mehta Committees; 73rd and 74th Constitutional Amendment Acts and their Implementation"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 59,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
    "id": "c984d22a13b7",
    "date": "2026-12-01",
    "pubDate": "2026-12-01",
@@ -1663,6 +2221,55 @@
     "angles": 15,
     "ap": 0,
     "importance": 5,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "26757bee03ba",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-02",
+   "time": "02:50",
+   "title": "NDA registers resounding victory in Allur Nagar panchayat polls; wins 14 wards",
+   "summary": "Following the results, Sunil Kumar and the newly elected councillors met Minister Narayana and thanked him for his guidance",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/nellore/nda-registers-resounding-victory-in-allur-nagar-panchayat-polls-wins-14-wards-1147677",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    },
+    {
+     "code": "G2-M1B-U10",
+     "exam": "G2",
+     "label": "Centralization vs Decentralization; Community Development Programme; Balwant Rai Mehta and Ashok Mehta Committees; 73rd and 74th Constitutional Amendment Acts and their Implementation"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 59,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
     "reuse": 15
    }
   },
@@ -1786,6 +2393,173 @@
     "ap": 0,
     "importance": 9,
     "reuse": 15
+   }
+  },
+  {
+   "id": "330b925319e2",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "22:57",
+   "title": "Testing of Ebola vaccine begins in Congo, where more than 6,000 people have died",
+   "summary": "The ChAdOx1 BDBV vaccine candidate, developed by the University of Oxford and the Serum Institute of India, is one of several experiments from health authorities to slow the virus, which has no approved vaccine or treatment",
+   "facts": [],
+   "source": "The Hindu — International",
+   "sourceId": "hindu-international",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/international/testing-of-ebola-vaccine-begins-in-congo-where-more-than-6000-people-have-died/article71766613.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-F22",
+     "exam": "G1",
+     "label": "Environmental Science - Issues and Concerns, Legal Aspects and Treaties, Biodiversity, Climate Change, Forest and Wildlife, Pollution, Disaster Management, Biotechnology and Nanotechnology, Genetic Engineering, Health and Environment"
+    },
+    {
+     "code": "G2-M2B-U5",
+     "exam": "G2",
+     "label": "Environment and Health - Global Warming, Climate Change, Acid Rain, Ozone Depletion, Ocean Acidification; International Initiatives and India's Role; Sustainable Development; Disease Burden, Epidemics and Pandemics; Healthcare Delivery and Public Health Initiatives"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "University",
+    "Developed by",
+    "Health",
+    "Vaccine"
+   ],
+   "score": 59,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "7616cbc41129",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "23:03",
+   "title": "Auto industry posts modest 5% growth as GST-led surge fades",
+   "summary": "The industry is estimated to have clocked wholesale volumes of 4.40-4.45 lakh units during the month, according to back-of-the-envelope calculations by market leader Maruti Suzuki India Ltd (MSIL).",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "The industry is estimated to have clocked wholesale volumes of 4.40-4.45 lakh units during the month, according to back-of-the-envelope calculations by market leader Maruti Suzuki India Ltd (MSIL)."
+    }
+   ],
+   "source": "The Hindu — Business",
+   "sourceId": "hindu-business",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/business/Industry/auto-industry-posts-modest-5-growth-as-gst-led-surge-fades/article71765947.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C4",
+     "exam": "G1",
+     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
+    },
+    {
+     "code": "G2-M2A-U2",
+     "exam": "G2",
+     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Post",
+    "GST",
+    "Industry"
+   ],
+   "score": 58,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 15,
+    "ap": 0,
+    "importance": 4,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "469bcb13e0fa",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-02",
+   "time": "01:56",
+   "title": "CBSE regional office to come up in Amaravati",
+   "summary": "APCRDA Estates Department Joint Director Jubin Roy handed over the agreement documents to CBSE officials, marking an important step towards setting up the two educational facilities in Amaravati.",
+   "facts": [
+    {
+     "angle": "Agreement / MoU",
+     "text": "APCRDA Estates Department Joint Director Jubin Roy handed over the agreement documents to CBSE officials, marking an important step towards setting up the two educational facilities in Amaravati."
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/amaravati/cbse-regional-office-to-come-up-in-amaravati-1147651",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-C5",
+     "exam": "G1",
+     "label": "Andhra Pradesh Economy after Bifurcation (2014) and the A.P. Reorganisation Act, 2014 - Economic Issues, Central Assistance, Special Status and the Controversy"
+    }
+   ],
+   "topics": [
+    "Amaravati Capital Region"
+   ],
+   "angles": [
+    "Agreement"
+   ],
+   "score": 58,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 20,
+    "importance": 4,
+    "reuse": 5
    }
   },
   {
@@ -2191,6 +2965,64 @@
    }
   },
   {
+   "id": "abd796c80e45",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-02",
+   "time": "02:05",
+   "title": "Delimitation Bills: AIMIM member resigns over Owaisi's absence during Lok Sabha vote",
+   "summary": "Pawan Rao Ambedkar, resigning as general secretary and spokesperson of the Uttar Pradesh unit, wrote that abstaining from voting on the delimitation Bill was not in the nation's interest",
+   "facts": [],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/delimitation-bills-aimim-member-resigns-over-owaisis-absence-during-lok-sabha-vote/article71766745.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill",
+    "Bills"
+   ],
+   "score": 55,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
    "id": "257749b6e9c5",
    "date": "2026-12-01",
    "pubDate": "2026-12-01",
@@ -2315,6 +3147,54 @@
     "angles": 20,
     "ap": 0,
     "importance": 3,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "f852571728ce",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-02",
+   "time": "02:35",
+   "title": "Silver Nandi idol donated to Srisailam temple",
+   "summary": "The beautifully-crafted specially-designed Nandi idol weighs 16-kg and features horns and sacred ash (Vibhuti) using 35 grams of gold.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/visakhapatnam/silver-nandi-idol-donated-to-srisailam-temple-1147670",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "History & Culture",
+   "subjects": [
+    "History & Culture"
+   ],
+   "units": [
+    {
+     "code": "G2-M1A-U2",
+     "exam": "G2",
+     "label": "Major and Minor Dynasties of Andhradesa between the 11th and 16th Centuries A.D. - Socio-Religious and Economic Conditions, Growth of Telugu Language and Literature, Art and Architecture"
+    }
+   ],
+   "topics": [
+    "Krishna and Godavari river disputes"
+   ],
+   "angles": [
+    "Features"
+   ],
+   "score": 54,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
     "reuse": 5
    }
   },
@@ -2797,6 +3677,64 @@
    }
   },
   {
+   "id": "e53f3e7a43e2",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-02",
+   "time": "00:44",
+   "title": "'Secret deals', cross-voting & illness: High drama over delimitation Bill vote in Lok Sabha",
+   "summary": "",
+   "facts": [],
+   "source": "Times of India — India",
+   "sourceId": "toi-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [
+    "Times of India — Top stories"
+   ],
+   "url": "https://timesofindia.indiatimes.com/india/secret-deals-cross-voting-illness-high-drama-over-delimitation-bill-vote-in-lok-sabha/articleshow/136346385.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill"
+   ],
+   "score": 50,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
    "id": "4309ec1e059f",
    "date": "2026-12-01",
    "pubDate": "2026-12-01",
@@ -3241,6 +4179,120 @@
    }
   },
   {
+   "id": "b48edf9efe9f",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-02",
+   "time": "00:44",
+   "title": "Why Assam's 2023 Delimitation Is In Focus As Bill Clears Lok Sabha",
+   "summary": "During the Lok Sabha debate, Congress's Gaurav Gogoi raised concerns over geographical continuity, the division of villages between constituencies and the distance voters may have to travel to reach their elected representatives.",
+   "facts": [],
+   "source": "NDTV — India",
+   "sourceId": "ndtv-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.ndtv.com/india-news/why-assams-2023-delimitation-is-in-focus-as-bill-clears-lok-sabha-12404114#publisher=newsstand",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill"
+   ],
+   "score": 50,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "377a377caf39",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "23:04",
+   "title": "Census 2027: Field operation for population enumeration begins in four states",
+   "summary": "Ministry of Home Affairs said the field operation will continue till January 4, 2027, followed by a revisional round from January 5 to 9, 2027.",
+   "facts": [],
+   "source": "Hindustan Times — India",
+   "sourceId": "ht-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.hindustantimes.com/india-news/census-2027-field-operation-for-population-enumeration-begins-in-four-states-101796146339995.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C2",
+     "exam": "G1",
+     "label": "National Income and its Concepts; India's National Accounts; Demographic Issues; Poverty and Inequalities; Occupational Structure and Unemployment; Employment and Poverty Eradication Schemes; Rural and Urban Development"
+    },
+    {
+     "code": "G1-D3",
+     "exam": "G1",
+     "label": "Social Geography of the World, India and Andhra Pradesh - Distribution, Density, Growth, Sex Ratio, Literacy, Occupational Structure, SC/ST Population, Rural-Urban Components, Racial/Tribal/Religious/Linguistic Groups, Urbanisation, Migration and Metropolitan Regions"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Census",
+    "States"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
    "id": "b24410b158f9",
    "date": "2026-12-01",
    "pubDate": "2026-12-01",
@@ -3292,6 +4344,65 @@
     "reuse": 15
    },
    "digest": true
+  },
+  {
+   "id": "89a1259d1fc9",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-01",
+   "time": "23:08",
+   "title": "First vaccine targeting Ebola virus begins human testing in Congo",
+   "summary": "Human trials for a new vaccine targeting the Bundibugyo virus started in the Democratic Republic of Congo. The vaccine aims to combat the nation's severe Ebola outbreak, which has resulted in over 6,000 fatalities. Health officials reported more than 12,000 infections in the ongoing outbreak, leading to urgent responses from health workers.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Health officials reported more than 12,000 infections in the ongoing outbreak, leading to urgent responses from health workers."
+    }
+   ],
+   "source": "Times of India — Science",
+   "sourceId": "toi-science",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/science/first-vaccine-targeting-rare-ebola-virus-begins-human-testing-in-congo-after-outbreak-kills-over-6000/articleshow/136342543.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment",
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-F22",
+     "exam": "G1",
+     "label": "Environmental Science - Issues and Concerns, Legal Aspects and Treaties, Biodiversity, Climate Change, Forest and Wildlife, Pollution, Disaster Management, Biotechnology and Nanotechnology, Genetic Engineering, Health and Environment"
+    },
+    {
+     "code": "G2-M2B-U5",
+     "exam": "G2",
+     "label": "Environment and Health - Global Warming, Climate Change, Acid Rain, Ozone Depletion, Ocean Acidification; International Initiatives and India's Role; Sustainable Development; Disease Burden, Epidemics and Pandemics; Healthcare Delivery and Public Health Initiatives"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Health",
+    "Vaccine"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
   },
   {
    "id": "393b718ca86f",
@@ -3686,460 +4797,95 @@
    }
   },
   {
-   "id": "fa92aeebd23e",
+   "id": "28da0e079bbc",
    "date": "2026-12-01",
-   "pubDate": "2026-12-01",
-   "time": "15:56",
-   "title": "Digital India BHASHINI Division Gains Global Recognition, Featured in UNDP’s Atlas of Innovation in Public Communication",
-   "summary": "The Atlas brings together innovative public communication initiatives from across the world , highlighting approaches that strengthen citizen engagement, inclusivity and governance.",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "During the launch webinar, Deboshree Adhikary, Assistant Manager (Awareness and Coordination), Digital India BHASHINI Division, presented BHASHINI’s journey, its multilingual AI capabilities, key milestones and applications across sectors, showcasing how language technology can help bridge commun…"
-    },
-    {
-     "angle": "Figures",
-     "text": "It also highlighted the significant growth in BHASHINI’s usage, with cumulative AI inferences increasing from 5 billion to over 11 billion , reflecting the expanding adoption of its language technology solutions."
-    },
-    {
-     "angle": "Figures",
-     "text": "It reflects the potential of multilingual AI to help institutions move beyond merely making information available towards making it understandable and accessible across language barriers."
-    },
-    {
-     "angle": "Figures",
-     "text": "It powers more than 800 government websites , has enabled over 10 billion cumulative AI inferences and supports 36 Indian languages for text, 23 Indian languages for voice and 35 international languages , advancing language technology across India’s digital ecosystem."
-    }
-   ],
-   "source": "PIB",
-   "sourceId": "pib",
-   "official": true,
-   "ministry": "Ministry of Electronics & IT",
-   "alsoIn": [],
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344284&reg=3&lang=1",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Science, Tech & Environment",
-   "subjects": [
-    "Science, Tech & Environment",
-    "Polity, Society & IR"
-   ],
-   "units": [
-    {
-     "code": "G1-F19",
-     "exam": "G1",
-     "label": "Information and Communication Technology - Nature and Scope, ICT in Daily Life, ICT and Industry, ICT and Governance, Netiquettes, Cyber Security"
-    },
-    {
-     "code": "G2-M2B-U1",
-     "exam": "G2",
-     "label": "Technology Missions, Policies and Applications - National S&T Policy"
-    },
-    {
-     "code": "G1-B6",
-     "exam": "G1",
-     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
-    },
-    {
-     "code": "G2-M2B-U3",
-     "exam": "G2",
-     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Language"
-   ],
-   "score": 47,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 5,
-    "ap": 0,
-    "importance": 3,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "248e99f1fa3d",
-   "date": "2026-12-01",
-   "pubDate": "2026-12-01",
-   "time": "18:15",
-   "title": "India emerged as world’s largest IPO market in October: SEBI",
-   "summary": "The Securities and Exchange Board of India (SEBI has informed that India emerged as the world’s largest initial public offering (IPO) market in October, recording 46 listings and raising approximately 4.9 billion dollars. As per SEBI’s November bulletin, the country’s primary capital market activity remained strong despite a moderation in overall fundraising.",
-   "facts": [
-    {
-     "angle": "Firsts / records",
-     "text": "The Securities and Exchange Board of India (SEBI has informed that India emerged as the world’s largest initial public offering (IPO) market in October, recording 46 listings and raising approximately 4.9 billion dollars."
-    }
-   ],
-   "source": "AIR News — National",
-   "sourceId": "air-national",
-   "official": true,
+   "pubDate": "2026-12-02",
+   "time": "02:16",
+   "title": "Oppn parties launch campaign against Delimitation Bill",
+   "summary": "Left, secular parties and people’s organisations organise signature campaign in Vijayawada",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
    "ministry": "",
    "alsoIn": [],
-   "url": "https://newsonair.gov.in/india-emerged-as-worlds-largest-ipo-market-in-october-sebi/",
-   "bucket": "national",
+   "url": "https://www.thehansindia.com/andhra-pradesh/oppn-parties-launch-campaign-against-delimitation-bill-1147660",
+   "bucket": "ap",
    "scope": "national",
-   "ap": false,
+   "ap": true,
    "exams": [
-    "G1",
     "G2"
    ],
-   "subject": "Economy",
+   "subject": "Polity, Society & IR",
    "subjects": [
-    "Economy",
     "Polity, Society & IR"
    ],
    "units": [
     {
-     "code": "G2-M2A-U2",
+     "code": "G2-M1B-U9",
      "exam": "G2",
-     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
-    },
-    {
-     "code": "G1-B4",
-     "exam": "G1",
-     "label": "Impact of Liberalization, Privatization and Globalization on Governance; Statutory, Regulatory and Quasi-Judicial Bodies"
-    },
-    {
-     "code": "G1-C4",
-     "exam": "G1",
-     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
     }
    ],
    "topics": [],
    "angles": [
-    "SEBI"
+    "Bill"
    ],
-   "score": 47,
+   "score": 48,
    "band": "medium",
    "why": {
-    "syllabus": 24,
+    "syllabus": 12,
     "angles": 5,
-    "ap": 0,
-    "importance": 3,
-    "reuse": 15
+    "ap": 20,
+    "importance": 6,
+    "reuse": 5
    }
   },
   {
-   "id": "f4d95e413e36",
+   "id": "bc308ed6b465",
    "date": "2026-12-01",
-   "pubDate": "2026-12-01",
-   "time": "12:23",
-   "title": "Tamil Nadu: CM launches cashless health insurance scheme for senior citizens",
-   "summary": "Tamil Nadu Chief Minister Joseph Vijay launched the Chief Minister’s Senior Citizens Health Insurance Scheme (CMEHIS) at the Mahatma Gandhi Memorial Government Hospital in Tiruchirappalli, where he distributed insurance cards to the first set of beneficiaries. The scheme provides cashless medical treatment without any income ceiling to approximately 38 lakh senior citizens aged 70 and […]",
-   "facts": [
-    {
-     "angle": "Scheme / launch",
-     "text": "Tamil Nadu Chief Minister Joseph Vijay launched the Chief Minister’s Senior Citizens Health Insurance Scheme (CMEHIS) at the Mahatma Gandhi Memorial Government Hospital in Tiruchirappalli, where he distributed insurance cards to the first set of beneficiaries."
-    },
-    {
-     "angle": "Figures",
-     "text": "The scheme provides cashless medical treatment without any income ceiling to approximately 38 lakh senior citizens aged 70 and […]"
-    }
-   ],
-   "source": "AIR News — Regional",
-   "sourceId": "air-national",
-   "official": true,
+   "pubDate": "2026-12-02",
+   "time": "01:29",
+   "title": "TRAI tightens telecom rules for sharper networks",
+   "summary": "The amendments introduce measures to monitor congestion in 5G networks, ensuring that cells with resource utilisation exceeding 90% during peak hours do not exceed 1% of total cells.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
    "ministry": "",
    "alsoIn": [],
-   "url": "https://newsonair.gov.in/tamil-nadu-cm-launches-cashless-health-insurance-scheme-for-senior-citizens/",
-   "bucket": "national",
+   "url": "https://www.thehansindia.com/andhra-pradesh/trai-tightens-telecom-rules-for-sharper-networks-1147636",
+   "bucket": "ap",
    "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "History & Culture",
-   "subjects": [
-    "History & Culture",
-    "Economy",
-    "Science, Tech & Environment",
-    "Polity, Society & IR"
-   ],
-   "units": [
-    {
-     "code": "G2-M2A-U2",
-     "exam": "G2",
-     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
-    },
-    {
-     "code": "G2-M2B-U5",
-     "exam": "G2",
-     "label": "Environment and Health - Global Warming, Climate Change, Acid Rain, Ozone Depletion, Ocean Acidification; International Initiatives and India's Role; Sustainable Development; Disease Burden, Epidemics and Pandemics; Healthcare Delivery and Public Health Initiatives"
-    },
-    {
-     "code": "G1-A6",
-     "exam": "G1",
-     "label": "Mahatma Gandhi - Thoughts, Principles, Philosophy and Satyagrahas; Sardar Patel and Subhas Chandra Bose; Dr. B.R. Ambedkar; India after Independence and Reorganisation of States"
-    },
-    {
-     "code": "G2-S1",
-     "exam": "G2",
-     "label": "Screening S1. Indian History"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Health"
-   ],
-   "score": 47,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 5,
-    "ap": 0,
-    "importance": 3,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "caea270569a6",
-   "date": "2026-12-01",
-   "pubDate": "2026-12-01",
-   "time": "18:04",
-   "title": "TRAI releases “Indian Telecom Services Performance Indicator Report” for the Quarter July - September, 2026",
-   "summary": "01 DEC 2026 6:04PM by PIB Delhi TRAI today has released the “ Indian Telecom Services Performance Indicator Report” for the quarter ending 30 th September 2026.",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "This Report provides a broad perspective of the Telecom Services in India and presents the key parameters and growth trends of the Telecom Services as well as Cable TV, DTH & Radio Broadcasting services in India for the period covering 1 st July 2026 to 30 th September 2026 compiled mainly on the…"
-    },
-    {
-     "angle": "Figures",
-     "text": "The Indian Telecom Services Performance Indicators July–September 2026 Total number of Internet subscribers increased from 1114.17 million at the end of June 2026 to 1133.54 million at the end of September 2026, registering a quarterly rate of growth of 1.74%."
-    },
-    {
-     "angle": "Figures",
-     "text": "Out of 1133.54 million Internet subscribers, number of Wired Internet subscribers are 48.91 million and number of Wireless Internet subscribers are 1084.63 million."
-    },
-    {
-     "angle": "Figures",
-     "text": "The Internet subscriber base is comprised of Broadband Internet subscriber base of 1107.68 million and Narrowband Internet subscriber base of 25.87 million."
-    }
-   ],
-   "source": "PIB",
-   "sourceId": "pib",
-   "official": true,
-   "ministry": "Ministry of Communications",
-   "alsoIn": [],
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344420&reg=3&lang=1",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
+   "ap": true,
    "exams": [
     "G1",
     "G2"
    ],
    "subject": "Polity, Society & IR",
    "subjects": [
-    "Polity, Society & IR",
-    "Science, Tech & Environment",
-    "Economy"
+    "Polity, Society & IR"
    ],
    "units": [
     {
      "code": "G1-B4",
      "exam": "G1",
      "label": "Impact of Liberalization, Privatization and Globalization on Governance; Statutory, Regulatory and Quasi-Judicial Bodies"
-    },
-    {
-     "code": "G1-F19",
-     "exam": "G1",
-     "label": "Information and Communication Technology - Nature and Scope, ICT in Daily Life, ICT and Industry, ICT and Governance, Netiquettes, Cyber Security"
     }
    ],
    "topics": [],
    "angles": [
-    "Services"
+    "Amendments",
+    "Amendment"
    ],
    "score": 47,
    "band": "medium",
    "why": {
-    "syllabus": 18,
-    "angles": 5,
-    "ap": 0,
-    "importance": 9,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "d49c01a303f9",
-   "date": "2026-12-01",
-   "pubDate": "2026-12-01",
-   "time": "20:59",
-   "title": "India enters high human development category for first time, with its Human Development Index rising 11% to 0.700",
-   "summary": "India has entered the High Human Development category for the first time, achieving a Human Development Index (HDI) value of 0.700. According to the United Nations Development Programme’s Human Development Report (HDR) 2026, India’s HDI rose from 0.632 to 0.700 between 2015 and 2025, registering an increase of approximately 11%.",
-   "facts": [
-    {
-     "angle": "Index / rank",
-     "text": "India has entered the High Human Development category for the first time, achieving a Human Development Index (HDI) value of 0.700."
-    }
-   ],
-   "source": "AIR News — National",
-   "sourceId": "air-national",
-   "official": true,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://newsonair.gov.in/india-enters-high-human-development-category-for-first-time-with-its-human-development-index-rising-11-to-0-700/",
-   "bucket": "international",
-   "scope": "international",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy",
-    "Polity, Society & IR"
-   ],
-   "units": [
-    {
-     "code": "G1-C1",
-     "exam": "G1",
-     "label": "Basic Characteristics of the Indian Economy; Planning since Independence; NITI Aayog; Growth and Distributive Justice; HDI; Environmental Degradation; Sustainable Development"
-    },
-    {
-     "code": "G1-B6",
-     "exam": "G1",
-     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Index",
-    "Human development"
-   ],
-   "score": 46,
-   "band": "medium",
-   "why": {
-    "syllabus": 18,
+    "syllabus": 12,
     "angles": 10,
-    "ap": 0,
-    "importance": 3,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "b5e7bfdfc40e",
-   "date": "2026-12-01",
-   "pubDate": "2026-12-01",
-   "title": "MoRTH Revises Highway Tender Rules to Screen Out Weak Contractors",
-   "summary": "The Ministry of Road Transport and Highways (MoRTH) has proposed a comprehensive revision of tender rules for national highway projects.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/morth-revises-highway-tender-rules-to-screen-out-weak-contractors/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Geography",
-   "subjects": [
-    "Geography"
-   ],
-   "units": [
-    {
-     "code": "G1-D4",
-     "exam": "G1",
-     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
-    },
-    {
-     "code": "G2-S2",
-     "exam": "G2",
-     "label": "Screening S2. Geography"
-    }
-   ],
-   "topics": [
-    "National Highways and land use"
-   ],
-   "angles": [
-    "Highways"
-   ],
-   "score": 46,
-   "band": "medium",
-   "why": {
-    "syllabus": 26,
-    "angles": 5,
-    "ap": 0,
+    "ap": 20,
     "importance": 0,
-    "reuse": 15
-   },
-   "digest": true
-  },
-  {
-   "id": "6035eaa00820",
-   "date": "2026-12-01",
-   "pubDate": "2026-12-01",
-   "time": "20:39",
-   "title": "SEBI eyes faster REIT, InvIT listings to accelerate asset monetisation; reduce listing timeline to T+3",
-   "summary": "India currently has six REITs and 26 InvITs, with combined assets under management (AUM) of ₹10.5 lakh crore and market capitalisation exceeding ₹5 lakh crore.",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "India currently has six REITs and 26 InvITs, with combined assets under management (AUM) of ₹10.5 lakh crore and market capitalisation exceeding ₹5 lakh crore."
-    }
-   ],
-   "source": "The Hindu — Business",
-   "sourceId": "hindu-business",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.thehindu.com/business/sebi-eyes-faster-reit-invit-listings-to-accelerate-asset-monetisation-reduce-listing-timeline-to-t3/article71765535.ece",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy",
-    "Polity, Society & IR"
-   ],
-   "units": [
-    {
-     "code": "G1-B4",
-     "exam": "G1",
-     "label": "Impact of Liberalization, Privatization and Globalization on Governance; Statutory, Regulatory and Quasi-Judicial Bodies"
-    },
-    {
-     "code": "G1-C4",
-     "exam": "G1",
-     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
-    },
-    {
-     "code": "G2-M2A-U2",
-     "exam": "G2",
-     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "SEBI"
-   ],
-   "score": 46,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 5,
-    "ap": 0,
-    "importance": 2,
-    "reuse": 15
+    "reuse": 5
    }
   },
   {
@@ -4235,22 +4981,65 @@
    "lang": "te"
   },
   {
-   "id": "c23b6ed5ebea",
+   "id": "9b9b4c99163b",
    "date": "2026-12-01",
-   "pubDate": "2026-12-01",
-   "time": "22:09",
-   "title": "Supreme Court-appointed retired judges take charge as administrators of Thirupparankundram temple, issue dress code for devotees",
-   "summary": "Men are required to wear a shirt and either a dhoti or full-length trousers and women are advised to wear sari, half-saree (davani), or a churidar with a dupatta.",
+   "pubDate": "2026-12-02",
+   "time": "01:55",
+   "title": "Seven AP districts get ‘Surakshit’ awards for HIV control",
+   "summary": "The awards were presented by Union minister of state for health and family welfare Anupriya Patel at a programme organised at the Dr. Ambedkar International Centre in New Delhi on Tuesday, marking World AIDS Day.",
    "facts": [],
-   "source": "The Hindu — National",
-   "sourceId": "hindu-national",
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
    "official": false,
    "ministry": "",
    "alsoIn": [],
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/supreme-court-appointed-retired-judges-take-charge-as-administrators-of-thirupparankundram-temple/article71765077.ece",
-   "bucket": "national",
+   "url": "https://www.thehansindia.com/news/cities/amaravati/seven-ap-districts-get-surakshit-awards-for-hiv-control-1147650",
+   "bucket": "ap",
    "scope": "national",
-   "ap": false,
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Science, Tech & Environment"
+   ],
+   "units": [],
+   "topics": [],
+   "angles": [
+    "Award",
+    "Union Minister",
+    "Family",
+    "Health"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 4,
+    "angles": 20,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 0
+   }
+  },
+  {
+   "id": "651cb72c0fd0",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-02",
+   "time": "01:26",
+   "title": "Historic day for Indian democracy: Lokesh",
+   "summary": "Emphasising its implications for Andhra Pradesh and other southern States, Lokesh said the proposed arrangement would ensure that they would not lose their representation in Parliament.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/amaravati/historic-day-for-indian-democracy-lokesh-1147634",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
    "exams": [
     "G1",
     "G2"
@@ -4261,45 +5050,52 @@
    ],
    "units": [
     {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
      "code": "G2-M1B-U7",
      "exam": "G2",
      "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
     }
    ],
-   "topics": [
-    "Supreme Court and judicial review"
-   ],
+   "topics": [],
    "angles": [
-    "Supreme court",
-    "Appointed"
+    "States"
    ],
-   "score": 45,
+   "score": 42,
    "band": "medium",
    "why": {
-    "syllabus": 24,
-    "angles": 10,
-    "ap": 0,
-    "importance": 6,
+    "syllabus": 12,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
     "reuse": 5
    }
   },
   {
-   "id": "35c5609f6f67",
+   "id": "aca7f4541a8b",
    "date": "2026-12-01",
-   "pubDate": "2026-12-01",
-   "time": "12:16",
-   "title": "Who Is Shyam Sankar? Palantir CTO Shyam Sankar's Reservation Remarks Sparks Row",
-   "summary": "",
-   "facts": [],
-   "source": "NDTV — India",
-   "sourceId": "ndtv-india",
+   "pubDate": "2026-12-02",
+   "time": "01:40",
+   "title": "Nari Shakti Vandan key to Viksit Bharat: Dinakar",
+   "summary": "The Nari Shakti Vandan Adhiniyam, providing 33 per cent reservation for women in legislative bodies, was a historic step towards ensuring their participation in lawmaking and governance.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "The Nari Shakti Vandan Adhiniyam, providing 33 per cent reservation for women in legislative bodies, was a historic step towards ensuring their participation in lawmaking and governance."
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
    "official": false,
    "ministry": "",
    "alsoIn": [],
-   "url": "https://www.ndtv.com/india-news/servile-liar-palantir-cto-shyam-sankars-reservation-comment-sparks-row-12400148#publisher=newsstand",
-   "bucket": "national",
+   "url": "https://www.thehansindia.com/andhra-pradesh/nari-shakti-vandan-key-to-viksit-bharat-dinakar-1147643",
+   "bucket": "ap",
    "scope": "national",
-   "ap": false,
+   "ap": true,
    "exams": [
     "G1",
     "G2"
@@ -4324,123 +5120,59 @@
     "Reservation and social justice"
    ],
    "angles": [],
-   "score": 45,
+   "score": 41,
    "band": "medium",
    "why": {
-    "syllabus": 30,
+    "syllabus": 14,
     "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 15
+    "ap": 20,
+    "importance": 2,
+    "reuse": 5
    }
   },
   {
-   "id": "eda41c68246d",
+   "id": "b2e96e22227c",
    "date": "2026-12-01",
-   "pubDate": "2026-12-01",
-   "time": "16:46",
-   "title": "'House can't wait for anyone': Lok Sabha Speaker over delay in Rahul Gandhi's Parliament address",
-   "summary": "Lok Sabha Speaker Birla clarified that the House cannot wait for anyone indefinitely.",
+   "pubDate": "2026-12-02",
+   "time": "04:57",
+   "title": "వాణిజ్య పన్నుల ఆదాయం రూ.6,783 కోట్లు అదనం",
+   "summary": "",
    "facts": [],
-   "source": "Hindustan Times — India",
-   "sourceId": "ht-india",
+   "source": "Eenadu — Andhra Pradesh",
+   "sourceId": "eenadu-ap",
    "official": false,
    "ministry": "",
    "alsoIn": [],
-   "url": "https://www.hindustantimes.com/india-news/house-cant-wait-for-anyone-lok-sabha-speaker-over-delay-in-rahul-gandhis-parliament-address-delimitation-om-birla-101796123427320.html",
-   "bucket": "national",
+   "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/general/1799/126219356",
+   "bucket": "ap",
    "scope": "national",
-   "ap": false,
+   "ap": true,
    "exams": [
-    "G1",
     "G2"
    ],
-   "subject": "Polity, Society & IR",
+   "subject": "Economy",
    "subjects": [
-    "Polity, Society & IR",
-    "History & Culture"
+    "Economy"
    ],
    "units": [
     {
-     "code": "G2-M1B-U7",
+     "code": "G2-M2A-U4",
      "exam": "G2",
-     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
-    },
-    {
-     "code": "G1-B2",
-     "exam": "G1",
-     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+     "label": "Structure of the Andhra Pradesh Economy and Public Finance - GSDP and Sectoral Contribution, Per Capita Income, State Revenue, Expenditure, Debt, Central Assistance, External Assistance, Recent AP Budget"
     }
    ],
    "topics": [],
-   "angles": [
-    "Speaker"
-   ],
-   "score": 44,
+   "angles": [],
+   "score": 41,
    "band": "medium",
    "why": {
-    "syllabus": 24,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "3ae6b43ba1ac",
-   "date": "2026-12-01",
-   "pubDate": "2026-12-01",
-   "time": "19:34",
-   "title": "\"Our MP Detained In Ghaziabad\": Akhilesh Yadav As Parliament Votes On Delimitation",
-   "summary": "The Samajwadi Party, which has 37 MPs in the Lower House, has issued a three-line whip directing all its Lok Sabha members to remain present throughout the special session and vote against the proposed legislation.",
-   "facts": [],
-   "source": "NDTV — India",
-   "sourceId": "ndtv-india",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.ndtv.com/india-news/our-mp-detained-in-ghaziabad-akhilesh-yadav-as-parliament-votes-on-delimitation-12402164#publisher=newsstand",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR"
-   ],
-   "units": [
-    {
-     "code": "G1-B2",
-     "exam": "G1",
-     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
-    },
-    {
-     "code": "G2-M1B-U7",
-     "exam": "G2",
-     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
-    },
-    {
-     "code": "G2-M1B-U9",
-     "exam": "G2",
-     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Members"
-   ],
-   "score": 44,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 15
-   }
+    "syllabus": 12,
+    "angles": 0,
+    "ap": 20,
+    "importance": 4,
+    "reuse": 5
+   },
+   "lang": "te"
   },
   {
    "id": "621175faad06",
@@ -4488,6 +5220,54 @@
    }
   },
   {
+   "id": "20f8425128c5",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-02",
+   "time": "01:59",
+   "title": "Book expo on Indian Constitution concludes",
+   "summary": "The exhibition was organised under the initiative of advocate Namala Koteswara Rao to create awareness among the younger generation about the history of the Indian Constitution, the significant contribution of Dr BR Ambedkar to its drafting and the historic debates held in the Constituent Assembly.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/book-expo-on-indian-constitution-concludes-1147653",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "History & Culture",
+   "subjects": [
+    "History & Culture",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-A6",
+     "exam": "G1",
+     "label": "Mahatma Gandhi - Thoughts, Principles, Philosophy and Satyagrahas; Sardar Patel and Subhas Chandra Bose; Dr. B.R. Ambedkar; India after Independence and Reorganisation of States"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Constituent Assembly",
+    "Constitution"
+   ],
+   "score": 38,
+   "band": "low",
+   "why": {
+    "syllabus": 6,
+    "angles": 10,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 2
+   }
+  },
+  {
    "id": "bedaeee32775",
    "date": "2026-12-01",
    "pubDate": "2026-12-01",
@@ -4516,6 +5296,51 @@
      "code": "G2-M1A-U2",
      "exam": "G2",
      "label": "Major and Minor Dynasties of Andhradesa between the 11th and 16th Centuries A.D. - Socio-Religious and Economic Conditions, Growth of Telugu Language and Literature, Art and Architecture"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 37,
+   "band": "low",
+   "why": {
+    "syllabus": 12,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "cb97b48744a2",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-02",
+   "time": "01:25",
+   "title": "Google set to expand AP footprint beyond AI hub",
+   "summary": "Vizag to get dedicated AI hardware assembly unit",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/amaravati/google-set-to-expand-ap-footprint-beyond-ai-hub-1147633",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Polity, Society & IR",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U5",
+     "exam": "G2",
+     "label": "Agriculture and Allied, Industrial and Services Sectors of Andhra Pradesh - Production Trends, Cropping Pattern, Rural Credit, Agricultural Marketing, Schemes, Industry Policy and Incentives, MSMEs, Industrial Corridors, IT and Electronics"
     }
    ],
    "topics": [],
@@ -4583,6 +5408,97 @@
     "ap": 20,
     "importance": 2,
     "reuse": 2
+   }
+  },
+  {
+   "id": "98021cb29f10",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-02",
+   "time": "02:19",
+   "title": "Op Trishul aims for drug-free AP: DGP",
+   "summary": "Steps were being taken to establish De-addiction Centres of Excellence at Visakhapatnam, Tirupati and Amaravati in coordination with the Health and Social Welfare departments.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/op-trishul-aims-for-drug-free-ap-dgp-1147662",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Polity, Society & IR",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-C5",
+     "exam": "G1",
+     "label": "Andhra Pradesh Economy after Bifurcation (2014) and the A.P. Reorganisation Act, 2014 - Economic Issues, Central Assistance, Special Status and the Controversy"
+    }
+   ],
+   "topics": [
+    "Amaravati Capital Region"
+   ],
+   "angles": [
+    "Health"
+   ],
+   "score": 35,
+   "band": "low",
+   "why": {
+    "syllabus": 8,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 2
+   }
+  },
+  {
+   "id": "bc1a2c4a836a",
+   "date": "2026-12-01",
+   "pubDate": "2026-12-02",
+   "time": "02:07",
+   "title": "Senior ranking tennis tournament inaugurated",
+   "summary": "More than 175 players representing various States across the country are participating in the tournament",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/senior-ranking-tennis-tournament-inaugurated-1147657",
+   "bucket": "ap",
+   "scope": "dynamic",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Current Affairs",
+   "subjects": [
+    "Current Affairs"
+   ],
+   "units": [],
+   "topics": [],
+   "angles": [
+    "States",
+    "Tennis",
+    "Ranking"
+   ],
+   "score": 35,
+   "band": "low",
+   "why": {
+    "syllabus": 0,
+    "angles": 15,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 0
    }
   }
  ]
