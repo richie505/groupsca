@@ -1,12 +1,12 @@
 {
  "version": 1,
  "date": "2026-12-04",
- "updated": "2026-12-04T16:12:29.025Z",
+ "updated": "2026-12-04T21:21:51.438Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 172,
+   "found": 175,
    "error": null
   },
   {
@@ -36,14 +36,14 @@
   {
    "id": "ie-india",
    "name": "Indian Express — India",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "ie-explained",
    "name": "Indian Express — Explained",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "toi-india",
@@ -54,7 +54,7 @@
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 46,
+   "found": 48,
    "error": null
   },
   {
@@ -96,8 +96,8 @@
   {
    "id": "ie-economy",
    "name": "Indian Express — Economy",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "mint-news",
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 8,
+   "found": 6,
    "error": null
   },
   {
@@ -174,20 +174,20 @@
   {
    "id": "sakshi",
    "name": "Sakshi",
-   "found": 10,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 152,
+   "found": 108,
    "error": null
   },
   {
    "id": "ie-hyderabad",
    "name": "Indian Express — Hyderabad",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "hindu-telangana",
@@ -209,6 +209,76 @@
   }
  ],
  "items": [
+  {
+   "id": "56fa753063c7",
+   "date": "2026-12-04",
+   "pubDate": "2026-12-04",
+   "time": "23:53",
+   "title": "Rajya Sabha Secretariat requests all state Assemblies to ratify women's reservation bill: Union Minister Kiren Rijiju",
+   "summary": "Article 368 of the Constitution states some amendments need ratification by at least half of the state legislatures before they can go to the President.",
+   "facts": [],
+   "source": "Hindustan Times — India",
+   "sourceId": "ht-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [
+    "NDTV — India"
+   ],
+   "url": "https://www.hindustantimes.com/india-news/rajya-sabha-secretariat-requests-all-state-assemblies-to-ratify-womens-reservation-bill-union-minister-kiren-rijiju-101796408120567.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Bill",
+    "Amendments",
+    "Union Minister",
+    "Constitution",
+    "States",
+    "Amendment"
+   ],
+   "score": 71,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 20,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
   {
    "id": "70c82c612e71",
    "date": "2026-12-04",
@@ -1693,6 +1763,74 @@
    }
   },
   {
+   "id": "6f3e2b7c7c8c",
+   "date": "2026-12-04",
+   "pubDate": "2026-12-05",
+   "time": "02:25",
+   "title": "Rising encounter killings, custodial deaths threaten rule of law: Justice Bhuyan",
+   "summary": "Supreme Court Judge Ujjal Bhuyan has raised alarms regarding the increase in encounter killings and custodial deaths. He highlighted the negative impact that extra-judicial killings have on India's constitutional and judicial systems. Justice Bhuyan criticized the Centre for amending the criteria for the National Human Rights Commission chairperson.",
+   "facts": [],
+   "source": "Times of India — India",
+   "sourceId": "toi-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [
+    "Times of India — Top stories"
+   ],
+   "url": "https://timesofindia.indiatimes.com/india/rising-encounter-killings-custodial-deaths-threaten-rule-of-law-justice-bhuyan/articleshow/136465384.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G1-B1",
+     "exam": "G1",
+     "label": "Indian Constitution - Evolution, Features, Preamble, Fundamental Rights, Fundamental Duties, DPSP, Amendments, Significant Provisions and Basic Structure"
+    },
+    {
+     "code": "G2-M1B-U6",
+     "exam": "G2",
+     "label": "Nature of the Indian Constitution, Constitutional Development, Salient Features, Preamble, Fundamental Rights, DPSP and their Relationship, Fundamental Duties, Amendment, Basic Structure"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [
+    "Supreme Court and judicial review"
+   ],
+   "angles": [
+    "National Human Rights Commission",
+    "Supreme court",
+    "Rule of Law",
+    "Human Rights"
+   ],
+   "score": 61,
+   "band": "high",
+   "why": {
+    "syllabus": 26,
+    "angles": 20,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
    "id": "b712041904a9",
    "date": "2026-12-04",
    "pubDate": "2026-12-04",
@@ -1771,6 +1909,67 @@
     "angles": 10,
     "ap": 0,
     "importance": 11,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "3e09b247c75c",
+   "date": "2026-12-04",
+   "pubDate": "2026-12-04",
+   "time": "23:55",
+   "title": "Supreme Court, High Courts, NHRC are there, yet State still kills suspects in ‘fake’ encounters: Justice Bhuyan",
+   "summary": "“Encounter philosophy is a criminal philosophy. Otherwise, it will destroy our constitutional system,” says the Supreme Court judge",
+   "facts": [],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/supreme-court-high-courts-nhrc-are-there-yet-state-still-kills-suspects-in-fake-encounters-justice-bhuyan/article71778049.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-M1B-U8",
+     "exam": "G2",
+     "label": "Distribution of Legislative and Executive Powers; Union-State Legislative, Administrative and Financial Relations; Constitutional Bodies; Human Rights Commission; RTI; Lokpal and Lok Ayukta"
+    }
+   ],
+   "topics": [
+    "Supreme Court and judicial review",
+    "High Courts and judicial infrastructure"
+   ],
+   "angles": [
+    "High courts",
+    "Supreme court",
+    "High Court"
+   ],
+   "score": 60,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 15,
+    "ap": 0,
+    "importance": 0,
     "reuse": 15
    }
   },
@@ -2909,6 +3108,75 @@
    }
   },
   {
+   "id": "40181211fb05",
+   "date": "2026-12-04",
+   "pubDate": "2026-12-04",
+   "time": "21:36",
+   "title": "NUCLEAR SCIENCE FOR AGRICULTURAL PROSPERITY: 7 NEW ADVANCED CROP VARIETIES NOTIFIED, TAKING BARCS CONTRIBUTION TO 79 VARIETIES",
+   "summary": "04 DEC 2026 9:36PM by PIB Delhi A Landmark Milestone for BARC's Agricultural Research: With the notification of seven new crop varieties, the total number of crop varieties developed by BARC has crossed the momentous milestone of 75 and now stands at 79, strengthening its contribution to India's agricultural development.",
+   "facts": [
+    {
+     "angle": "Firsts / records",
+     "text": "TAKSM-140 is the first climate-resilient mungbean variety released for summer cultivation in Vidarbha and offers synchronous maturity, facilitating uniform harvesting."
+    },
+    {
+     "angle": "Figures",
+     "text": "BARC is undertaking field demonstrations and seed distribution events to promote the adoption of these improved varieties among farmers."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Department of Atomic Energy",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345879&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Science, Tech & Environment",
+    "History & Culture",
+    "Polity, Society & IR",
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    },
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2B-U1",
+     "exam": "G2",
+     "label": "Technology Missions, Policies and Applications - National S&T Policy"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Developed by"
+   ],
+   "score": 53,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 9,
+    "reuse": 15
+   }
+  },
+  {
    "id": "9b10580ce383",
    "date": "2026-12-04",
    "pubDate": "2026-12-04",
@@ -3400,6 +3668,68 @@
    }
   },
   {
+   "id": "b8e53128c12c",
+   "date": "2026-12-04",
+   "pubDate": "2026-12-04",
+   "time": "23:13",
+   "title": "‘Bihar showed the way’: Sanjay Jha cites 50% women’s quota at panchayat level as delimitation bills clear Parliament | Exclusive",
+   "summary": "Jha also spoke about the RJD, saying the time had come for the party to accept change and move forward from “lantern politics.”",
+   "facts": [],
+   "source": "Hindustan Times — India",
+   "sourceId": "ht-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.hindustantimes.com/india-news/bihar-showed-the-way-sanjay-jha-cites-50-per-cent-women-s-quota-at-panchayat-level-as-delimitation-bills-clear-parliament-exclusive-101796404957959.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill",
+    "Bills"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
    "id": "35eea5eb8ab9",
    "date": "2026-12-04",
    "pubDate": "2026-12-04",
@@ -3445,6 +3775,58 @@
    "angles": [
     "Years",
     "ISRO"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "46acc0f6744b",
+   "date": "2026-12-04",
+   "pubDate": "2026-12-04",
+   "time": "21:44",
+   "title": "Flipkart seeks RBI nod to transfer NBFC licence to PhonePe ahead of IPO",
+   "summary": "The move would give Walmart-backed PhonePe its own NBFC licence as it expands its lending business ahead of a planned IPO, with regulatory approval expected in 60-90 days",
+   "facts": [],
+   "source": "Business Standard",
+   "sourceId": "bs-top",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.business-standard.com/companies/news/flipkart-seeks-rbi-nod-to-transfer-nbfc-licence-to-phonepe-ahead-of-ipo-126120401363_1.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U2",
+     "exam": "G2",
+     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
+    },
+    {
+     "code": "G1-C4",
+     "exam": "G1",
+     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "RBI",
+    "NBFC"
    ],
    "score": 49,
    "band": "medium",
@@ -3555,6 +3937,74 @@
    "angles": [
     "RBI",
     "Bonds"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "20d848966be1",
+   "date": "2026-12-04",
+   "pubDate": "2026-12-04",
+   "time": "22:50",
+   "title": "India may get plastic currency notes from next financial year, says RBI Governor",
+   "summary": "Australia was the first to introduce it in 1988. Other major nations that use polymer banknotes include UK, Canada, New Zealand, Singapore, Vietnam, and Romania",
+   "facts": [
+    {
+     "angle": "Firsts / records",
+     "text": "Australia was the first to introduce it in 1988."
+    }
+   ],
+   "source": "Hindustan Times — India",
+   "sourceId": "ht-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.hindustantimes.com/india-news/india-may-get-polymer-plastic-currency-notes-from-next-financial-year-says-rbi-governor-sanjay-malhotra-101796402608103.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    },
+    {
+     "code": "G1-C4",
+     "exam": "G1",
+     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M2A-U2",
+     "exam": "G2",
+     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Governor",
+    "RBI"
    ],
    "score": 49,
    "band": "medium",
@@ -4100,442 +4550,6 @@
     "angles": 10,
     "ap": 0,
     "importance": 0,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "d26a8496857d",
-   "date": "2026-12-04",
-   "pubDate": "2026-12-04",
-   "time": "13:41",
-   "title": "NHEV to set up 271 charging stations across 5,500 km of national highways",
-   "summary": "The ₹12,900-crore initiative aims to establish an integrated nationwide network of next-generation electric mobility infrastructure.",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "The ₹12,900-crore initiative aims to establish an integrated nationwide network of next-generation electric mobility infrastructure."
-    }
-   ],
-   "source": "BusinessLine — Economy",
-   "sourceId": "bl-economy",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.thehindubusinessline.com/economy/logistics/nhev-to-set-up-271-charging-stations-across-5500-km-of-national-highways/article71776304.ece",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Geography",
-   "subjects": [
-    "Geography",
-    "Economy",
-    "Science, Tech & Environment"
-   ],
-   "units": [
-    {
-     "code": "G1-D4",
-     "exam": "G1",
-     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
-    },
-    {
-     "code": "G2-S2",
-     "exam": "G2",
-     "label": "Screening S2. Geography"
-    }
-   ],
-   "topics": [
-    "National Highways and land use"
-   ],
-   "angles": [
-    "Highways"
-   ],
-   "score": 48,
-   "band": "medium",
-   "why": {
-    "syllabus": 28,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "65442f0ca1b9",
-   "date": "2026-12-04",
-   "pubDate": "2026-12-04",
-   "time": "13:11",
-   "title": "CCI approves acquisition of 50% of shares of Jorf Fertilizers Company I, S.A. by KAES Phosphate Holdings",
-   "summary": "04 DEC 2026 1:11PM by PIB Delhi The Competition Commission of India (CCI) has approved the acquisition of 50% of the shares of Jorf Fertilizers Company I, S.A. by KAES Phosphate Holdings, LLC. The proposed combination involves the acquisition of 50% of the shares of Jorf Fertilizers Company I, S.A. (JFC1) by KAES Phosphate Holdings, LLC (KAES). KAES is a holding company with no market-facing activities of its own.",
-   "facts": [],
-   "source": "PIB",
-   "sourceId": "pib",
-   "official": true,
-   "ministry": "Competition Commission of India",
-   "alsoIn": [],
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345568&reg=3&lang=1",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR",
-    "Economy"
-   ],
-   "units": [
-    {
-     "code": "G2-M2A-U3",
-     "exam": "G2",
-     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
-    },
-    {
-     "code": "G1-B4",
-     "exam": "G1",
-     "label": "Impact of Liberalization, Privatization and Globalization on Governance; Statutory, Regulatory and Quasi-Judicial Bodies"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Acquisition"
-   ],
-   "score": 47,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 5,
-    "ap": 0,
-    "importance": 3,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "5ea10b7823a9",
-   "date": "2026-12-04",
-   "pubDate": "2026-12-04",
-   "time": "18:04",
-   "title": "IIT Roorkee records India’s first six-component earthquake motions",
-   "summary": "In Uttarakhand, researchers at the Indian Institute of Technology, Roorkee, have achieved a significant breakthrough in earthquake monitoring and research. The team from the Department of Earthquake Engineering has for the first time has directly recorded six-component seismic motions, capturing both translational and rotational movements of the Earth. Using advanced rotational seismometers, the […]",
-   "facts": [
-    {
-     "angle": "Firsts / records",
-     "text": "The team from the Department of Earthquake Engineering has for the first time has directly recorded six-component seismic motions, capturing both translational and rotational movements of the Earth."
-    },
-    {
-     "angle": "Figures",
-     "text": "Using advanced rotational seismometers, the […]"
-    }
-   ],
-   "source": "AIR News — National",
-   "sourceId": "air-national",
-   "official": true,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://newsonair.gov.in/iit-roorkee-records-indias-first-six-component-earthquake-motions/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Geography",
-   "subjects": [
-    "Geography",
-    "Science, Tech & Environment"
-   ],
-   "units": [
-    {
-     "code": "G1-D2",
-     "exam": "G1",
-     "label": "Physical Geography of the World, India and Andhra Pradesh - Physical Divisions, Earthquakes, Landslides, Drainage, Climate and Monsoon, Vegetation, Parks and Sanctuaries, Soils, Rocks and Minerals"
-    },
-    {
-     "code": "G2-S2",
-     "exam": "G2",
-     "label": "Screening S2. Geography"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "IIT"
-   ],
-   "score": 47,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 5,
-    "ap": 0,
-    "importance": 3,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "68ac307ff8be",
-   "date": "2026-12-04",
-   "pubDate": "2026-12-04",
-   "time": "13:30",
-   "title": "Onion Mandi Prices Decline as Kharif Arrivals Increase from Major Producing States",
-   "summary": "Higher supplies from Karnataka, Maharashtra's Nashik, Rajasthan and Madhya Pradesh have improved overall market availability and exerted downward pressure on mandi prices. With the arrival of larger volumes of fresh kharif onions in key mandis, prices have moderated across most major markets.",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "The all-India average mandi price of onion declined from maximum reported price of Rs 4,656 per quintal to Rs. 2,745 per quintal , registering a reduction of around 41% during last month."
-    },
-    {
-     "angle": "Figures",
-     "text": "The current all-India average retail price of onion at Rs.51.63 per kg is around 11% lower than the corresponding level of Rs.57.80 per kg in 2023 and 3.8% lower than Rs. 53.72 per kg in 2024."
-    },
-    {
-     "angle": "Figures",
-     "text": "Similarly, the maximum reported retail price during November stood at Rs. 58.68 per kg in 2024 and Rs. 60.36 per kg in 2023, both higher than the peak price recorded during the corresponding period in the current year."
-    }
-   ],
-   "source": "PIB",
-   "sourceId": "pib",
-   "official": true,
-   "ministry": "Ministry of Consumer Affairs, Food & Public Distribution",
-   "alsoIn": [
-    "PIB Hyderabad"
-   ],
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345576&reg=3&lang=1",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy"
-   ],
-   "units": [
-    {
-     "code": "G1-C3",
-     "exam": "G1",
-     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
-    },
-    {
-     "code": "G2-M2A-U3",
-     "exam": "G2",
-     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "States"
-   ],
-   "score": 47,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 5,
-    "ap": 0,
-    "importance": 3,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "0cb0debbb366",
-   "date": "2026-12-04",
-   "pubDate": "2026-12-04",
-   "time": "18:11",
-   "title": "Union Minister HD Kumaraswamy Inaugurates ₹165.20 Cr High-Speed Shaft at MOIL’s Gumgaon Mine in Nagpur",
-   "summary": "Minister of Steel Reviews MOIL Operations, Pushes Safer Mining and Domestic Output Gumgaon Mine Gets High-Speed Shaft as H.D. Kumaraswamy Reviews MOIL’s Growth Roadmap 04 DEC 2026 6:11PM by PIB Delhi Union Minister of Steel and Heavy Industries H.D.",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "Kumaraswamy arrived in Nagpur on Friday for a comprehensive visit to MOIL Limited mines, inaugurating a new high-speed shaft at the Gumgaon mine, interacting with workers, and chairing a review meeting with senior officials on strengthening India’s mining and mineral sector."
-    },
-    {
-     "angle": "Scheme / launch",
-     "text": "Kumaraswamy inaugurated the newly built high-speed shaft at MOIL’s Gumgaon mine, executed at a project cost of ₹165.20 crore plus GST."
-    },
-    {
-     "angle": "Figures",
-     "text": "Designed to enhance underground hoisting speed, operational efficiency, and worker safety, the circular vertical shaft features a 6.5-metre diameter, a 350-metre depth with multiple insets, and a 48-metre-tall head gear weighing 314 tonnes."
-    }
-   ],
-   "source": "PIB",
-   "sourceId": "pib",
-   "official": true,
-   "ministry": "Ministry of Steel",
-   "alsoIn": [],
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345755&reg=3&lang=1",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Science, Tech & Environment",
-   "subjects": [
-    "Science, Tech & Environment",
-    "Geography",
-    "Polity, Society & IR",
-    "Economy"
-   ],
-   "units": [
-    {
-     "code": "G1-D2",
-     "exam": "G1",
-     "label": "Physical Geography of the World, India and Andhra Pradesh - Physical Divisions, Earthquakes, Landslides, Drainage, Climate and Monsoon, Vegetation, Parks and Sanctuaries, Soils, Rocks and Minerals"
-    },
-    {
-     "code": "G1-F21",
-     "exam": "G1",
-     "label": "Energy Requirement and Efficiency - India's Energy Needs and Deficit, Energy Resources and Dependence, Energy Policy, Government Policies and Programmes, Solar, Wind and Nuclear Energy"
-    },
-    {
-     "code": "G2-M2B-U2",
-     "exam": "G2",
-     "label": "Energy Management - Installed Capacities and Demand, National Energy Policy, National Policy on Biofuels, Bharat Stage Norms, Non-Renewable and Renewable Energy, New Initiatives in the Renewable Sector"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Union Minister",
-    "Industries",
-    "mines"
-   ],
-   "score": 47,
-   "band": "medium",
-   "why": {
-    "syllabus": 18,
-    "angles": 15,
-    "ap": 0,
-    "importance": 9,
-    "reuse": 5
-   }
-  },
-  {
-   "id": "cb4c5ae842d2",
-   "date": "2026-12-04",
-   "pubDate": "2026-12-04",
-   "time": "16:24",
-   "title": "Union Minister Shri Jayant Chaudhary Launches Skill Instructor Registry (SIR) to Strengthen Indias Skill Development Ecosystem",
-   "summary": "National digital platform to enable discovery, recognition and optimal utilisation of instructors across the country 04 DEC 2026 4:24PM by PIB Delhi Shri Jayant Chaudhary, Minister of State (Independent Charge) for Skill Development and Entrepreneurship and Minister of State for Education, Government of India, today launched the Skill Instructor Registry (SIR) at Kaushal Bhawan, New Delhi.",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "The initiative marks a significant step towards strengthening India's skilling ecosystem by establishing a unified national digital platform for trainers and instructors."
-    },
-    {
-     "angle": "Summit / exercise",
-     "text": "The Skill Instructor Registry (SIR) hosted in the Skill India Digital Hub(SIDH) is envisioned as a national digital identity and discovery platform for India's trainers and instructors."
-    },
-    {
-     "angle": "Figures",
-     "text": "The platform provides a common digital profile for trainers, capturing their skills, qualifications, certifications, professional experience, location and verification status, supported by a unique digital identity."
-    }
-   ],
-   "source": "PIB",
-   "sourceId": "pib",
-   "official": true,
-   "ministry": "Ministry of Skill Development and Entrepreneurship",
-   "alsoIn": [],
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345663&reg=3&lang=1",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy",
-    "Science, Tech & Environment",
-    "Polity, Society & IR"
-   ],
-   "units": [
-    {
-     "code": "G2-M2B-U3",
-     "exam": "G2",
-     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
-    },
-    {
-     "code": "G1-C2",
-     "exam": "G1",
-     "label": "National Income and its Concepts; India's National Accounts; Demographic Issues; Poverty and Inequalities; Occupational Structure and Unemployment; Employment and Poverty Eradication Schemes; Rural and Urban Development"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Union Minister"
-   ],
-   "score": 47,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 5,
-    "ap": 0,
-    "importance": 3,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "58b2d274cb9f",
-   "date": "2026-12-04",
-   "pubDate": "2026-12-04",
-   "time": "20:08",
-   "title": "Chana acreage expands in MP and UP, but India’s total area under the pulse crop lags by 20%",
-   "summary": "Poor soil moisture hits chana coverage in other States; overall pulses and wheat area trail by 10 per cent each",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "Poor soil moisture hits chana coverage in other States; overall pulses and wheat area trail by 10 per cent each"
-    }
-   ],
-   "source": "BusinessLine — Economy",
-   "sourceId": "bl-economy",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.thehindubusinessline.com/economy/agri-business/chana-acreage-expands-in-mp-and-up-but-indias-total-area-under-the-pulse-crop-lags-by-20/article71777475.ece",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy",
-    "Geography"
-   ],
-   "units": [
-    {
-     "code": "G1-C3",
-     "exam": "G1",
-     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
-    },
-    {
-     "code": "G2-M2A-U3",
-     "exam": "G2",
-     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "States"
-   ],
-   "score": 46,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 5,
-    "ap": 0,
-    "importance": 2,
     "reuse": 15
    }
   },
