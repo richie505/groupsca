@@ -1,12 +1,12 @@
 {
  "version": 1,
  "date": "2026-12-03",
- "updated": "2026-12-04T01:40:10.310Z",
+ "updated": "2026-12-04T16:12:29.025Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 127,
+   "found": 172,
    "error": null
   },
   {
@@ -18,13 +18,13 @@
   {
    "id": "pib-hyderabad",
    "name": "PIB Hyderabad",
-   "found": 4,
+   "found": 140,
    "error": null
   },
   {
    "id": "air",
    "name": "AIR News",
-   "found": 46,
+   "found": 41,
    "error": null
   },
   {
@@ -36,14 +36,14 @@
   {
    "id": "ie-india",
    "name": "Indian Express — India",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "ie-explained",
    "name": "Indian Express — Explained",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "toi-india",
@@ -96,8 +96,8 @@
   {
    "id": "ie-economy",
    "name": "Indian Express — Economy",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "mint-news",
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 6,
+   "found": 8,
    "error": null
   },
   {
@@ -168,26 +168,26 @@
   {
    "id": "hans-ap",
    "name": "The Hans India — Andhra Pradesh",
-   "found": 54,
+   "found": 44,
    "error": null
   },
   {
    "id": "sakshi",
    "name": "Sakshi",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 10,
+   "error": null
   },
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 141,
+   "found": 152,
    "error": null
   },
   {
    "id": "ie-hyderabad",
    "name": "Indian Express — Hyderabad",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "hindu-telangana",
@@ -630,6 +630,62 @@
     "angles": 20,
     "ap": 0,
     "importance": 9,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "b4fe56992920",
+   "date": "2026-12-03",
+   "pubDate": "2026-12-04",
+   "time": "05:45",
+   "title": "Agriculture dept, ANGRAU to set up mechanisation training centres",
+   "summary": "The MoU documents were exchanged between agriculture director Dr Manazir Jeelani Samoon and ANGRAU vice-chancellor Dr P V Satyanarayana, in the presence of registrar Dr A Mani and dean of agricultural engineering Dr Jagannadha Rao, at the Agriculture Commissionerate in Mangalagiri on Thursday.",
+   "facts": [
+    {
+     "angle": "Agreement / MoU",
+     "text": "The MoU documents were exchanged between agriculture director Dr Manazir Jeelani Samoon and ANGRAU vice-chancellor Dr P V Satyanarayana, in the presence of registrar Dr A Mani and dean of agricultural engineering Dr Jagannadha Rao, at the Agriculture Commissionerate in Mangalagiri on Thursday."
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/agriculture-dept-angrau-to-set-up-mechanisation-training-centres-1148347",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Agriculture"
+   ],
+   "score": 68,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 20,
+    "importance": 4,
     "reuse": 15
    }
   },
@@ -1332,6 +1388,133 @@
    }
   },
   {
+   "id": "b501b937e1dc",
+   "date": "2026-12-03",
+   "pubDate": "2026-12-04",
+   "time": "04:00",
+   "title": "MoU signed to promote road infrastructure innovation",
+   "summary": "The MoU was signed during a workshop organised at Andhra Pradesh Capital Region Development Authority (APCRDA) headquarters in Amaravati on Thursday in the presenceof CRDA Commissioner Vijayaramaraju and Amaravati Development Corporation chairperson Lakshmi Parthasarathy.",
+   "facts": [
+    {
+     "angle": "Agreement / MoU",
+     "text": "The MoU was signed during a workshop organised at Andhra Pradesh Capital Region Development Authority (APCRDA) headquarters in Amaravati on Thursday in the presenceof CRDA Commissioner Vijayaramaraju and Amaravati Development Corporation chairperson Lakshmi Parthasarathy."
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/amaravati/mou-signed-to-promote-road-infrastructure-innovation-1148340",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C5",
+     "exam": "G1",
+     "label": "Andhra Pradesh Economy after Bifurcation (2014) and the A.P. Reorganisation Act, 2014 - Economic Issues, Central Assistance, Special Status and the Controversy"
+    },
+    {
+     "code": "G2-M2A-U5",
+     "exam": "G2",
+     "label": "Agriculture and Allied, Industrial and Services Sectors of Andhra Pradesh - Production Trends, Cropping Pattern, Rural Credit, Agricultural Marketing, Schemes, Industry Policy and Incentives, MSMEs, Industrial Corridors, IT and Electronics"
+    }
+   ],
+   "topics": [
+    "Amaravati Capital Region",
+    "AP Capital Region Development Authority (APCRDA)"
+   ],
+   "angles": [
+    "headquarters"
+   ],
+   "score": 64,
+   "band": "high",
+   "why": {
+    "syllabus": 20,
+    "angles": 5,
+    "ap": 20,
+    "importance": 4,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "90ca402a2c0d",
+   "date": "2026-12-03",
+   "pubDate": "2026-12-04",
+   "time": "05:45",
+   "title": "Persons with disabilities should be given a place in legislative bodies",
+   "summary": "Venkatarao pointed out that while the Election Commission recorded 8.84 million (88.4 lakh) voters with disabilities for 2024 elections, not a single seat has been reserved for them in either Parliament or any State legislative assembly.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Venkatarao pointed out that while the Election Commission recorded 8.84 million (88.4 lakh) voters with disabilities for 2024 elections, not a single seat has been reserved for them in either Parliament or any State legislative assembly."
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/visakhapatnam/persons-with-disabilities-should-be-given-a-place-in-legislative-bodies-1148367",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    },
+    {
+     "code": "G2-M1B-U8",
+     "exam": "G2",
+     "label": "Distribution of Legislative and Executive Powers; Union-State Legislative, Administrative and Financial Relations; Constitutional Bodies; Human Rights Commission; RTI; Lokpal and Lok Ayukta"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Election Commission",
+    "Legislative assembly",
+    "PERSONS"
+   ],
+   "score": 64,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 15,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   }
+  },
+  {
    "id": "672dc1108fa7",
    "date": "2026-12-03",
    "pubDate": "2026-12-03",
@@ -1623,6 +1806,59 @@
    }
   },
   {
+   "id": "21f10c19b097",
+   "date": "2026-12-03",
+   "pubDate": "2026-12-04",
+   "time": "04:30",
+   "title": "Vizag steel workers seek Rs 300 cr salary dues",
+   "summary": "Steel INTUC leaders submit a memorandum to Union Ministers on Visakhapatnam Steel Plant workers’ issues",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/visakhapatnam/vizag-steel-workers-seek-rs-300-cr-salary-dues-1148362",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C5",
+     "exam": "G1",
+     "label": "Andhra Pradesh Economy after Bifurcation (2014) and the A.P. Reorganisation Act, 2014 - Economic Issues, Central Assistance, Special Status and the Controversy"
+    },
+    {
+     "code": "G2-M2A-U5",
+     "exam": "G2",
+     "label": "Agriculture and Allied, Industrial and Services Sectors of Andhra Pradesh - Production Trends, Cropping Pattern, Rural Credit, Agricultural Marketing, Schemes, Industry Policy and Incentives, MSMEs, Industrial Corridors, IT and Electronics"
+    }
+   ],
+   "topics": [
+    "Visakhapatnam Economic Region"
+   ],
+   "angles": [
+    "Union Minister"
+   ],
+   "score": 60,
+   "band": "high",
+   "why": {
+    "syllabus": 20,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
    "id": "9828d8683bbe",
    "date": "2026-12-03",
    "pubDate": "2026-12-03",
@@ -1741,6 +1977,60 @@
     "angles": 10,
     "ap": 0,
     "importance": 8,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "6dca2b942ba6",
+   "date": "2026-12-03",
+   "pubDate": "2026-12-04",
+   "time": "00:15",
+   "title": "No injustice to South in delimitation: Chandrababu Naidu",
+   "summary": "CM Hails Parliament’s nod to delimitation-linked women’s quota",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/amaravati/no-injustice-to-south-in-delimitation-chandrababu-naidu-1148319",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 59,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
     "reuse": 15
    }
   },
@@ -2307,6 +2597,63 @@
    }
   },
   {
+   "id": "21f4171e395f",
+   "date": "2026-12-03",
+   "pubDate": "2026-12-03",
+   "time": "20:26",
+   "title": "Delimitation, women quota Bill clears Parliament, now goes to states",
+   "summary": "",
+   "facts": [],
+   "source": "Indian Express — India",
+   "sourceId": "ie-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://indianexpress.com/article/india/delimitation-women-quota-bill-clears-parliament-goes-to-states-10990353/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill",
+    "States"
+   ],
+   "score": 55,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
    "id": "0355db5acbb6",
    "date": "2026-12-03",
    "pubDate": "2026-12-03",
@@ -2664,6 +3011,54 @@
     "angles": 20,
     "ap": 0,
     "importance": 3,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "ad099176ae22",
+   "date": "2026-12-03",
+   "pubDate": "2026-12-04",
+   "time": "01:00",
+   "title": "Local body elections conducted peacefully: SEC",
+   "summary": "The SEC informed the Governor that all necessary arrangements and precautionary measures had been taken to ensure adherence to election rules and guidelines at every stage",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/local-body-elections-conducted-peacefully-sec-1148326",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [
+    "AP Panchayati Raj and local bodies"
+   ],
+   "angles": [
+    "Governor"
+   ],
+   "score": 54,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
     "reuse": 5
    }
   },
@@ -3457,6 +3852,57 @@
     "ap": 0,
     "importance": 0,
     "reuse": 15
+   }
+  },
+  {
+   "id": "97eb070ba967",
+   "date": "2026-12-03",
+   "pubDate": "2026-12-04",
+   "time": "04:33",
+   "title": "IUML MP opposes delimitation Bill, says it’s communal gerrymandering",
+   "summary": "",
+   "facts": [],
+   "source": "Indian Express — India",
+   "sourceId": "ie-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://indianexpress.com/article/india/iuml-mp-opposes-delimitation-bill-says-its-communal-gerrymandering-10990777/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill",
+    "Gerrymandering"
+   ],
+   "score": 50,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 10
    }
   },
   {
@@ -4320,115 +4766,6 @@
     "angles": 5,
     "ap": 0,
     "importance": 2,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "fa054578113c",
-   "date": "2026-12-03",
-   "pubDate": "2026-12-03",
-   "time": "12:46",
-   "title": "Gold price slump prompts Indian lenders to seek six-month relief from RBI",
-   "summary": "Lenders want the Reserve Bank of India to defer auctions of pledged gold as an 18% fall in prices pushes some loans beyond prescribed loan-to-value limits",
-   "facts": [],
-   "source": "Business Standard",
-   "sourceId": "bs-top",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.business-standard.com/finance/news/gold-price-slump-prompts-indian-lenders-to-seek-six-month-relief-from-rbi-126120300435_1.html",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy"
-   ],
-   "units": [
-    {
-     "code": "G1-C4",
-     "exam": "G1",
-     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
-    },
-    {
-     "code": "G2-M2A-U2",
-     "exam": "G2",
-     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
-    }
-   ],
-   "topics": [
-    "RBI and monetary policy"
-   ],
-   "angles": [
-    "RBI"
-   ],
-   "score": 46,
-   "band": "medium",
-   "why": {
-    "syllabus": 26,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "dba110b6ef42",
-   "date": "2026-12-03",
-   "pubDate": "2026-12-03",
-   "time": "12:59",
-   "title": "Strongest El Nino ever recorded set to peak December-January: UN",
-   "summary": "The naturally-occurring weather phenomenon’s impact on temperatures, rainfall and marine ecosystems will be felt long afterwards, the UN’s World Meteorological Organization said, urging countries to get ready and protect citizens",
-   "facts": [],
-   "source": "The Hindu — International",
-   "sourceId": "hindu-international",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [
-    "The Hindu — Science & Technology",
-    "The Hindu — Energy & Environment"
-   ],
-   "url": "https://www.thehindu.com/sci-tech/energy-and-environment/strongest-el-nino-ever-recorded-set-to-peak-december-january-un/article71772210.ece",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Geography",
-   "subjects": [
-    "Geography",
-    "Science, Tech & Environment"
-   ],
-   "units": [
-    {
-     "code": "G1-D1",
-     "exam": "G1",
-     "label": "General Geography - Earth in the Solar System, Motions, Time, Seasons, Interior of the Earth, Landforms, Atmosphere, Climate, Oceans, Hydrological Disasters, Marine and Continental Resources"
-    },
-    {
-     "code": "G2-M2B-U3",
-     "exam": "G2",
-     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Rainfall",
-    "UN"
-   ],
-   "score": 46,
-   "band": "medium",
-   "why": {
-    "syllabus": 18,
-    "angles": 10,
-    "ap": 0,
-    "importance": 3,
     "reuse": 15
    }
   },
