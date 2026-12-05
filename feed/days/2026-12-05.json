@@ -1,7 +1,7 @@
 {
  "version": 1,
  "date": "2026-12-05",
- "updated": "2026-12-05T16:29:51.400Z",
+ "updated": "2026-12-05T21:07:41.247Z",
  "sources": [
   {
    "id": "pib",
@@ -24,7 +24,7 @@
   {
    "id": "air",
    "name": "AIR News",
-   "found": 54,
+   "found": 57,
    "error": null
   },
   {
@@ -54,7 +54,7 @@
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 48,
+   "found": 47,
    "error": null
   },
   {
@@ -168,7 +168,7 @@
   {
    "id": "hans-ap",
    "name": "The Hans India — Andhra Pradesh",
-   "found": 57,
+   "found": 56,
    "error": null
   },
   {
@@ -180,7 +180,7 @@
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 156,
+   "found": 108,
    "error": null
   },
   {
@@ -268,6 +268,69 @@
    "why": {
     "syllabus": 26,
     "angles": 10,
+    "ap": 20,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "d927a6edb833",
+   "date": "2026-12-05",
+   "pubDate": "2026-12-06",
+   "time": "01:12",
+   "title": "Women’s reservation Bill passed with long term vision",
+   "summary": "Union MoS Dr Pemmasani Chandrasekhar hails the 33% Women’s Reservation Bill at a Guntur rally, thanking PM Narendra Modi and AP CM N Chandrababu Naidu for empowering women in legislatures.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/guntur/womens-reservation-bill-passed-with-long-term-vision-1148767",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Bill"
+   ],
+   "score": 76,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 5,
     "ap": 20,
     "importance": 6,
     "reuse": 15
@@ -396,6 +459,129 @@
    "why": {
     "syllabus": 24,
     "angles": 15,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "4fcb97b31290",
+   "date": "2026-12-05",
+   "pubDate": "2026-12-06",
+   "time": "00:04",
+   "title": "Supreme Court declines fresh probe into Vantara, refers wildlife import law to larger bench: What is the case?",
+   "summary": "The Supreme Court has refused to order a fresh investigation into allegations surrounding the acquisition and import of wild animals by Anant Ambani-led Vantara, holding that the issues had already been examined by a court-appointed Special Investigation Team (SIT).",
+   "facts": [
+    {
+     "angle": "Appointed",
+     "text": "The Supreme Court has refused to order a fresh investigation into allegations surrounding the acquisition and import of wild animals by Anant Ambani-led Vantara, holding that the issues had already been examined by a court-appointed Special Investigation Team (SIT)."
+    }
+   ],
+   "source": "Mint — News",
+   "sourceId": "mint-news",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.livemint.com/news/india/supreme-court-declines-fresh-probe-into-vantara-refers-wildlife-import-law-to-larger-bench-what-is-the-case-11796492405949.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment",
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G1-F22",
+     "exam": "G1",
+     "label": "Environmental Science - Issues and Concerns, Legal Aspects and Treaties, Biodiversity, Climate Change, Forest and Wildlife, Pollution, Disaster Management, Biotechnology and Nanotechnology, Genetic Engineering, Health and Environment"
+    },
+    {
+     "code": "G2-M2B-U3",
+     "exam": "G2",
+     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
+    }
+   ],
+   "topics": [
+    "Supreme Court and judicial review",
+    "Wildlife and forest governance"
+   ],
+   "angles": [
+    "Import",
+    "Supreme court",
+    "Acquisition",
+    "Appointed"
+   ],
+   "score": 71,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 20,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "1e4910e16754",
+   "date": "2026-12-05",
+   "pubDate": "2026-12-06",
+   "time": "02:30",
+   "title": "Work together beyond party lines for devpt: Mayor Ramesh",
+   "summary": "Themed ‘Our city is the responsibility of us all,’ the meeting at the Anantapur Municipal Corporation aims to foster cordial ties and chalk out a collective action plan",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/anantapur/work-together-beyond-party-lines-for-devpt-mayor-ramesh-1148826",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U10",
+     "exam": "G2",
+     "label": "Centralization vs Decentralization; Community Development Programme; Balwant Rai Mehta and Ashok Mehta Committees; 73rd and 74th Constitutional Amendment Acts and their Implementation"
+    },
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    }
+   ],
+   "topics": [
+    "AP Panchayati Raj and local bodies"
+   ],
+   "angles": [
+    "Lines"
+   ],
+   "score": 70,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 5,
     "ap": 20,
     "importance": 0,
     "reuse": 15
@@ -548,6 +734,72 @@
    }
   },
   {
+   "id": "e7b2b423fd8e",
+   "date": "2026-12-05",
+   "pubDate": "2026-12-06",
+   "time": "01:04",
+   "title": "AP tops national rankings in agri, fisheries, bank credit",
+   "summary": "State leads in fruit and fish production, paddy yield Agricultural credit outstanding crosses Rs 3.35 lakh cr",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "State leads in fruit and fish production, paddy yield Agricultural credit outstanding crosses Rs 3.35 lakh cr"
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/amaravati/ap-tops-national-rankings-in-agri-fisheries-bank-credit-1148760",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U2",
+     "exam": "G2",
+     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    },
+    {
+     "code": "G2-M2A-U5",
+     "exam": "G2",
+     "label": "Agriculture and Allied, Industrial and Services Sectors of Andhra Pradesh - Production Trends, Cropping Pattern, Rural Credit, Agricultural Marketing, Schemes, Industry Policy and Incentives, MSMEs, Industrial Corridors, IT and Electronics"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Ranking"
+   ],
+   "score": 66,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 20,
+    "importance": 2,
+    "reuse": 15
+   }
+  },
+  {
    "id": "d869913bdbd3",
    "date": "2026-12-05",
    "pubDate": "2026-12-05",
@@ -607,6 +859,136 @@
     "angles": 5,
     "ap": 20,
     "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "ddac53f7df4e",
+   "date": "2026-12-05",
+   "pubDate": "2026-12-06",
+   "time": "01:00",
+   "title": "States scramble to be first to ratify delimitation-women quota bill",
+   "summary": "At least seven Indian states are scheduled to ratify the Constitution (132nd Amendment) Bill, 2026. This bill relates to delimitation and the women's quota, and it has been cleared by Lok Sabha and Rajya Sabha. The ratification requires approval from at least 14 out of 28 state legislatures before going to the President of India.",
+   "facts": [],
+   "source": "Times of India — India",
+   "sourceId": "toi-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [
+    "Times of India — Top stories"
+   ],
+   "url": "https://timesofindia.indiatimes.com/india/states-scramble-to-be-first-to-ratify-delimitation-women-quota-bill/articleshow/136488985.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill",
+    "Constitution",
+    "States",
+    "Amendment"
+   ],
+   "score": 65,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "c6a06409d8f3",
+   "date": "2026-12-05",
+   "pubDate": "2026-12-06",
+   "time": "00:27",
+   "title": "Tamil Nadu may have 70 Scheduled Caste, four ST Assembly seats if delimitation is done with 2011 Census data",
+   "summary": "While the Bill does not specify a particular census for the exercise, it provides for the use of the ‘latest published Census figures available’ when it comes into force; since the SC population is more in the northern and central zones, more constituencies may be reserved for them in these areas",
+   "facts": [],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-may-have-70-scheduled-caste-four-st-assembly-seats-if-delimitation-is-done-with-2011-census-data/article71780665.ece",
+   "bucket": "dynamic",
+   "scope": "dynamic",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Geography",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C2",
+     "exam": "G1",
+     "label": "National Income and its Concepts; India's National Accounts; Demographic Issues; Poverty and Inequalities; Occupational Structure and Unemployment; Employment and Poverty Eradication Schemes; Rural and Urban Development"
+    },
+    {
+     "code": "G1-D3",
+     "exam": "G1",
+     "label": "Social Geography of the World, India and Andhra Pradesh - Distribution, Density, Growth, Sex Ratio, Literacy, Occupational Structure, SC/ST Population, Rural-Urban Components, Racial/Tribal/Religious/Linguistic Groups, Urbanisation, Migration and Metropolitan Regions"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    },
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Caste",
+    "Bill",
+    "Census",
+    "Scheduled Caste",
+    "SC",
+    "ST"
+   ],
+   "score": 65,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 6,
     "reuse": 15
    }
   },
@@ -733,6 +1115,60 @@
    }
   },
   {
+   "id": "f52f97fbd7f7",
+   "date": "2026-12-05",
+   "pubDate": "2026-12-05",
+   "time": "22:14",
+   "title": "Akajan-Likabali-Bame road in Arunachal Pradesh declared National Highway",
+   "summary": "The strategic Akajan-Likabali-Bame road in Arunachal Pradesh has been officially declared a National Highway and designated as NH-515A, marking a step towards strengthening road connectivity in the region. Union Minister for Road Transport and Highways Nitin Gadkari conveyed the decision to state Minister Kento Jini through an official letter. The declaration followed Jini’s request on […]",
+   "facts": [],
+   "source": "AIR News — Regional",
+   "sourceId": "air-national",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/akajan-likabali-bame-road-in-arunachal-pradesh-declared-national-highway/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G1-D4",
+     "exam": "G1",
+     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [
+    "National Highways and land use"
+   ],
+   "angles": [
+    "Union Minister",
+    "Highways"
+   ],
+   "score": 62,
+   "band": "high",
+   "why": {
+    "syllabus": 28,
+    "angles": 10,
+    "ap": 0,
+    "importance": 9,
+    "reuse": 15
+   }
+  },
+  {
    "id": "49ee4414bc91",
    "date": "2026-12-05",
    "pubDate": "2026-12-05",
@@ -786,6 +1222,66 @@
     "angles": 10,
     "ap": 0,
     "importance": 7,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "b056f11d45db",
+   "date": "2026-12-05",
+   "pubDate": "2026-12-06",
+   "time": "00:24",
+   "title": "Rs 1,500 Crore For 50,000 Affected Families, Assam Clears Flood Control Bill",
+   "summary": "Assam had already spent Rs 290 crore on flood relief, rescue and rehabilitation operations following this year's floods, Chief Minister Himanta Biswa Sarma said.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Assam had already spent Rs 290 crore on flood relief, rescue and rehabilitation operations following this year's floods, Chief Minister Himanta Biswa Sarma said."
+    }
+   ],
+   "source": "NDTV — India",
+   "sourceId": "ndtv-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.ndtv.com/india-news/rs-1-500-crore-for-50-000-affected-families-assam-clears-flood-control-bill-12423266#publisher=newsstand",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography",
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-D2",
+     "exam": "G1",
+     "label": "Physical Geography of the World, India and Andhra Pradesh - Physical Divisions, Earthquakes, Landslides, Drainage, Climate and Monsoon, Vegetation, Parks and Sanctuaries, Soils, Rocks and Minerals"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill",
+    "rescue",
+    "rehabilitation"
+   ],
+   "score": 62,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 15,
+    "ap": 0,
+    "importance": 8,
     "reuse": 15
    }
   },
@@ -1033,6 +1529,116 @@
     "angles": 15,
     "ap": 0,
     "importance": 3,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "2cb1d03ecaa5",
+   "date": "2026-12-05",
+   "pubDate": "2026-12-05",
+   "time": "22:02",
+   "title": "Delimitation Done, Centre Onto 'One Nation, One Election', Key Report Can Come In A Month",
+   "summary": "PP Chaudhary, BJP MP who heads the Joint Parliamentary Committee (JPC) on the One Election bill, told NDTV, \"We have to go to some more states and meet some more sections of society... If the Lok Sabha Speaker directs us to give the report early, it will take a month.\"",
+   "facts": [],
+   "source": "NDTV — India",
+   "sourceId": "ndtv-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.ndtv.com/india-news/delimitation-done-centre-turns-to-one-nation-one-election-key-report-will-take-a-month-12422921#publisher=newsstand",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill",
+    "Section",
+    "Speaker",
+    "States"
+   ],
+   "score": 59,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "c11b73f0e1c5",
+   "date": "2026-12-05",
+   "pubDate": "2026-12-06",
+   "time": "01:52",
+   "title": "Mild earthquake of 3.6 magnitude jolts Gannavaram",
+   "summary": "A mild 3.6-magnitude earthquake struck parts of Gannavaram in Krishna district on Saturday afternoon, prompting residents to rush outdoors with no casualties or property damage reported.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/vijayawada/mild-earthquake-of-36-magnitude-jolts-gannavaram-1148796",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-D2",
+     "exam": "G1",
+     "label": "Physical Geography of the World, India and Andhra Pradesh - Physical Divisions, Earthquakes, Landslides, Drainage, Climate and Monsoon, Vegetation, Parks and Sanctuaries, Soils, Rocks and Minerals"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 59,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
     "reuse": 15
    }
   },
@@ -3375,6 +3981,68 @@
    }
   },
   {
+   "id": "06bfe90766ed",
+   "date": "2026-12-05",
+   "pubDate": "2026-12-05",
+   "time": "21:34",
+   "title": "Chandra Shekhar Aazad asks why Rahul Gandhi couldn’t keep INDIA bloc united against delimitation",
+   "summary": "At a press conference, Aazad also took strong exception to Gandhi accusing him of doing an about-turn on the voting on the bill in the Lok Sabha.",
+   "facts": [
+    {
+     "angle": "Summit / exercise",
+     "text": "At a press conference, Aazad also took strong exception to Gandhi accusing him of doing an about-turn on the voting on the bill in the Lok Sabha."
+    }
+   ],
+   "source": "Hindustan Times — India",
+   "sourceId": "ht-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.hindustantimes.com/india-news/chandra-shekhar-aazad-asks-why-rahul-gandhi-couldn-t-keep-india-bloc-united-against-delimitation-101796485977204.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "History & Culture"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
    "id": "3750b2f7945c",
    "date": "2026-12-05",
    "pubDate": "2026-12-05",
@@ -3710,6 +4378,108 @@
    }
   },
   {
+   "id": "3d23c656be64",
+   "date": "2026-12-05",
+   "pubDate": "2026-12-05",
+   "time": "22:16",
+   "title": "Arunachal CM Pema Khandu distributes appointment orders to 321 selected candidates",
+   "summary": "Arunachal Pradesh Chief Minister Pema Khandu distributed appointment orders to 321 candidates selected through APPSC and APSSB examinations, urging them to uphold merit, integrity and dedication in public service.",
+   "facts": [],
+   "source": "AIR News — Regional",
+   "sourceId": "air-national",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/arunachal-cm-pema-khandu-distributes-appointment-orders-to-321-selected-candidates/",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    },
+    {
+     "code": "G2-M1B-U8",
+     "exam": "G2",
+     "label": "Distribution of Legislative and Executive Powers; Union-State Legislative, Administrative and Financial Relations; Constitutional Bodies; Human Rights Commission; RTI; Lokpal and Lok Ayukta"
+    }
+   ],
+   "topics": [
+    "APPSC and State recruitment"
+   ],
+   "angles": [],
+   "score": 42,
+   "band": "medium",
+   "why": {
+    "syllabus": 14,
+    "angles": 0,
+    "ap": 20,
+    "importance": 3,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "6a2d91356e97",
+   "date": "2026-12-05",
+   "pubDate": "2026-12-06",
+   "time": "01:38",
+   "title": "Chintalapudi lift scheme to be completed by July 2027",
+   "summary": "Water resources minister reviews progress, orders fast-track works and land acquisition Blames YSRCP for stalling project after 40% completion under TDP",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/vijayawada/chintalapudi-lift-scheme-to-be-completed-by-july-2027-1148785",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U5",
+     "exam": "G2",
+     "label": "Agriculture and Allied, Industrial and Services Sectors of Andhra Pradesh - Production Trends, Cropping Pattern, Rural Credit, Agricultural Marketing, Schemes, Industry Policy and Incentives, MSMEs, Industrial Corridors, IT and Electronics"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Acquisition"
+   ],
+   "score": 42,
+   "band": "medium",
+   "why": {
+    "syllabus": 12,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   }
+  },
+  {
    "id": "5881e02d2c54",
    "date": "2026-12-05",
    "pubDate": "2026-12-05",
@@ -3816,6 +4586,55 @@
      "code": "G1-A6",
      "exam": "G1",
      "label": "Mahatma Gandhi - Thoughts, Principles, Philosophy and Satyagrahas; Sardar Patel and Subhas Chandra Bose; Dr. B.R. Ambedkar; India after Independence and Reorganisation of States"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 42,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 0,
+    "ap": 0,
+    "importance": 3,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "63c6eeb813d7",
+   "date": "2026-12-05",
+   "pubDate": "2026-12-05",
+   "time": "22:13",
+   "title": "Rajya Sabha MP Tai Tagak visits Arunachal Pavilion at India Biennale 2026 to review preparations ahead of inauguration",
+   "summary": "Rajya Sabha MP Tai Tagak on Friday visited the Arunachal Pradesh Pavilion at the India Biennale 2026 in New Delhi to review preparations ahead of its inauguration by Prime Minister Narendra Modi on December 7. The pavilion, themed “Threads of Resistance, Rays of the Dawn”, showcases the state’s history and cultural heritage through three exhibits-Unsung […]",
+   "facts": [],
+   "source": "AIR News — Regional",
+   "sourceId": "air-national",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/rajya-sabha-mp-tai-tagak-visits-arunachal-pavilion-at-india-biennale-2026-to-review-preparations-ahead-of-inauguration/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
     }
    ],
    "topics": [],
@@ -4108,299 +4927,137 @@
    }
   },
   {
-   "id": "360ecd59c334",
+   "id": "0529f4b18fb2",
    "date": "2026-12-05",
-   "pubDate": "2026-12-05",
-   "time": "20:23",
-   "title": "Lodha Group contributes ₹2 Crore to Maharashtra drought relief fund",
-   "summary": "",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "Lodha Group contributes ₹2 Crore to Maharashtra drought relief fund"
-    }
-   ],
-   "source": "The Hindu — Business",
-   "sourceId": "hindu-business",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.thehindu.com/business/lodha-group-contributes-2-crore-to-maharashtra-drought-relief-fund/article71781087.ece",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Geography",
-   "subjects": [
-    "Geography",
-    "Economy"
-   ],
-   "units": [
-    {
-     "code": "G1-D2",
-     "exam": "G1",
-     "label": "Physical Geography of the World, India and Andhra Pradesh - Physical Divisions, Earthquakes, Landslides, Drainage, Climate and Monsoon, Vegetation, Parks and Sanctuaries, Soils, Rocks and Minerals"
-    },
-    {
-     "code": "G2-S2",
-     "exam": "G2",
-     "label": "Screening S2. Geography"
-    }
-   ],
-   "topics": [],
-   "angles": [],
-   "score": 41,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 0,
-    "ap": 0,
-    "importance": 2,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "637046ec308c",
-   "date": "2026-12-05",
-   "pubDate": "2026-12-05",
-   "time": "20:30",
-   "title": "LS Speaker Om Birla says lasting peace & stability in world require transformation in thoughts of individuals",
-   "summary": "Lok Sabha Speaker Om Birla today said that lasting peace and stability in the world could be achieved only through a fundamental transformation in the thoughts, attitudes and conduct of individuals. He said this while addressing the inaugural session of the 12th International Conference on Peace and Nonviolent Action in Rajasthan.",
+   "pubDate": "2026-12-06",
+   "time": "01:54",
+   "title": "KU targets second All India kabaddi medal",
+   "summary": "Krishna University will host the South Zone Inter-University Women’s Kabaddi Championship at KVR College in Nandigama from Dec 7 to 11, eyeing a national medal after 12 years.",
    "facts": [
     {
      "angle": "Summit / exercise",
-     "text": "He said this while addressing the inaugural session of the 12th International Conference on Peace and Nonviolent Action in Rajasthan."
+     "text": "Krishna University will host the South Zone Inter-University Women’s Kabaddi Championship at KVR College in Nandigama from Dec 7 to 11, eyeing a national medal after 12 years."
     }
    ],
-   "source": "AIR News — National",
-   "sourceId": "air-national",
-   "official": true,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://newsonair.gov.in/ls-speaker-om-birla-says-lasting-peace-stability-in-world-require-transformation-in-thoughts-of-individuals/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR"
-   ],
-   "units": [
-    {
-     "code": "G2-M1B-U7",
-     "exam": "G2",
-     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
-    },
-    {
-     "code": "G1-B2",
-     "exam": "G1",
-     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Speaker"
-   ],
-   "score": 41,
-   "band": "medium",
-   "why": {
-    "syllabus": 18,
-    "angles": 5,
-    "ap": 0,
-    "importance": 3,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "22d61e7990e1",
-   "date": "2026-12-05",
-   "pubDate": "2026-12-05",
-   "time": "14:19",
-   "title": "Prime Minister Shri Narendra Modi addresses a gathering during inauguration of Welspuns home textile unit in Kutch, Gujarat",
-   "summary": "We have moved forward with the 5F vision of Farm to Fibre, Fibre to Factory, Factory to Fashion, and Fashion to Foreign to take India's textile sector to the top: PM 05 DEC 2026 2:19PM by PIB Delhi Prime Minister Shri Narendra Modi today addressed a gathering during the inauguration of Welspun's home textile unit in Kutch, Gujarat, via video conferencing.",
-   "facts": [
-    {
-     "angle": "Firsts / records",
-     "text": "Highlighting the Bhoomi Pujan of another unit on the campus that will make Welspun the world's largest home textile company, he stated that this is not merely an industrial success, but the power of the sweat and skill of the people of Gujarat and Kutch."
-    },
-    {
-     "angle": "Firsts / records",
-     "text": "Observing that Kutch, once viewed as a heap of rubble, is now outshining major cities as one of India's most modern infrastructure centers, the Prime Minister pointed out that the district has three civilian airports, two major seaports, with Mundra Port becoming the country's number one port in …"
-    },
-    {
-     "angle": "Firsts / records",
-     "text": "“Now, as the largest home textile company, Welspun is giving a new expansion to this capability of Kutch,” noted Shri Modi."
-    },
-    {
-     "angle": "Figures",
-     "text": "Highlighting that the new project will provide direct employment to over 5,000 people and boost the income of cotton farmers, the Prime Minister noted that allied industries ranging from cotton yarn, boxes, stickers, zip buttons, plastic packaging bags, and butter paper to logistics will also gai…"
-    }
-   ],
-   "source": "PIB",
-   "sourceId": "pib",
-   "official": true,
-   "ministry": "Prime Minister's Office",
-   "alsoIn": [],
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345962&reg=3&lang=1",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR",
-    "Geography",
-    "Science, Tech & Environment",
-    "Economy"
-   ],
-   "units": [
-    {
-     "code": "G1-D4",
-     "exam": "G1",
-     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
-    },
-    {
-     "code": "G2-S2",
-     "exam": "G2",
-     "label": "Screening S2. Geography"
-    },
-    {
-     "code": "G1-B2",
-     "exam": "G1",
-     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
-    },
-    {
-     "code": "G2-M1B-U7",
-     "exam": "G2",
-     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
-    }
-   ],
-   "topics": [
-    "India-EU relations and the FTA",
-    "Reservation and social justice"
-   ],
-   "angles": [],
-   "score": 40,
-   "band": "medium",
-   "why": {
-    "syllabus": 26,
-    "angles": 0,
-    "ap": 0,
-    "importance": 9,
-    "reuse": 5
-   }
-  },
-  {
-   "id": "f06221f55564",
-   "date": "2026-12-05",
-   "pubDate": "2026-12-05",
-   "title": "UPSC Prelims 2027 CGS Test-27",
-   "summary": "",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
    "official": false,
    "ministry": "",
    "alsoIn": [],
-   "url": "https://www.gktoday.in/upsc-prelims-2027-cgs-test-27/",
-   "bucket": "national",
+   "url": "https://www.thehansindia.com/news/cities/vijayawada/ku-targets-second-all-india-kabaddi-medal-1148798",
+   "bucket": "ap",
    "scope": "national",
-   "ap": false,
+   "ap": true,
    "exams": [
-    "G1",
     "G2"
    ],
    "subject": "Polity, Society & IR",
    "subjects": [
     "Polity, Society & IR"
    ],
-   "units": [
-    {
-     "code": "G1-B3",
-     "exam": "G1",
-     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
-    },
-    {
-     "code": "G2-M1B-U8",
-     "exam": "G2",
-     "label": "Distribution of Legislative and Executive Powers; Union-State Legislative, Administrative and Financial Relations; Constitutional Bodies; Human Rights Commission; RTI; Lokpal and Lok Ayukta"
-    }
-   ],
+   "units": [],
    "topics": [],
-   "angles": [],
+   "angles": [
+    "University",
+    "Years",
+    "Championship"
+   ],
    "score": 39,
    "band": "low",
    "why": {
-    "syllabus": 24,
-    "angles": 0,
-    "ap": 0,
+    "syllabus": 4,
+    "angles": 15,
+    "ap": 20,
     "importance": 0,
-    "reuse": 15
-   },
-   "digest": true
+    "reuse": 0
+   }
   },
   {
-   "id": "d2719a6c606a",
+   "id": "835e24f304a7",
    "date": "2026-12-05",
-   "pubDate": "2026-12-05",
-   "title": "Jharkhand High Court seeks state response to challenge against PESA Rules and Municipal Act",
-   "summary": "The Jharkhand High Court combined two petitions challenging the PESA Rules introduced in January 2026 and the Jharkhand Municipal Act, 2011.",
-   "facts": [
-    {
-     "angle": "Law / Bill",
-     "text": "The Jharkhand High Court combined two petitions challenging the PESA Rules introduced in January 2026 and the Jharkhand Municipal Act, 2011."
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
+   "pubDate": "2026-12-06",
+   "time": "02:04",
+   "title": "DRM inspects Simhachalam rly station",
+   "summary": "Visakhapatnam DRM Amit Srivastava inspects Simhachalam railway station and directs agencies to speed up finishing works under the Amrit Bharat Station Scheme within stipulated timelines.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
    "official": false,
    "ministry": "",
    "alsoIn": [],
-   "url": "https://www.gktoday.in/jharkhand-high-court-seeks-state-response-to-challenge-against-pesa-rules-and-municipal-act/",
-   "bucket": "national",
+   "url": "https://www.thehansindia.com/news/cities/visakhapatnam/drm-inspects-simhachalam-rly-station-1148803",
+   "bucket": "ap",
    "scope": "national",
-   "ap": false,
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "History & Culture",
+   "subjects": [
+    "History & Culture"
+   ],
+   "units": [
+    {
+     "code": "G2-M1A-U2",
+     "exam": "G2",
+     "label": "Major and Minor Dynasties of Andhradesa between the 11th and 16th Centuries A.D. - Socio-Religious and Economic Conditions, Growth of Telugu Language and Literature, Art and Architecture"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 37,
+   "band": "low",
+   "why": {
+    "syllabus": 12,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "02d8641301e0",
+   "date": "2026-12-05",
+   "pubDate": "2026-12-06",
+   "time": "02:27",
+   "title": "Lakshakumkumarchana performed with devotion for Sri Padmavathi Ammavaru",
+   "summary": "Sacred ritual held as per scriptures for the success of the Brahmotsavams Seated gracefully at the Sri Krishna Mukha Mandapam, the Goddess is worshipped with sacred kumkum from 8 am to 12 noon",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/tirupathi/lakshakumkumarchana-performed-with-devotion-for-sri-padmavathi-ammavaru-1148823",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
    "exams": [
     "G1",
     "G2"
    ],
-   "subject": "Polity, Society & IR",
+   "subject": "Current Affairs",
    "subjects": [
-    "Polity, Society & IR"
+    "Current Affairs"
    ],
-   "units": [
-    {
-     "code": "G2-M1B-U7",
-     "exam": "G2",
-     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
-    }
-   ],
+   "units": [],
    "topics": [
-    "High Courts and judicial infrastructure"
+    "Tirumala Tirupati Devasthanams (TTD)"
    ],
    "angles": [
-    "High Court"
+    "Goddess",
+    "Ritual",
+    "Scriptures"
    ],
-   "score": 36,
+   "score": 37,
    "band": "low",
    "why": {
-    "syllabus": 20,
-    "angles": 5,
-    "ap": 0,
-    "importance": 6,
-    "reuse": 5
-   },
-   "digest": true
+    "syllabus": 2,
+    "angles": 15,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 0
+   }
   },
   {
    "id": "db3305d994e0",
@@ -4534,152 +5191,6 @@
     "angles": 0,
     "ap": 20,
     "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "d948599d8645",
-   "date": "2026-12-05",
-   "pubDate": "2026-12-05",
-   "title": "Haryana plans a ₹6,000-crore project to remodel canals and increase water capacity",
-   "summary": "Haryana has prepared a project of about ₹6,000 crore to increase canal capacity, remodel and modernise canals, and install SCADA systems.",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "Haryana has prepared a project of about ₹6,000 crore to increase canal capacity, remodel and modernise canals, and install SCADA systems."
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/haryana-plans-a-%e2%82%b96000-crore-project-to-remodel-canals-and-increase-water-capacity/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Geography",
-   "subjects": [
-    "Geography",
-    "Economy"
-   ],
-   "units": [
-    {
-     "code": "G2-S2",
-     "exam": "G2",
-     "label": "Screening S2. Geography"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Canal"
-   ],
-   "score": 24,
-   "band": "low",
-   "why": {
-    "syllabus": 12,
-    "angles": 5,
-    "ap": 0,
-    "importance": 2,
-    "reuse": 5
-   },
-   "digest": true
-  },
-  {
-   "id": "ade22e4bc274",
-   "date": "2026-12-05",
-   "pubDate": "2026-12-05",
-   "title": "IIT Indore Reports Record Ice Loss at Two Himalayan Glaciers",
-   "summary": "An IIT Indore Glacio-Hydro-Climate Laboratory report published in December 2026 found that Chhota Shigri glacier in Himachal Pradesh and Drang Drung glacier in Ladakh rec",
-   "facts": [
-    {
-     "angle": "Report / committee",
-     "text": "An IIT Indore Glacio-Hydro-Climate Laboratory report published in December 2026 found that Chhota Shigri glacier in Himachal Pradesh and Drang Drung glacier in Ladakh rec"
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/iit-indore-reports-record-ice-loss-at-two-himalayan-glaciers/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy",
-    "Science, Tech & Environment"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "IIT",
-    "Laboratory",
-    "Reports"
-   ],
-   "score": 23,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 15,
-    "ap": 0,
-    "importance": 4,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "4fe613eabd1f",
-   "date": "2026-12-05",
-   "pubDate": "2026-12-05",
-   "title": "Central University of Kerala signs its first international MoU with Japan’s Niigata University",
-   "summary": "The Central University of Kerala signed its first international institutional memorandum of understanding (MoU) with Niigata University of Japan.",
-   "facts": [
-    {
-     "angle": "Agreement / MoU",
-     "text": "The Central University of Kerala signed its first international institutional memorandum of understanding (MoU) with Niigata University of Japan."
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/central-university-of-kerala-signs-its-first-international-mou-with-japans-niigata-university/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [
-    "India-Japan relations"
-   ],
-   "angles": [
-    "Agreement",
-    "University"
-   ],
-   "score": 22,
-   "band": "low",
-   "why": {
-    "syllabus": 8,
-    "angles": 10,
-    "ap": 0,
-    "importance": 4,
     "reuse": 0
    },
    "digest": true
