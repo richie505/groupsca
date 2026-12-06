@@ -1,12 +1,12 @@
 {
  "version": 1,
  "date": "2026-12-05",
- "updated": "2026-12-05T23:39:39.938Z",
+ "updated": "2026-12-06T08:28:16.592Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 201,
+   "found": 210,
    "error": null
   },
   {
@@ -24,7 +24,7 @@
   {
    "id": "air",
    "name": "AIR News",
-   "found": 57,
+   "found": 47,
    "error": null
   },
   {
@@ -36,14 +36,14 @@
   {
    "id": "ie-india",
    "name": "Indian Express — India",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "ie-explained",
    "name": "Indian Express — Explained",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "toi-india",
@@ -54,7 +54,7 @@
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 45,
+   "found": 48,
    "error": null
   },
   {
@@ -96,8 +96,8 @@
   {
    "id": "ie-economy",
    "name": "Indian Express — Economy",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "mint-news",
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 8,
+   "found": 9,
    "error": null
   },
   {
@@ -168,26 +168,26 @@
   {
    "id": "hans-ap",
    "name": "The Hans India — Andhra Pradesh",
-   "found": 56,
+   "found": 54,
    "error": null
   },
   {
    "id": "sakshi",
    "name": "Sakshi",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 10,
+   "error": null
   },
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 127,
+   "found": 150,
    "error": null
   },
   {
    "id": "ie-hyderabad",
    "name": "Indian Express — Hyderabad",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "hindu-telangana",
@@ -2420,6 +2420,60 @@
     "ap": 20,
     "importance": 6,
     "reuse": 5
+   }
+  },
+  {
+   "id": "e3bd26732439",
+   "date": "2026-12-05",
+   "pubDate": "2026-12-05",
+   "time": "06:00",
+   "title": "Why RBI may raise repo rates further: Growth and inflation are both rising",
+   "summary": "",
+   "facts": [],
+   "source": "Indian Express — Explained",
+   "sourceId": "ie-explained",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://indianexpress.com/article/explained/explained-economics/rbi-repo-rate-hike-inflation-growth-trade-off-economic-outlook-2026-10992237/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C4",
+     "exam": "G1",
+     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
+    },
+    {
+     "code": "G2-M2A-U2",
+     "exam": "G2",
+     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
+    }
+   ],
+   "topics": [
+    "RBI and monetary policy"
+   ],
+   "angles": [
+    "RBI",
+    "Repo"
+   ],
+   "score": 55,
+   "band": "medium",
+   "why": {
+    "syllabus": 30,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
    }
   },
   {
@@ -4902,56 +4956,48 @@
    }
   },
   {
-   "id": "fc1335c4f432",
+   "id": "ec248d5b9ac7",
    "date": "2026-12-05",
-   "pubDate": "2026-12-05",
-   "time": "10:05",
-   "title": "India extends free 30-day multiple-entry e-Visas to citizens of 11 ASEAN nations",
-   "summary": "India has extended 30-day multiple-entry free e-Visas to citizens of all 11 ASEAN member countries to promote tourism and strengthen people-to-people ties. In a social media post, Culture and Tourism Minister Gajendra Singh Shekhawat said the initiative was announced by Prime Minister Narendra Modi. He said the move would make travel to India easier, more […]",
+   "pubDate": "2026-12-06",
+   "time": "05:13",
+   "title": "కార్యకర్తల సంక్షేమానికి రూ.190 కోట్లు ఖర్చు చేశాం",
+   "summary": "",
    "facts": [],
-   "source": "AIR News — International",
-   "sourceId": "air-international",
-   "official": true,
+   "source": "Eenadu — Andhra Pradesh",
+   "sourceId": "eenadu-ap",
+   "official": false,
    "ministry": "",
    "alsoIn": [],
-   "url": "https://newsonair.gov.in/india-extends-free-30-day-multiple-entry-e-visas-to-citizens-of-11-asean-nations/",
-   "bucket": "international",
-   "scope": "international",
-   "ap": false,
+   "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/we-have-spent-rs-190-crore-on-the-welfare-of-party-workers/1799/126222012",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
    "exams": [
-    "G1",
     "G2"
    ],
    "subject": "Polity, Society & IR",
    "subjects": [
-    "Polity, Society & IR",
-    "Geography"
+    "Polity, Society & IR"
    ],
    "units": [
     {
-     "code": "G1-B6",
-     "exam": "G1",
-     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
-    },
-    {
-     "code": "G2-S2",
+     "code": "G2-S3",
      "exam": "G2",
-     "label": "Screening S2. Geography"
+     "label": "Screening S3. Indian Society"
     }
    ],
    "topics": [],
-   "angles": [
-    "Post"
-   ],
+   "angles": [],
    "score": 41,
    "band": "medium",
    "why": {
-    "syllabus": 18,
-    "angles": 5,
-    "ap": 0,
-    "importance": 3,
-    "reuse": 15
-   }
+    "syllabus": 12,
+    "angles": 0,
+    "ap": 20,
+    "importance": 4,
+    "reuse": 5
+   },
+   "lang": "te"
   },
   {
    "id": "0529f4b18fb2",
