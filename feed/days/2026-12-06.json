@@ -1,12 +1,12 @@
 {
  "version": 1,
  "date": "2026-12-06",
- "updated": "2026-12-06T23:46:51.446Z",
+ "updated": "2026-12-07T09:19:57.919Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 225,
+   "found": 234,
    "error": null
   },
   {
@@ -18,13 +18,13 @@
   {
    "id": "pib-hyderabad",
    "name": "PIB Hyderabad",
-   "found": 140,
+   "found": 141,
    "error": null
   },
   {
    "id": "air",
    "name": "AIR News",
-   "found": 50,
+   "found": 46,
    "error": null
   },
   {
@@ -48,13 +48,13 @@
   {
    "id": "toi-india",
    "name": "Times of India — India",
-   "found": 20,
+   "found": 19,
    "error": null
   },
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 48,
+   "found": 46,
    "error": null
   },
   {
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 6,
+   "found": 9,
    "error": null
   },
   {
@@ -168,7 +168,7 @@
   {
    "id": "hans-ap",
    "name": "The Hans India — Andhra Pradesh",
-   "found": 12,
+   "found": 53,
    "error": null
   },
   {
@@ -180,7 +180,7 @@
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 131,
+   "found": 134,
    "error": null
   },
   {
@@ -209,6 +209,77 @@
   }
  ],
  "items": [
+  {
+   "id": "15c525380703",
+   "date": "2026-12-06",
+   "pubDate": "2026-12-07",
+   "time": "04:45",
+   "title": "AP Assembly, Council sessions to commence today",
+   "summary": "The government is expected to move a resolution supporting the Constitution (132nd Amendment) Bill, 2026, passed by Parliament, to facilitate 33 per cent reservation for women in Parliament and State Legislative Assemblies.",
+   "facts": [
+    {
+     "angle": "Law / Bill",
+     "text": "The government is expected to move a resolution supporting the Constitution (132nd Amendment) Bill, 2026, passed by Parliament, to facilitate 33 per cent reservation for women in Parliament and State Legislative Assemblies."
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/amaravati/ap-assembly-council-sessions-to-commence-today-1149149",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Bill",
+    "Resolution",
+    "Constitution",
+    "Amendment"
+   ],
+   "score": 79,
+   "band": "high",
+   "why": {
+    "syllabus": 26,
+    "angles": 20,
+    "ap": 20,
+    "importance": 8,
+    "reuse": 5
+   }
+  },
   {
    "id": "b80135857c20",
    "date": "2026-12-06",
@@ -276,6 +347,70 @@
     "angles": 5,
     "ap": 20,
     "importance": 4,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "91d8ef5fec28",
+   "date": "2026-12-06",
+   "pubDate": "2026-12-07",
+   "time": "03:45",
+   "title": "AP has emerged as national model in agriculture, allied sectors",
+   "summary": "Referring to Reserve Bank of India’s ‘Handbook of Statistics on Indian States 2025-26’, released on November 30, the Minister said the State had achieved remarkable progress in agriculture, horticulture, fisheries and poultry",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/amaravati/ap-has-emerged-as-national-model-in-agriculture-allied-sectors-1149145",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    },
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U5",
+     "exam": "G2",
+     "label": "Agriculture and Allied, Industrial and Services Sectors of Andhra Pradesh - Production Trends, Cropping Pattern, Rural Credit, Agricultural Marketing, Schemes, Industry Policy and Incentives, MSMEs, Industrial Corridors, IT and Electronics"
+    },
+    {
+     "code": "G1-C4",
+     "exam": "G1",
+     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
+    }
+   ],
+   "topics": [
+    "RBI and monetary policy"
+   ],
+   "angles": [
+    "Agriculture",
+    "States"
+   ],
+   "score": 71,
+   "band": "high",
+   "why": {
+    "syllabus": 26,
+    "angles": 10,
+    "ap": 20,
+    "importance": 0,
     "reuse": 15
    }
   },
@@ -1092,6 +1227,60 @@
    }
   },
   {
+   "id": "df8a1db23dea",
+   "date": "2026-12-06",
+   "pubDate": "2026-12-06",
+   "time": "18:06",
+   "title": "India Basmati survey: Govt & Trade differ on acreage, agree on higher crop",
+   "summary": "The reports assume significance amid the government’s concern over price rise in domestic prices of non-Basmati rice and also its plans to put curbs on their exports",
+   "facts": [],
+   "source": "BusinessLine — Economy",
+   "sourceId": "bl-economy",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindubusinessline.com/economy/agri-business/india-basmati-survey-govt-amp-trade-differ-on-acreage-agree-on-higher-crop/article71783549.ece",
+   "bucket": "dynamic",
+   "scope": "dynamic",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "trade",
+    "Export",
+    "Exports",
+    "Reports"
+   ],
+   "score": 59,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
    "id": "90d2d9b09344",
    "date": "2026-12-06",
    "pubDate": "2026-12-06",
@@ -1505,6 +1694,64 @@
     "Resolution",
     "SEZ",
     "Acquisition"
+   ],
+   "score": 54,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 15,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "2f29a7cb8d12",
+   "date": "2026-12-06",
+   "pubDate": "2026-12-07",
+   "time": "00:48",
+   "title": "Election Commission may hold Uttar Pradesh polls in four phases or fewer",
+   "summary": "If the ECI goes ahead with the shorter schedule, it would be Uttar Pradesh’s shortest polling exercise in 25 years.",
+   "facts": [
+    {
+     "angle": "Summit / exercise",
+     "text": "If the ECI goes ahead with the shorter schedule, it would be Uttar Pradesh’s shortest polling exercise in 25 years."
+    }
+   ],
+   "source": "Hindustan Times — India",
+   "sourceId": "ht-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.hindustantimes.com/india-news/election-commission-eci-may-hold-uttar-pradesh-polls-in-four-or-fewer-phases-101796584729015.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    },
+    {
+     "code": "G2-M1B-U8",
+     "exam": "G2",
+     "label": "Distribution of Legislative and Executive Powers; Union-State Legislative, Administrative and Financial Relations; Constitutional Bodies; Human Rights Commission; RTI; Lokpal and Lok Ayukta"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Years",
+    "Election Commission",
+    "Shortest"
    ],
    "score": 54,
    "band": "medium",
@@ -2171,6 +2418,63 @@
    "angles": [
     "Bill",
     "Speaker"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "f63ce4011bcb",
+   "date": "2026-12-06",
+   "pubDate": "2026-12-07",
+   "time": "00:46",
+   "title": "Resolution on delimitation bill likely to be passed in both houses during Maharashtra assembly’s session today",
+   "summary": "After its passage in parliament, the bill has been sent to state legislative assemblies for ratification or consent, as required by constitutional procedure.",
+   "facts": [],
+   "source": "Hindustan Times — India",
+   "sourceId": "ht-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.hindustantimes.com/india-news/resolution-on-delimitation-bill-likely-to-be-passed-in-both-houses-during-maharashtra-assembly-session-today-101796584560504.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill",
+    "Resolution"
    ],
    "score": 49,
    "band": "medium",
@@ -3995,131 +4299,6 @@
    "band": "low",
    "why": {
     "syllabus": 4,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "745967189766",
-   "date": "2026-12-06",
-   "pubDate": "2026-12-06",
-   "title": "Environmental and Social Safeguards in Development Projects",
-   "summary": "Environmental and social safeguards are policies, laws and operational standards that address the effects of development projects on communities and ecosystems.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/environmental-and-social-safeguards-in-development-projects/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Science, Tech & Environment",
-   "subjects": [
-    "Science, Tech & Environment"
-   ],
-   "units": [
-    {
-     "code": "G2-M2B-U3",
-     "exam": "G2",
-     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
-    }
-   ],
-   "topics": [],
-   "angles": [],
-   "score": 8,
-   "band": "low",
-   "why": {
-    "syllabus": 6,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 2
-   },
-   "digest": true
-  },
-  {
-   "id": "26bf2909ec63",
-   "date": "2026-12-06",
-   "pubDate": "2026-12-06",
-   "title": "Uttar Pradesh releases ₹6,969 crore for highway and rail projects near Nepal border",
-   "summary": "Uttar Pradesh has released a first instalment of ₹6,969 crore for road and rail projects serving seven districts along the Nepal border.",
-   "facts": [
-    {
-     "angle": "Firsts / records",
-     "text": "Uttar Pradesh has released a first instalment of ₹6,969 crore for road and rail projects serving seven districts along the Nepal border."
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/uttar-pradesh-releases-%e2%82%b96969-crore-for-highway-and-rail-projects-near-nepal-border/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [],
-   "score": 6,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 0,
-    "ap": 0,
-    "importance": 2,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "88b04e7ab355",
-   "date": "2026-12-06",
-   "pubDate": "2026-12-06",
-   "title": "Dr Reddy’s Wins USFDA Approval for Two Denosumab Biosimilars",
-   "summary": "On 5 December 2026, Dr. Reddy’s Laboratories announced US Food and Drug Administration (USFDA) approval for Sybdensi and Fidoncy, two denosumab biosimilars developed and",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/dr-reddys-wins-usfda-approval-for-two-denosumab-biosimilars/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Administration"
-   ],
-   "score": 5,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
     "angles": 5,
     "ap": 0,
     "importance": 0,
