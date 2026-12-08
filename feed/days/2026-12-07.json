@@ -1,12 +1,12 @@
 {
  "version": 1,
  "date": "2026-12-07",
- "updated": "2026-12-08T11:33:53.639Z",
+ "updated": "2026-12-08T19:39:54.708Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 286,
+   "found": 319,
    "error": null
   },
   {
@@ -24,7 +24,7 @@
   {
    "id": "air",
    "name": "AIR News",
-   "found": 46,
+   "found": 50,
    "error": null
   },
   {
@@ -54,7 +54,7 @@
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 45,
+   "found": 46,
    "error": null
   },
   {
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 11,
+   "found": 8,
    "error": null
   },
   {
@@ -168,7 +168,7 @@
   {
    "id": "hans-ap",
    "name": "The Hans India — Andhra Pradesh",
-   "found": 58,
+   "found": 59,
    "error": null
   },
   {
@@ -180,7 +180,7 @@
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 137,
+   "found": 94,
    "error": null
   },
   {
@@ -6567,6 +6567,51 @@
    "angles": [
     "Years",
     "PERSONS"
+   ],
+   "score": 36,
+   "band": "low",
+   "why": {
+    "syllabus": 4,
+    "angles": 10,
+    "ap": 20,
+    "importance": 2,
+    "reuse": 0
+   }
+  },
+  {
+   "id": "15661b159fe8",
+   "date": "2026-12-07",
+   "pubDate": "2026-12-08",
+   "time": "01:18",
+   "title": "Robot dog donated to TTD",
+   "summary": "A Hyderabad engineering company donated a Rs 20 lakh robot dog to TTD in Tirumala to patrol forest footpaths, monitor wildlife, aid crowd surveillance, and support emergency rescue operations.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "A Hyderabad engineering company donated a Rs 20 lakh robot dog to TTD in Tirumala to patrol forest footpaths, monitor wildlife, aid crowd surveillance, and support emergency rescue operations."
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/tirupathi/robot-dog-donated-to-ttd-1149345",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment"
+   ],
+   "units": [],
+   "topics": [],
+   "angles": [
+    "Emergency",
+    "rescue"
    ],
    "score": 36,
    "band": "low",
