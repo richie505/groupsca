@@ -1,12 +1,12 @@
 {
  "version": 1,
  "date": "2026-12-08",
- "updated": "2026-12-08T02:46:52.685Z",
+ "updated": "2026-12-08T05:56:00.591Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 269,
+   "found": 270,
    "error": null
   },
   {
@@ -24,8 +24,8 @@
   {
    "id": "air",
    "name": "AIR News",
-   "found": 0,
-   "error": "timed out"
+   "found": 40,
+   "error": null
   },
   {
    "id": "hindu-national",
@@ -54,7 +54,7 @@
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 48,
+   "found": 46,
    "error": null
   },
   {
@@ -209,6 +209,177 @@
   }
  ],
  "items": [
+  {
+   "id": "1f34c597a417",
+   "date": "2026-12-08",
+   "pubDate": "2026-12-08",
+   "time": "06:44",
+   "title": "BJP President Nitin Nabin welcomes approval of 33% Women’s Reservation by four state assemblies",
+   "summary": "BJP President Nitin Nabin said that the ratification of 33% Women’s Reservation by the State Assemblies of Andhra Pradesh, Assam, Madhya Pradesh and Manipur marks a significant step towards ensuring greater participation of women in democracy. In a social media post, Mr Nabin said that the resolve to ensure Nari Shakti receives her due […]",
+   "facts": [],
+   "source": "AIR News — National",
+   "sourceId": "air-national",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/bjp-president-nitin-nabin-welcomes-approval-of-33-womens-reservation-by-four-state-assemblies/",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Post"
+   ],
+   "score": 73,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 5,
+    "ap": 20,
+    "importance": 3,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "bbd8e7f41b6c",
+   "date": "2026-12-08",
+   "pubDate": "2026-12-08",
+   "time": "10:20",
+   "title": "CEC, EC appointments come under Supreme Court lens amid delimitation push",
+   "summary": "The Chief Election Commisioner and Election Commissioners play a pivotal role in the proposed Delimitation Commission under the Delimitation (Second) Bill, 2026",
+   "facts": [],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/cec-ec-appointments-come-under-supreme-court-lens-amid-delimitation-push/article71786817.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [
+    "Supreme Court and judicial review"
+   ],
+   "angles": [
+    "Bill",
+    "Supreme court"
+   ],
+   "score": 61,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 10,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "d2b703c9ae3c",
+   "date": "2026-12-08",
+   "pubDate": "2026-12-08",
+   "time": "07:38",
+   "title": "Tripura CM congratulates PM Modi on passage of Women’s Reservation Bills; seeks guidance on state’s development",
+   "summary": "Tripura Chief Minister Dr. Manik Saha met Prime Minister Narendra Modi at his official residence in New Delhi last night to extend his heartfelt congratulations on the passage of the Delimitation and Women’s Reservation Bills in both the Lok Sabha and the Rajya Sabha. He also sought guidance from PM Modi on various issues […]",
+   "facts": [],
+   "source": "AIR News — Regional",
+   "sourceId": "air-national",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/tripura-cm-congratulates-pm-modi-on-passage-of-womens-reservation-bills-seeks-guidance-on-states-development/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Bill",
+    "Bills"
+   ],
+   "score": 58,
+   "band": "medium",
+   "why": {
+    "syllabus": 30,
+    "angles": 10,
+    "ap": 0,
+    "importance": 3,
+    "reuse": 15
+   }
+  },
   {
    "id": "d86b853a2c2c",
    "date": "2026-12-08",
@@ -380,6 +551,118 @@
    }
   },
   {
+   "id": "e6a8ccbb170e",
+   "date": "2026-12-08",
+   "pubDate": "2026-12-08",
+   "time": "10:01",
+   "title": "Ports Minister Sarbananda Sonowal confirms safety of 23 Indian seafarers after tanker attack off UAE coast",
+   "summary": "Ports, Shipping and Waterways Minister Sarbananda Sonowal said that a Hong Kong-flagged oil/chemical tanker MT ALEXANDRA, carrying 23 Indian seafarers, was targeted in an unknown projectile attack. The attack happened when the tanker was anchored off Khor Fakkan, UAE on Sunday. The Minister informed that all 23 Indian nationals, along with the entire crew, […]",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Ports, Shipping and Waterways Minister Sarbananda Sonowal said that a Hong Kong-flagged oil/chemical tanker MT ALEXANDRA, carrying 23 Indian seafarers, was targeted in an unknown projectile attack."
+    }
+   ],
+   "source": "AIR News — International",
+   "sourceId": "air-international",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/ports-minister-sarbananda-sonowal-confirms-safety-of-23-indian-seafarers-after-tanker-attack-off-uae-coast/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G1-D4",
+     "exam": "G1",
+     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Waterways"
+   ],
+   "score": 47,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 3,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "40167002b9d1",
+   "date": "2026-12-08",
+   "pubDate": "2026-12-08",
+   "time": "10:58",
+   "title": "Tokyo Electron keen to expand its role in India’s semiconductor sector, says IT Minister Ashwini Vaishnaw",
+   "summary": "Electronics and Information Technology Minister Ashwini Vaishnaw said that Tokyo Electron is keen to participate in India’s semiconductor journey. In a social media post, Mr Vaishnaw said that the company understands the long-term potential of India and is supporting the country’s first fab. The Minister also asked them to consider a bigger play in […]",
+   "facts": [
+    {
+     "angle": "Firsts / records",
+     "text": "In a social media post, Mr Vaishnaw said that the company understands the long-term potential of India and is supporting the country’s first fab."
+    }
+   ],
+   "source": "AIR News — International",
+   "sourceId": "air-international",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/tokyo-electron-keen-to-expand-its-role-in-indias-semiconductor-sector-says-it-minister-ashwini-vaishnaw/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-F19",
+     "exam": "G1",
+     "label": "Information and Communication Technology - Nature and Scope, ICT in Daily Life, ICT and Industry, ICT and Governance, Netiquettes, Cyber Security"
+    },
+    {
+     "code": "G2-M2B-U1",
+     "exam": "G2",
+     "label": "Technology Missions, Policies and Applications - National S&T Policy"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Post"
+   ],
+   "score": 47,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 3,
+    "reuse": 15
+   }
+  },
+  {
    "id": "72a3c3da3e58",
    "date": "2026-12-08",
    "pubDate": "2026-12-08",
@@ -482,6 +765,138 @@
     "importance": 0,
     "reuse": 15
    }
+  },
+  {
+   "id": "229b640fd789",
+   "date": "2026-12-08",
+   "pubDate": "2026-12-08",
+   "time": "11:18",
+   "title": "Visit of Prime Minister to the Czech Republic, Canada, the United States of America and Belgium (10-17 December 2026)",
+   "summary": "08 DEC 2026 11:18AM by PIB Delhi Prime Minister Shri Narendra Modi will visit the Czech Republic, Canada, the United States of America and Belgium from 10-17 December 2026. In the first leg of the visit, at the invitation of the Prime Minister of the Czech Republic, H.E. Mr. Andrej Babi&scaron;, Prime Minister Modi will pay an official visit to Prague on 10-11 December 2026.",
+   "facts": [
+    {
+     "angle": "Firsts / records",
+     "text": "In the first leg of the visit, at the invitation of the Prime Minister of the Czech Republic, H.E."
+    },
+    {
+     "angle": "Firsts / records",
+     "text": "This will be Prime Minister's first bilateral visit to Canada since 2015."
+    },
+    {
+     "angle": "Summit / exercise",
+     "text": "Trump, Prime Minister will travel to Miami to participate in the 21st G20 Leaders' Summit on 14-15 December 2026."
+    },
+    {
+     "angle": "Summit / exercise",
+     "text": "Prime Minister will also hold bilateral meetings with leaders of G20 and invited countries on the side-lines of the Summit."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Prime Minister's Office",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346862&reg=3&lang=1",
+   "bucket": "international",
+   "scope": "international",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Science, Tech & Environment",
+    "Economy",
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G1-C1",
+     "exam": "G1",
+     "label": "Basic Characteristics of the Indian Economy; Planning since Independence; NITI Aayog; Growth and Distributive Justice; HDI; Environmental Degradation; Sustainable Development"
+    },
+    {
+     "code": "G1-F21",
+     "exam": "G1",
+     "label": "Energy Requirement and Efficiency - India's Energy Needs and Deficit, Energy Resources and Dependence, Energy Policy, Government Policies and Programmes, Solar, Wind and Nuclear Energy"
+    }
+   ],
+   "topics": [
+    "India-EU relations and the FTA"
+   ],
+   "angles": [
+    "States"
+   ],
+   "score": 43,
+   "band": "medium",
+   "why": {
+    "syllabus": 26,
+    "angles": 5,
+    "ap": 0,
+    "importance": 7,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "1841532f816d",
+   "date": "2026-12-08",
+   "pubDate": "2026-12-08",
+   "title": "Khavda Project Reaches 10.14 GWh Battery Storage Capacity",
+   "summary": "On 8 December 2026, Adani Green Energy Limited (AGEL) expanded its operational Battery Energy Storage System (BESS) capacity at the Khavda renewable energy park in Gujara",
+   "facts": [],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/khavda-project-reaches-10-14-gwh-battery-storage-capacity/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-F21",
+     "exam": "G1",
+     "label": "Energy Requirement and Efficiency - India's Energy Needs and Deficit, Energy Resources and Dependence, Energy Policy, Government Policies and Programmes, Solar, Wind and Nuclear Energy"
+    },
+    {
+     "code": "G2-M2B-U2",
+     "exam": "G2",
+     "label": "Energy Management - Installed Capacities and Demand, National Energy Policy, National Policy on Biofuels, Bharat Stage Norms, Non-Renewable and Renewable Energy, New Initiatives in the Renewable Sector"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 39,
+   "band": "low",
+   "why": {
+    "syllabus": 24,
+    "angles": 0,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   },
+   "digest": true
   },
   {
    "id": "5b01155f2f48",
@@ -685,6 +1100,61 @@
     "ap": 0,
     "importance": 0,
     "reuse": 5
+   },
+   "digest": true
+  },
+  {
+   "id": "086c22242ae7",
+   "date": "2026-12-08",
+   "pubDate": "2026-12-08",
+   "title": "Important UN Humanitarian Funding Mechanisms and Emergency Funds",
+   "summary": "United Nations humanitarian funding mechanisms coordinate emergency assistance, mobilise resources and help direct aid to people affected by disasters, conflict and epide",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "United Nations humanitarian funding mechanisms coordinate emergency assistance, mobilise resources and help direct aid to people affected by disasters, conflict and epide"
+    }
+   ],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/important-un-humanitarian-funding-mechanisms-and-emergency-funds/",
+   "bucket": "international",
+   "scope": "international",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Conflict",
+    "Emergency",
+    "UN"
+   ],
+   "score": 23,
+   "band": "low",
+   "why": {
+    "syllabus": 6,
+    "angles": 15,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 2
    },
    "digest": true
   },
@@ -938,6 +1408,46 @@
    "digest": true
   },
   {
+   "id": "580359e92075",
+   "date": "2026-12-08",
+   "pubDate": "2026-12-08",
+   "title": "Major Global Arms Producers and the International Arms Industry",
+   "summary": "The international arms industry covers companies involved in developing, producing and maintaining military equipment, systems and services.",
+   "facts": [],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/major-global-arms-producers-and-the-international-arms-industry/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [],
+   "topics": [],
+   "angles": [
+    "Services",
+    "Industry"
+   ],
+   "score": 14,
+   "band": "low",
+   "why": {
+    "syllabus": 4,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 0
+   },
+   "digest": true
+  },
+  {
    "id": "58d1ba62d1dd",
    "date": "2026-12-08",
    "pubDate": "2026-12-08",
@@ -1075,6 +1585,46 @@
    "digest": true
   },
   {
+   "id": "f9a5e0a0dcdb",
+   "date": "2026-12-08",
+   "pubDate": "2026-12-08",
+   "title": "Ship Classification Societies and Flag State Regulation",
+   "summary": "Ship classification societies provide the technical framework for assessing a vessel’s design, construction and condition. Flag states retain sovereign responsibility for",
+   "facts": [],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/ship-classification-societies-and-flag-state-regulation/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Current Affairs",
+   "subjects": [
+    "Current Affairs"
+   ],
+   "units": [],
+   "topics": [],
+   "angles": [
+    "Construction",
+    "States"
+   ],
+   "score": 10,
+   "band": "low",
+   "why": {
+    "syllabus": 0,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 0
+   },
+   "digest": true
+  },
+  {
    "id": "1c7a89a270f1",
    "date": "2026-12-08",
    "pubDate": "2026-12-08",
@@ -1141,6 +1691,46 @@
    "topics": [],
    "angles": [
     "Publisher"
+   ],
+   "score": 9,
+   "band": "low",
+   "why": {
+    "syllabus": 4,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 0
+   },
+   "digest": true
+  },
+  {
+   "id": "651847df65e2",
+   "date": "2026-12-08",
+   "pubDate": "2026-12-08",
+   "title": "Engineered Plant Produces Cancer Drug Paclitaxel",
+   "summary": "An international research team engineered the tobacco relative Nicotiana benthamiana to produce paclitaxel, a chemotherapy drug also known as Taxol.",
+   "facts": [],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/engineered-plant-produces-cancer-drug-paclitaxel/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [],
+   "topics": [],
+   "angles": [
+    "Known as"
    ],
    "score": 9,
    "band": "low",
@@ -1857,6 +2447,82 @@
    "digest": true
   },
   {
+   "id": "9127c3227590",
+   "date": "2026-12-08",
+   "pubDate": "2026-12-08",
+   "title": "Space Farming and Life-Support Systems",
+   "summary": "Space farming combines controlled-environment crop production with life-support systems for long-duration human spaceflight. By producing fresh food and helping recycle a",
+   "facts": [],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/space-farming-and-life-support-systems/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment"
+   ],
+   "units": [],
+   "topics": [],
+   "angles": [],
+   "score": 4,
+   "band": "low",
+   "why": {
+    "syllabus": 4,
+    "angles": 0,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 0
+   },
+   "digest": true
+  },
+  {
+   "id": "2a4d8945d819",
+   "date": "2026-12-08",
+   "pubDate": "2026-12-08",
+   "title": "Aarit Kapil Becomes India’s Second-Youngest International Master",
+   "summary": "On 7 December 2026, 11-year-old Aarit Kapil of New Delhi crossed a live rating of 2,400 at the El Llobregat Open in Spain, becoming India’s second-youngest International",
+   "facts": [],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/aarit-kapil-becomes-indias-second-youngest-international-master/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Current Affairs",
+   "subjects": [
+    "Current Affairs"
+   ],
+   "units": [],
+   "topics": [],
+   "angles": [],
+   "score": 0,
+   "band": "low",
+   "why": {
+    "syllabus": 0,
+    "angles": 0,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 0
+   },
+   "digest": true
+  },
+  {
    "id": "54bf06ac87fa",
    "date": "2026-12-08",
    "pubDate": "2026-12-08",
@@ -1971,6 +2637,44 @@
    "digest": true
   },
   {
+   "id": "ff3cea35459d",
+   "date": "2026-12-08",
+   "pubDate": "2026-12-08",
+   "title": "China Finalises Design of CR450 High-Speed Train",
+   "summary": "China State Railway Group announced on 5 December 2026 that it had finalised the design of the CR450 high-speed train, engineered for commercial operation at 400 kilometr",
+   "facts": [],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/china-finalises-design-of-cr450-high-speed-train/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Current Affairs",
+   "subjects": [
+    "Current Affairs"
+   ],
+   "units": [],
+   "topics": [],
+   "angles": [],
+   "score": 0,
+   "band": "low",
+   "why": {
+    "syllabus": 0,
+    "angles": 0,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 0
+   },
+   "digest": true
+  },
+  {
    "id": "5ce400e29677",
    "date": "2026-12-08",
    "pubDate": "2026-12-08",
@@ -2021,6 +2725,92 @@
    "ministry": "",
    "alsoIn": [],
    "url": "https://www.gktoday.in/jharkhand-athletes-sukhmani-kumari-and-basanti-kumari-win-wrestling-and-bowling-medals/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Current Affairs",
+   "subjects": [
+    "Current Affairs"
+   ],
+   "units": [],
+   "topics": [],
+   "angles": [],
+   "score": 0,
+   "band": "low",
+   "why": {
+    "syllabus": 0,
+    "angles": 0,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 0
+   },
+   "digest": true
+  },
+  {
+   "id": "3a1c5adacf7e",
+   "date": "2026-12-08",
+   "pubDate": "2026-12-08",
+   "title": "Khushboo Gupta Leads IAF Operational Flying Unit",
+   "summary": "On 7 December 2026, Wing Commander Khushboo Gupta assumed command of a frontline helicopter unit, becoming the first woman to lead an operational flying unit in the India",
+   "facts": [
+    {
+     "angle": "Firsts / records",
+     "text": "On 7 December 2026, Wing Commander Khushboo Gupta assumed command of a frontline helicopter unit, becoming the first woman to lead an operational flying unit in the India"
+    }
+   ],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/khushboo-gupta-leads-iaf-operational-flying-unit/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Current Affairs",
+   "subjects": [
+    "Current Affairs"
+   ],
+   "units": [],
+   "topics": [],
+   "angles": [],
+   "score": 0,
+   "band": "low",
+   "why": {
+    "syllabus": 0,
+    "angles": 0,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 0
+   },
+   "digest": true
+  },
+  {
+   "id": "7f3e49b7b5dd",
+   "date": "2026-12-08",
+   "pubDate": "2026-12-08",
+   "title": "Navajo Code Talker Thomas Begay Dies at 101",
+   "summary": "Begay, one of the last surviving Navajo Code Talkers, died at his home in Albuquerque, New Mexico, on December 6, 2026.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Begay, one of the last surviving Navajo Code Talkers, died at his home in Albuquerque, New Mexico, on December 6, 2026."
+    }
+   ],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/navajo-code-talker-thomas-begay-dies-at-101/",
    "bucket": "national",
    "scope": "national",
    "ap": false,
