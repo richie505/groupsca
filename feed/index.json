@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-11T16:00:14.337Z",
+ "updated": "2026-12-12T00:42:08.226Z",
  "newsDayStarts": "06:00",
  "schedule": [
   "06:30",
@@ -10,18 +10,27 @@
  ],
  "days": [
   {
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "final": false,
-   "updated": "2026-12-11T16:00:13.764Z",
-   "count": 70,
-   "ap": 10,
+   "updated": "2026-12-12T00:42:07.870Z",
+   "count": 31,
+   "ap": 0,
+   "critical": 0,
+   "high": 0
+  },
+  {
+   "date": "2026-12-11",
+   "final": true,
+   "updated": "2026-12-12T00:42:07.870Z",
+   "count": 83,
+   "ap": 23,
    "critical": 1,
-   "high": 15
+   "high": 24
   },
   {
    "date": "2026-12-10",
    "final": true,
-   "updated": "2026-12-11T16:00:13.764Z",
+   "updated": "2026-12-12T00:42:07.870Z",
    "count": 88,
    "ap": 28,
    "critical": 2,
@@ -753,14 +762,14 @@
    "kind": "week",
    "start": "2026-12-07",
    "file": "digests/week-2026-12-07.json",
-   "topics": 426,
+   "topics": 440,
    "main": 0
   },
   {
    "kind": "month",
    "start": "2026-12-01",
    "file": "digests/month-2026-12.json",
-   "topics": 897,
+   "topics": 911,
    "main": 0
   },
   {

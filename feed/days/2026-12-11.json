@@ -1,12 +1,12 @@
 {
  "version": 1,
  "date": "2026-12-11",
- "updated": "2026-12-11T16:00:13.764Z",
+ "updated": "2026-12-12T00:42:07.870Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 475,
+   "found": 487,
    "error": null
   },
   {
@@ -24,7 +24,7 @@
   {
    "id": "air",
    "name": "AIR News",
-   "found": 52,
+   "found": 46,
    "error": null
   },
   {
@@ -36,25 +36,25 @@
   {
    "id": "ie-india",
    "name": "Indian Express — India",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "ie-explained",
    "name": "Indian Express — Explained",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "toi-india",
    "name": "Times of India — India",
-   "found": 20,
+   "found": 18,
    "error": null
   },
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 46,
+   "found": 45,
    "error": null
   },
   {
@@ -96,8 +96,8 @@
   {
    "id": "ie-economy",
    "name": "Indian Express — Economy",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "mint-news",
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 9,
+   "found": 6,
    "error": null
   },
   {
@@ -168,26 +168,26 @@
   {
    "id": "hans-ap",
    "name": "The Hans India — Andhra Pradesh",
-   "found": 50,
+   "found": 60,
    "error": null
   },
   {
    "id": "sakshi",
    "name": "Sakshi",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 10,
+   "error": null
   },
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 160,
+   "found": 151,
    "error": null
   },
   {
    "id": "ie-hyderabad",
    "name": "Indian Express — Hyderabad",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "hindu-telangana",
@@ -690,6 +690,316 @@
    }
   },
   {
+   "id": "0d88b9aabaea",
+   "date": "2026-12-11",
+   "pubDate": "2026-12-12",
+   "time": "02:20",
+   "title": "Amaravati to host national archery championship",
+   "summary": "Minister for Transport, Youth and Sports Mandipalli Ramprasad Reddy unveiled the poster of the national-level championship at his chamber in the State Secretariat, along with Andhra Pradesh Archery Association chairman Cherukuri Satyanarayana.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/amaravati-to-host-national-archery-championship-1150648",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G1-C5",
+     "exam": "G1",
+     "label": "Andhra Pradesh Economy after Bifurcation (2014) and the A.P. Reorganisation Act, 2014 - Economic Issues, Central Assistance, Special Status and the Controversy"
+    },
+    {
+     "code": "G1-D4",
+     "exam": "G1",
+     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
+    }
+   ],
+   "topics": [
+    "Amaravati Capital Region"
+   ],
+   "angles": [
+    "Championship"
+   ],
+   "score": 70,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "7250822e6301",
+   "date": "2026-12-11",
+   "pubDate": "2026-12-12",
+   "time": "03:12",
+   "title": "CII welcomes AP MSME Right to Business Bill",
+   "summary": "Hails ease-of-doing business reforms",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/cii-welcomes-ap-msme-right-to-business-bill-1150670",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    },
+    {
+     "code": "G2-M2A-U5",
+     "exam": "G2",
+     "label": "Agriculture and Allied, Industrial and Services Sectors of Andhra Pradesh - Production Trends, Cropping Pattern, Rural Credit, Agricultural Marketing, Schemes, Industry Policy and Incentives, MSMEs, Industrial Corridors, IT and Electronics"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill"
+   ],
+   "score": 70,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 20,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "e640e3ad39b0",
+   "date": "2026-12-11",
+   "pubDate": "2026-12-12",
+   "time": "03:07",
+   "title": "Finish Polavaram R&R works in time: Nimmala",
+   "summary": "The minister reviewed the progress of R&R works with officials and representatives of agencies at the irrigation camp office here on Friday.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/finish-polavaram-rr-works-in-time-nimmala-1150668",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G1-C5",
+     "exam": "G1",
+     "label": "Andhra Pradesh Economy after Bifurcation (2014) and the A.P. Reorganisation Act, 2014 - Economic Issues, Central Assistance, Special Status and the Controversy"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [
+    "Polavaram Irrigation Project"
+   ],
+   "angles": [
+    "Irrigation"
+   ],
+   "score": 70,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "7cb32c639ad7",
+   "date": "2026-12-11",
+   "pubDate": "2026-12-12",
+   "time": "02:24",
+   "title": "Funding for irrigation project hailed",
+   "summary": "In a statement, the minister said the government’s approval would fulfil a long-standing dream of farmers in the Nuzvid Assembly constituency.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/funding-for-irrigation-project-hailed-1150650",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Geography",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    },
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Irrigation",
+    "Irrigation Project"
+   ],
+   "score": 69,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "ad803cb410fd",
+   "date": "2026-12-11",
+   "pubDate": "2026-12-11",
+   "time": "21:40",
+   "title": "National Action for Mechanised Sanitation Ecosystem (NAMASTE) Scheme",
+   "summary": "During the year, the Scheme made significant progress in worker profiling, distribution of Personal Protective Equipment (PPE) kits, occupational safety training, healthcare coverage, mechanisation of sanitation services and promotion of entrepreneurship.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "During 2026, funds amounting to ₹ 91.46 Crore were disbursed under various components of the NAMASTE Scheme, strengthening occupational safety, healthcare protection, capacity building and livelihood opportunities for beneficiaries."
+    },
+    {
+     "angle": "Figures",
+     "text": "Occupational safety and skill upgradation training was imparted to 16,463 waste pickers , strengthening awareness of workplace hazards and safe waste management practices."
+    },
+    {
+     "angle": "Figures",
+     "text": "Further, over 1.79 lakh waste pickers were provided healthcare coverage under Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (AB-PMJAY), facilitating access to quality healthcare services and financial protection against medical expenditure."
+    },
+    {
+     "angle": "Figures",
+     "text": "Nationwide Celebration of NAMASTE Day 2026 NAMASTE Day was celebrated on 14 July 2026 across the country, reaffirming the Government's commitment towards ensuring the safety, dignity and socio-economic empowerment of sanitation workers and waste pickers."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Social Justice & Empowerment",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348636&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Science, Tech & Environment",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C2",
+     "exam": "G1",
+     "label": "National Income and its Concepts; India's National Accounts; Demographic Issues; Poverty and Inequalities; Occupational Structure and Unemployment; Employment and Poverty Eradication Schemes; Rural and Urban Development"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G2-M2B-U3",
+     "exam": "G2",
+     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
+    },
+    {
+     "code": "G2-M2B-U4",
+     "exam": "G2",
+     "label": "Waste Management and Pollution Control - Solid Waste Classification and Disposal, Types of Environmental Pollution, Pollution Control and Regulation, Transgenics and their Regulation, Eco-Friendly Technologies, Bioremediation"
+    }
+   ],
+   "topics": [
+    "NAMASTE and sanitation workers",
+    "Reservation and social justice",
+    "AP Panchayati Raj and local bodies"
+   ],
+   "angles": [
+    "Social security",
+    "Social Justice",
+    "Occupational Safety"
+   ],
+   "score": 69,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 15,
+    "ap": 0,
+    "importance": 9,
+    "reuse": 15
+   }
+  },
+  {
    "id": "0c65cfbb22d8",
    "date": "2026-12-11",
    "pubDate": "2026-12-11",
@@ -736,6 +1046,57 @@
    "topics": [],
    "angles": [
     "University"
+   ],
+   "score": 68,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 20,
+    "importance": 4,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "8456726f3fa4",
+   "date": "2026-12-11",
+   "pubDate": "2026-12-12",
+   "time": "03:09",
+   "title": "No crop procurement below MSP, asserts Atchanna",
+   "summary": "Says details of MSP for various kharif crops have been made available through village secretariats Payments for procured paddy are being credited to farmers’ bank accounts within 48 hours",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/no-crop-procurement-below-msp-asserts-atchanna-1150669",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    },
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "MSP"
    ],
    "score": 68,
    "band": "high",
@@ -837,6 +1198,70 @@
    }
   },
   {
+   "id": "73454f2a27bb",
+   "date": "2026-12-11",
+   "pubDate": "2026-12-12",
+   "time": "03:05",
+   "title": "Panchayats get Rs 992.78 cr boost before oath-taking",
+   "summary": "15th Finance Commission funds credited to gram panchayat accounts ahead of today’s swearing-in of newly-elected sarpanches and upa sarpanches",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/panchayats-get-rs-99278-cr-boost-before-oath-taking-1150667",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U10",
+     "exam": "G2",
+     "label": "Centralization vs Decentralization; Community Development Programme; Balwant Rai Mehta and Ashok Mehta Committees; 73rd and 74th Constitutional Amendment Acts and their Implementation"
+    },
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G1-C4",
+     "exam": "G1",
+     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
+    }
+   ],
+   "topics": [
+    "Finance Commission and fiscal federalism"
+   ],
+   "angles": [
+    "Finance Commission"
+   ],
+   "score": 66,
+   "band": "high",
+   "why": {
+    "syllabus": 26,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
    "id": "3a891d779b46",
    "date": "2026-12-11",
    "pubDate": "2026-12-11",
@@ -922,6 +1347,62 @@
     "ap": 0,
     "importance": 15,
     "reuse": 5
+   }
+  },
+  {
+   "id": "955a6ffddd25",
+   "date": "2026-12-11",
+   "pubDate": "2026-12-12",
+   "time": "02:43",
+   "title": "Meet on tribals’ political reservations on Dec 20",
+   "summary": "Addressing the media at a press conference here, Shankar Naik said tribal communities residing in plain areas had been waiting for adequate political representation for several decades.",
+   "facts": [
+    {
+     "angle": "Summit / exercise",
+     "text": "Addressing the media at a press conference here, Shankar Naik said tribal communities residing in plain areas had been waiting for adequate political representation for several decades."
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/meet-on-tribals-political-reservations-on-dec-20-1150655",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [],
+   "score": 65,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 15
    }
   },
   {
@@ -1048,6 +1529,57 @@
     "angles": 20,
     "ap": 0,
     "importance": 3,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "791dec9c3d6c",
+   "date": "2026-12-11",
+   "pubDate": "2026-12-12",
+   "time": "02:47",
+   "title": "Students explore biodiversity at Butterfly Park",
+   "summary": "he visit was organised with the permission and support of college Principal Dr S Madhavi. During the programme, students explored the rich biodiversity and natural vegetation of the forest ecosystem.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/students-explore-biodiversity-at-butterfly-park-1150658",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G2-M2B-U3",
+     "exam": "G2",
+     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
+    },
+    {
+     "code": "G1-F22",
+     "exam": "G1",
+     "label": "Environmental Science - Issues and Concerns, Legal Aspects and Treaties, Biodiversity, Climate Change, Forest and Wildlife, Pollution, Disaster Management, Biotechnology and Nanotechnology, Genetic Engineering, Health and Environment"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Biodiversity"
+   ],
+   "score": 64,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
     "reuse": 15
    }
   },
@@ -1347,6 +1879,61 @@
    }
   },
   {
+   "id": "faead9ab71aa",
+   "date": "2026-12-11",
+   "pubDate": "2026-12-11",
+   "time": "21:34",
+   "title": "Global goods trade to stay resilient through Q4 despite West Asia conflict: WTO",
+   "summary": "Goods Trade Barometer reads 103.2, firmly above trend; container shipping, electronics and export orders lead the gains",
+   "facts": [],
+   "source": "BusinessLine — Economy",
+   "sourceId": "bl-economy",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindubusinessline.com/economy/global-goods-trade-to-stay-resilient-through-q4-despite-west-asia-conflict-wto/article71805327.ece",
+   "bucket": "international",
+   "scope": "international",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    },
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "trade",
+    "Conflict",
+    "Export",
+    "WTO"
+   ],
+   "score": 59,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
    "id": "7e42d7bb1254",
    "date": "2026-12-11",
    "pubDate": "2026-12-11",
@@ -1629,6 +2216,220 @@
     "ap": 0,
     "importance": 3,
     "reuse": 15
+   }
+  },
+  {
+   "id": "1767a5eaafa9",
+   "date": "2026-12-11",
+   "pubDate": "2026-12-11",
+   "time": "22:40",
+   "title": "Support for Marginalized Individuals for Livelihood and Enterprise (SMILE) Scheme",
+   "summary": "11 DEC 2026 10:40PM by PIB Delhi During the year 2026, the Ministry of Social Justice and Empowerment continued its efforts towards the comprehensive rehabilitation, social inclusion and socio-economic empowerment of transgender persons through the Support for Marginalized Individuals for Livelihood and Enterprise (SMILE) Scheme.",
+   "facts": [
+    {
+     "angle": "Law / Bill",
+     "text": "Strengthening the Legal Framework for Transgender Persons The Transgender Persons (Protection of Rights) Amendment Act, 2026 , came into force with effect from 25 May 2026 , marking a significant development in the legal framework governing the rights and welfare of transgender persons."
+    },
+    {
+     "angle": "Agreement / MoU",
+     "text": "Healthcare Support through Ayushman Bharat PM-JAY The Department, through a Memorandum of Understanding (MoU) with the National Health Authority (NHA), facilitated convergence with the Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB PM-JAY) to provide healthcare facilities to transgender per…"
+    },
+    {
+     "angle": "Figures",
+     "text": "The initiative covers 53 healthcare services for gender reassignment and cosmetic treatments ."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Social Justice & Empowerment",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348655&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-M2B-U5",
+     "exam": "G2",
+     "label": "Environment and Health - Global Warming, Climate Change, Acid Rain, Ozone Depletion, Ocean Acidification; International Initiatives and India's Role; Sustainable Development; Disease Burden, Epidemics and Pandemics; Healthcare Delivery and Public Health Initiatives"
+    },
+    {
+     "code": "G1-C1",
+     "exam": "G1",
+     "label": "Basic Characteristics of the Indian Economy; Planning since Independence; NITI Aayog; Growth and Distributive Justice; HDI; Environmental Degradation; Sustainable Development"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "PERSONS",
+    "Social Justice",
+    "rehabilitation"
+   ],
+   "score": 59,
+   "band": "medium",
+   "why": {
+    "syllabus": 26,
+    "angles": 15,
+    "ap": 0,
+    "importance": 13,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "2ac8138058fa",
+   "date": "2026-12-11",
+   "pubDate": "2026-12-12",
+   "time": "03:00",
+   "title": "Vinukonda–Guntur highway to be taken up in 2 phases",
+   "summary": "The highway development project will be implemented in two phases.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/guntur/vinukondaguntur-highway-to-be-taken-up-in-2-phases-1150664",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G1-D4",
+     "exam": "G1",
+     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 59,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "b659ae5d632d",
+   "date": "2026-12-11",
+   "pubDate": "2026-12-11",
+   "time": "23:03",
+   "title": "Major Initiatives, Landmark Events and Institutional Achievements during 2026",
+   "summary": "During the year, the Ministry undertook several landmark initiatives, including high-level policy deliberations, technology-enabled governance reforms, institutional collaborations, senior citizen welfare programmes, promotion of traditional craftsmanship and entrepreneurship, and commemorative programmes honouring the enduring legacy of Bharat Ratna Babasaheb Dr. B.",
+   "facts": [
+    {
+     "angle": "Award",
+     "text": "During the year, the Ministry undertook several landmark initiatives, including high-level policy deliberations, technology-enabled governance reforms, institutional collaborations, senior citizen welfare programmes, promotion of traditional craftsmanship and entrepreneurship, and commemorative p…"
+    },
+    {
+     "angle": "Summit / exercise",
+     "text": "Strengthening Inclusive Policy Framework through ‘Samaveshi Niti Sankalp 2026’ The Ministry organised a two-day Departmental Summit, ‘Samaveshi Niti Sankalp’, on 18–19 November 2026 at Sushma Swaraj Bhawan, New Delhi, aimed at strengthening Centre-State collaboration and developing a coordinated …"
+    },
+    {
+     "angle": "Scheme / launch",
+     "text": "Promoting Intergenerational Bonding through ‘Vayo Samman Rashtriya Abhiyan’ Union Minister Dr. Virendra Kumar launched the ‘ Vayo Samman Rashtriya Abhiyan’ , a National Intergenerational Bonding Campaign, on 4 November 2026 under the Atal Vayo Abhyuday Yojana (AVYAY)."
+    },
+    {
+     "angle": "Agreement / MoU",
+     "text": "An MoU Exchange Ceremony was organised on 21 November 2026 in New Delhi in the presence of Union Minister Dr. Virendra Kumar and Secretary, Ministry of Social Justice and Empowerment, Shri Sudhansh Pant."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Social Justice & Empowerment",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348658&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "History & Culture",
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    },
+    {
+     "code": "G1-A6",
+     "exam": "G1",
+     "label": "Mahatma Gandhi - Thoughts, Principles, Philosophy and Satyagrahas; Sardar Patel and Subhas Chandra Bose; Dr. B.R. Ambedkar; India after Independence and Reorganisation of States"
+    },
+    {
+     "code": "G2-S1",
+     "exam": "G2",
+     "label": "Screening S1. Indian History"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Section",
+    "Social Defence",
+    "Social Justice"
+   ],
+   "score": 57,
+   "band": "medium",
+   "why": {
+    "syllabus": 26,
+    "angles": 15,
+    "ap": 0,
+    "importance": 11,
+    "reuse": 5
    }
   },
   {
@@ -3024,6 +3825,63 @@
    }
   },
   {
+   "id": "5004bcb9de79",
+   "date": "2026-12-11",
+   "pubDate": "2026-12-11",
+   "time": "21:40",
+   "title": "India’s leather and leather product exports decline 2.11% in H1’27; non-leather footwear leads growth",
+   "summary": "Non-leather footwear emerged as the fastest-growing segment in the export basket, registering 13.53 per cent growth to $143.57 million ($126.46 million), according to Directorate General of Commercial Intelligence and Statistics (DGCIS) data",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Non-leather footwear emerged as the fastest-growing segment in the export basket, registering 13.53 per cent growth to $143.57 million ($126.46 million), according to Directorate General of Commercial Intelligence and Statistics (DGCIS) data"
+    }
+   ],
+   "source": "BusinessLine — Economy",
+   "sourceId": "bl-economy",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindubusinessline.com/economy/indias-leather-exports-decline-211-in-h127-non-leather-footwear-leads-growth/article71804131.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Export",
+    "Exports"
+   ],
+   "score": 51,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 2,
+    "reuse": 15
+   }
+  },
+  {
    "id": "783772495410",
    "date": "2026-12-11",
    "pubDate": "2026-12-11",
@@ -3763,6 +4621,65 @@
    }
   },
   {
+   "id": "9eb49fdaa4fb",
+   "date": "2026-12-11",
+   "pubDate": "2026-12-11",
+   "time": "23:08",
+   "title": "SEBI probes SpiceJet as airline fights for survival",
+   "summary": "The Securities and Exchange Board ⁠of India is examining the airline’s accounts and financial results from the past couple of years",
+   "facts": [],
+   "source": "The Hindu — Business",
+   "sourceId": "hindu-business",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/business/sebi-probes-spicejet-as-airline-fights-for-survival/article71805557.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Polity, Society & IR",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-B4",
+     "exam": "G1",
+     "label": "Impact of Liberalization, Privatization and Globalization on Governance; Statutory, Regulatory and Quasi-Judicial Bodies"
+    },
+    {
+     "code": "G1-C4",
+     "exam": "G1",
+     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
+    },
+    {
+     "code": "G2-M2A-U2",
+     "exam": "G2",
+     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Years",
+    "SEBI"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
    "id": "07858da878e0",
    "date": "2026-12-11",
    "pubDate": "2026-12-11",
@@ -4338,336 +5255,50 @@
    }
   },
   {
-   "id": "ed3d8c2d78d3",
+   "id": "91c8d5ae386d",
    "date": "2026-12-11",
-   "pubDate": "2026-12-11",
-   "title": "RBI Releases Q-SAFE Roadmap for Quantum-Safe Finance",
-   "summary": "The Reserve Bank of India (RBI) released the Q-SAFE Committee’s report on December 9, 2026, proposing a strategic roadmap for quantum technology adoption in the financial",
+   "pubDate": "2026-12-12",
+   "time": "05:12",
+   "title": "విద్య, నైపుణ్యాభివృద్ధిపై తితిదే-ఐఐటీ ఒప్పందం",
+   "summary": "",
    "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
+   "source": "Eenadu — Andhra Pradesh",
+   "sourceId": "eenadu-ap",
    "official": false,
    "ministry": "",
    "alsoIn": [],
-   "url": "https://www.gktoday.in/rbi-releases-q-safe-roadmap-for-quantum-safe-finance/",
-   "bucket": "national",
+   "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/general/1799/126226063",
+   "bucket": "ap",
    "scope": "national",
-   "ap": false,
+   "ap": true,
    "exams": [
-    "G1",
     "G2"
    ],
    "subject": "Economy",
    "subjects": [
-    "Economy",
-    "Science, Tech & Environment"
-   ],
-   "units": [
-    {
-     "code": "G1-C4",
-     "exam": "G1",
-     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
-    },
-    {
-     "code": "G2-M2A-U2",
-     "exam": "G2",
-     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
-    },
-    {
-     "code": "G2-M2B-U1",
-     "exam": "G2",
-     "label": "Technology Missions, Policies and Applications - National S&T Policy"
-    }
-   ],
-   "topics": [
-    "RBI and monetary policy"
-   ],
-   "angles": [
-    "RBI"
-   ],
-   "score": 46,
-   "band": "medium",
-   "why": {
-    "syllabus": 26,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 15
-   },
-   "digest": true
-  },
-  {
-   "id": "a7c86077af2d",
-   "date": "2026-12-11",
-   "pubDate": "2026-12-11",
-   "time": "11:27",
-   "title": "Second Pravasi Rajasthani Divas: Governor, CM invite diaspora to invest in Rajasthan; projects worth over ₹2 lakh crore launched",
-   "summary": "Vedanta chairman Anil Agarwal announced a ₹80,000-crore investment to double Hindustan Zinc’s capacity, as more than 5,000 Non-Resident Rajasthanis attended the event in Jaipur",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "Vedanta chairman Anil Agarwal announced a ₹80,000-crore investment to double Hindustan Zinc’s capacity, as more than 5,000 Non-Resident Rajasthanis attended the event in Jaipur"
-    }
-   ],
-   "source": "The Hindu — National",
-   "sourceId": "hindu-national",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.thehindu.com/news/national/rajasthan/second-pravasi-rajasthani-divas-governor-cm-invite-diaspora-to-invest-in-rajasthan-projects-worth-over-2-lakh-crore-launched/article71800407.ece",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR",
     "Economy"
    ],
    "units": [
     {
-     "code": "G1-B3",
-     "exam": "G1",
-     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
-    },
-    {
-     "code": "G2-M1B-U7",
+     "code": "G2-M2A-U5",
      "exam": "G2",
-     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+     "label": "Agriculture and Allied, Industrial and Services Sectors of Andhra Pradesh - Production Trends, Cropping Pattern, Rural Credit, Agricultural Marketing, Schemes, Industry Policy and Incentives, MSMEs, Industrial Corridors, IT and Electronics"
     }
    ],
    "topics": [],
    "angles": [
-    "Governor"
+    "Agreement"
    ],
    "score": 46,
    "band": "medium",
    "why": {
-    "syllabus": 24,
+    "syllabus": 12,
     "angles": 5,
-    "ap": 0,
-    "importance": 2,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "7be66a2fef9b",
-   "date": "2026-12-11",
-   "pubDate": "2026-12-11",
-   "time": "18:26",
-   "title": "Tripura Assembly clears 132nd Constitution Amendment Bill; CM Saha calls it ‘historic day’",
-   "summary": "Chief Minister Manik Saha moved the resolution in a one-day special session, making Tripura one of the states to ratify the women’s reservation Bill.",
-   "facts": [],
-   "source": "Hindustan Times — India",
-   "sourceId": "ht-india",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.hindustantimes.com/india-news/tripura-assembly-clears-132nd-constitution-amendment-bill-cm-saha-calls-it-historic-day-101796993775428.html",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR"
-   ],
-   "units": [
-    {
-     "code": "G1-B5",
-     "exam": "G1",
-     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
-    },
-    {
-     "code": "G2-S3",
-     "exam": "G2",
-     "label": "Screening S3. Indian Society"
-    }
-   ],
-   "topics": [
-    "Reservation and social justice"
-   ],
-   "angles": [
-    "Bill",
-    "Resolution",
-    "Constitution",
-    "States",
-    "Amendment"
-   ],
-   "score": 45,
-   "band": "medium",
-   "why": {
-    "syllabus": 14,
-    "angles": 20,
-    "ap": 0,
-    "importance": 6,
+    "ap": 20,
+    "importance": 4,
     "reuse": 5
-   }
-  },
-  {
-   "id": "b4b8a4b3c533",
-   "date": "2026-12-11",
-   "pubDate": "2026-12-11",
-   "time": "13:30",
-   "title": "Cyclone Kaani: Maldives hit by rare storm after 150 years, declares national disaster",
-   "summary": "",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "Cyclone Kaani: Maldives hit by rare storm after 150 years, declares national disaster"
-    }
-   ],
-   "source": "Times of India — Top stories",
-   "sourceId": "toi-top",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://timesofindia.indiatimes.com/world/rest-of-world/cyclone-kaani-maldives-hit-by-rare-storm-after-150-years-declares-national-disaster/articleshow/136644068.cms",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Geography",
-   "subjects": [
-    "Geography"
-   ],
-   "units": [
-    {
-     "code": "G1-D1",
-     "exam": "G1",
-     "label": "General Geography - Earth in the Solar System, Motions, Time, Seasons, Interior of the Earth, Landforms, Atmosphere, Climate, Oceans, Hydrological Disasters, Marine and Continental Resources"
-    },
-    {
-     "code": "G2-S2",
-     "exam": "G2",
-     "label": "Screening S2. Geography"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Years"
-   ],
-   "score": 44,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "50f795434770",
-   "date": "2026-12-11",
-   "pubDate": "2026-12-11",
-   "time": "19:50",
-   "title": "GDP & standard of living: Understanding how a country's economic progress is measured",
-   "summary": "",
-   "facts": [],
-   "source": "Times of India — Top stories",
-   "sourceId": "toi-top",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://timesofindia.indiatimes.com/business/india-business/gdp-and-standard-of-living-understanding-how-a-countrys-economic-progress-is-measured/articleshow/136658298.cms",
-   "bucket": "dynamic",
-   "scope": "dynamic",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy"
-   ],
-   "units": [
-    {
-     "code": "G1-C2",
-     "exam": "G1",
-     "label": "National Income and its Concepts; India's National Accounts; Demographic Issues; Poverty and Inequalities; Occupational Structure and Unemployment; Employment and Poverty Eradication Schemes; Rural and Urban Development"
-    },
-    {
-     "code": "G2-M2A-U1",
-     "exam": "G2",
-     "label": "Structure of the Indian Economy, Economic Planning and Policy - National Income, Occupational Pattern, Growth vs Development, Planning Strategy, New Economic Reforms 1991, Decentralization of Financial Resources, NITI Aayog"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "GDP"
-   ],
-   "score": 44,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "36f013fb8756",
-   "date": "2026-12-11",
-   "pubDate": "2026-12-11",
-   "time": "19:05",
-   "title": "India’s forex reserves decline despite USD 4.74 billion jump in gold reserves: RBI",
-   "summary": "Reserves, still under the $700bn mark, are $11.33bn higher than a year ago and $7.48bn above their level at the end of March 2026.",
-   "facts": [],
-   "source": "Hindustan Times — India",
-   "sourceId": "ht-india",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.hindustantimes.com/india-news/indias-forex-reserves-decline-despite-usd-4-74-billion-jump-in-gold-reserves-rbi-101796992952116.html",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy",
-    "Polity, Society & IR"
-   ],
-   "units": [
-    {
-     "code": "G1-C4",
-     "exam": "G1",
-     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
-    },
-    {
-     "code": "G2-M2A-U2",
-     "exam": "G2",
-     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "RBI"
-   ],
-   "score": 44,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 15
-   }
+   },
+   "lang": "te"
   },
   {
    "id": "99ba91b6865b",
@@ -4712,6 +5343,137 @@
     "reuse": 5
    },
    "lang": "te"
+  },
+  {
+   "id": "88f415693e27",
+   "date": "2026-12-11",
+   "pubDate": "2026-12-12",
+   "time": "05:22",
+   "title": "పోలవరం పునరావాసానికి రూ.9,018 కోట్లు వెచ్చించాం",
+   "summary": "",
+   "facts": [],
+   "source": "Eenadu — Andhra Pradesh",
+   "sourceId": "eenadu-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/we-have-spent-rs-9018-crore-on-polavaram-rehabilitation/1799/126226005",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C5",
+     "exam": "G1",
+     "label": "Andhra Pradesh Economy after Bifurcation (2014) and the A.P. Reorganisation Act, 2014 - Economic Issues, Central Assistance, Special Status and the Controversy"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 41,
+   "band": "medium",
+   "why": {
+    "syllabus": 12,
+    "angles": 0,
+    "ap": 20,
+    "importance": 4,
+    "reuse": 5
+   },
+   "lang": "te"
+  },
+  {
+   "id": "9be86ec41219",
+   "date": "2026-12-11",
+   "pubDate": "2026-12-12",
+   "time": "02:56",
+   "title": "SRM-Chennai clinches women’s table tennis championship",
+   "summary": "Prof Sandeep Bhalla, All India University (AIU) observer, was the guest of honour, along with P Viswanadha Rao, Vice-President of the Table Tennis Federation of India.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/srm-chennai-clinches-womens-table-tennis-championship-1150659",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Current Affairs",
+   "subjects": [
+    "Current Affairs"
+   ],
+   "units": [],
+   "topics": [],
+   "angles": [
+    "University",
+    "Tennis",
+    "Championship"
+   ],
+   "score": 39,
+   "band": "low",
+   "why": {
+    "syllabus": 4,
+    "angles": 15,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 0
+   }
+  },
+  {
+   "id": "15902acbe984",
+   "date": "2026-12-11",
+   "pubDate": "2026-12-12",
+   "time": "01:22",
+   "title": "Assorted stone carvings, idols draw attention at International Stone Fest",
+   "summary": "The ongoing four-day fest, organised jointly by the Andhra Pradesh Granite Association and the Andhra Pradesh Department of Mines and Geology, continues at Andhra University Engineering College grounds until December 13th.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/visakhapatnam/assorted-stone-carvings-idols-draw-attention-at-international-stone-fest-1150614",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "History & Culture",
+   "subjects": [
+    "History & Culture"
+   ],
+   "units": [
+    {
+     "code": "G2-M1A-U4",
+     "exam": "G2",
+     "label": "Origin and Growth of the Andhra Movement - Andhra Mahasabhas, Prominent Leaders, Formation of Andhra State 1953, Role of Press, Library Movement, Folk and Tribal Culture"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "University",
+    "mines"
+   ],
+   "score": 38,
+   "band": "low",
+   "why": {
+    "syllabus": 6,
+    "angles": 10,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 2
+   }
   },
   {
    "id": "ee1c6136683e",
