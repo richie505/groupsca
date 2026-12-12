@@ -1,12 +1,12 @@
 {
  "version": 1,
  "date": "2026-12-12",
- "updated": "2026-12-12T00:42:07.870Z",
+ "updated": "2026-12-12T06:21:02.957Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 487,
+   "found": 492,
    "error": null
   },
   {
@@ -24,7 +24,7 @@
   {
    "id": "air",
    "name": "AIR News",
-   "found": 46,
+   "found": 49,
    "error": null
   },
   {
@@ -36,25 +36,25 @@
   {
    "id": "ie-india",
    "name": "Indian Express — India",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "ie-explained",
    "name": "Indian Express — Explained",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "toi-india",
    "name": "Times of India — India",
-   "found": 18,
+   "found": 19,
    "error": null
   },
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 45,
+   "found": 46,
    "error": null
   },
   {
@@ -96,8 +96,8 @@
   {
    "id": "ie-economy",
    "name": "Indian Express — Economy",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "mint-news",
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 6,
+   "found": 5,
    "error": null
   },
   {
@@ -174,20 +174,20 @@
   {
    "id": "sakshi",
    "name": "Sakshi",
-   "found": 10,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 151,
+   "found": 153,
    "error": null
   },
   {
    "id": "ie-hyderabad",
    "name": "Indian Express — Hyderabad",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "hindu-telangana",
@@ -209,6 +209,1135 @@
   }
  ],
  "items": [
+  {
+   "id": "d38577ea62f5",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "time": "11:35",
+   "title": "Amaravati eyes regional FinTech, financial hub",
+   "summary": "The meeting called for an integrated financing framework, promotion of public-private partnerships (PPPs) and creation of an investor-friendly ecosystem to accelerate the economic growth of the Amaravati Economic Region (AER).",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/amaravati/amaravati-eyes-regional-fintech-financial-hub-1150777",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-C5",
+     "exam": "G1",
+     "label": "Andhra Pradesh Economy after Bifurcation (2014) and the A.P. Reorganisation Act, 2014 - Economic Issues, Central Assistance, Special Status and the Controversy"
+    },
+    {
+     "code": "G2-M2A-U1",
+     "exam": "G2",
+     "label": "Structure of the Indian Economy, Economic Planning and Policy - National Income, Occupational Pattern, Growth vs Development, Planning Strategy, New Economic Reforms 1991, Decentralization of Financial Resources, NITI Aayog"
+    },
+    {
+     "code": "G2-M2B-U3",
+     "exam": "G2",
+     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
+    }
+   ],
+   "topics": [
+    "Amaravati Capital Region"
+   ],
+   "angles": [
+    "Economic growth"
+   ],
+   "score": 70,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "56484475ccb3",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "time": "11:21",
+   "title": "Goa Legislative Assembly ratifies132nd Constitution Amendment Bill, 2026",
+   "summary": "The Goa Legislative Assembly has ratified the Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, linked to delimitation and the implementation of women’s reservation. The resolution was passed by a division of votes, with 30 members supporting it and seven voting against it. Akashvani correspondent reports that the resolution to ratify the Constitution (One […]",
+   "facts": [],
+   "source": "AIR News — Regional",
+   "sourceId": "air-national",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/goa-legislative-assembly-ratifies132nd-constitution-amendment-bill-2026/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Bill",
+    "Resolution",
+    "Members",
+    "Legislative assembly",
+    "Constitution",
+    "Reports"
+   ],
+   "score": 70,
+   "band": "high",
+   "why": {
+    "syllabus": 26,
+    "angles": 20,
+    "ap": 0,
+    "importance": 9,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "fdf6f3b89a15",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "title": "NHAI invites tenders for 30.41-km Narasaraopet–Guntur highway widening",
+   "summary": "The National Highways Authority of India (NHAI) has invited tenders to widen 30.41 km of National Highway 544D, from Narasaraopet to the Amaravati Outer Ring Road near Gu",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "The National Highways Authority of India (NHAI) has invited tenders to widen 30.41 km of National Highway 544D, from Narasaraopet to the Amaravati Outer Ring Road near Gu"
+    }
+   ],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/nhai-invites-tenders-for-30-41-km-narasaraopet-guntur-highway-widening/",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-D4",
+     "exam": "G1",
+     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    },
+    {
+     "code": "G1-C5",
+     "exam": "G1",
+     "label": "Andhra Pradesh Economy after Bifurcation (2014) and the A.P. Reorganisation Act, 2014 - Economic Issues, Central Assistance, Special Status and the Controversy"
+    }
+   ],
+   "topics": [
+    "National Highways and land use",
+    "Amaravati Capital Region"
+   ],
+   "angles": [
+    "Highways"
+   ],
+   "score": 66,
+   "band": "high",
+   "why": {
+    "syllabus": 26,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 15
+   },
+   "digest": true
+  },
+  {
+   "id": "3622e8f10b40",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "time": "08:56",
+   "title": "Religious prayers cannot obstruct public roads: Maharashtra Human Rights Commission",
+   "summary": "Commission recommends that police and civic authorities prevent unauthorised road blockages for religious prayers outside a mosque in Malad; says freedom of religion is subject to the fundamental rights of other citizens",
+   "facts": [
+    {
+     "angle": "Report / committee",
+     "text": "Commission recommends that police and civic authorities prevent unauthorised road blockages for religious prayers outside a mosque in Malad; says freedom of religion is subject to the fundamental rights of other citizens"
+    }
+   ],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/maharashtra/religious-prayers-cannot-obstruct-public-roads-maharashtra-human-rights-commission/article71805669.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G1-B1",
+     "exam": "G1",
+     "label": "Indian Constitution - Evolution, Features, Preamble, Fundamental Rights, Fundamental Duties, DPSP, Amendments, Significant Provisions and Basic Structure"
+    },
+    {
+     "code": "G2-M1B-U6",
+     "exam": "G2",
+     "label": "Nature of the Indian Constitution, Constitutional Development, Salient Features, Preamble, Fundamental Rights, DPSP and their Relationship, Fundamental Duties, Amendment, Basic Structure"
+    },
+    {
+     "code": "G2-M1B-U8",
+     "exam": "G2",
+     "label": "Distribution of Legislative and Executive Powers; Union-State Legislative, Administrative and Financial Relations; Constitutional Bodies; Human Rights Commission; RTI; Lokpal and Lok Ayukta"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Mosque",
+    "Subject",
+    "Fundamental rights",
+    "Human Rights"
+   ],
+   "score": 63,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 4,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "78789ca58630",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "time": "10:56",
+   "title": "Nagaland Assembly refers resolution on 132nd Constitution Amendment Bill to Select Committee for further consultations with Centre",
+   "summary": "The Nagaland Legislative Assembly has referred the government resolution seeking ratification of the Constitution (One Hundred and Thirty-second Amendment) Bill, 2026, to a Select Committee for further consultations with the Centre, particularly on the state’s demand for three Lok Sabha seats instead of the proposed two. Chief Minister Neiphiu Rio, who moved the resolution, […]",
+   "facts": [],
+   "source": "AIR News — Regional",
+   "sourceId": "air-national",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [
+    "Hindustan Times — India"
+   ],
+   "url": "https://newsonair.gov.in/nagaland-assembly-refers-resolution-on-132nd-constitution-amendment-bill-to-select-committee-for-further-consultations-with-centre/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill",
+    "Resolution",
+    "Legislative assembly",
+    "Constitution",
+    "Amendment"
+   ],
+   "score": 62,
+   "band": "high",
+   "why": {
+    "syllabus": 18,
+    "angles": 20,
+    "ap": 0,
+    "importance": 9,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "65924a20790e",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "time": "11:19",
+   "title": "Haryana Vidhan Sabha ratifies 132nd Constitution Amendment Bill, 2026",
+   "summary": "The Haryana Vidhan Sabha endorsed the 132nd Constitution Amendment Bill, 2026 linked to the implementation of 33 per cent reservation for women in legislatures and the related delimitation bills. The resolution was passed after a division in the House. 49 members voted in favour of the resolution and 38 against it.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "The Haryana Vidhan Sabha endorsed the 132nd Constitution Amendment Bill, 2026 linked to the implementation of 33 per cent reservation for women in legislatures and the related delimitation bills."
+    }
+   ],
+   "source": "AIR News — Regional",
+   "sourceId": "air-national",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/haryana-vidhan-sabha-ratifies-132nd-constitution-amendment-bill-2026/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Bill",
+    "Resolution",
+    "Members",
+    "Bills",
+    "Constitution",
+    "Reports"
+   ],
+   "score": 56,
+   "band": "medium",
+   "why": {
+    "syllabus": 20,
+    "angles": 20,
+    "ap": 0,
+    "importance": 11,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "e0a296d9479b",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "time": "08:59",
+   "title": "CAQM holds meeting to assess implementation of pollution control measures & Winter Action Plan",
+   "summary": "The Commission for Air Quality Management (CAQM) in NCR and Adjoining Areas held a meeting with municipal bodies and Urban Local Bodies of Ghaziabad and Hapur to assess the implementation of pollution control measures and the Winter Action Plan. The meeting was held under the chairmanship of Rajesh Verma. The Chairperson called for stronger field-level […]",
+   "facts": [],
+   "source": "AIR News — National",
+   "sourceId": "air-national",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/caqm-holds-meeting-to-assess-implementation-of-pollution-control-measures-winter-action-plan/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-F22",
+     "exam": "G1",
+     "label": "Environmental Science - Issues and Concerns, Legal Aspects and Treaties, Biodiversity, Climate Change, Forest and Wildlife, Pollution, Disaster Management, Biotechnology and Nanotechnology, Genetic Engineering, Health and Environment"
+    },
+    {
+     "code": "G2-M2B-U4",
+     "exam": "G2",
+     "label": "Waste Management and Pollution Control - Solid Waste Classification and Disposal, Types of Environmental Pollution, Pollution Control and Regulation, Transgenics and their Regulation, Eco-Friendly Technologies, Bioremediation"
+    }
+   ],
+   "topics": [
+    "AP Panchayati Raj and local bodies",
+    "Air pollution and urban environmental health"
+   ],
+   "angles": [
+    "Pollution",
+    "Air Quality"
+   ],
+   "score": 54,
+   "band": "medium",
+   "why": {
+    "syllabus": 26,
+    "angles": 10,
+    "ap": 0,
+    "importance": 3,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "4ad325e3ceea",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "time": "07:41",
+   "title": "SC approves updation of pensions of retired government bank officials",
+   "summary": "The Supreme Court on Friday directed institutions providing public employment to shed the mindset that treats retired employees as a “spent force”.",
+   "facts": [
+    {
+     "angle": "Judgment",
+     "text": "The Supreme Court on Friday directed institutions providing public employment to shed the mindset that treats retired employees as a “spent force”."
+    }
+   ],
+   "source": "Hindustan Times — India",
+   "sourceId": "ht-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.hindustantimes.com/india-news/sc-approves-updation-of-pensions-of-retired-government-bank-officials-101797015441306.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [
+    "Supreme Court and judicial review"
+   ],
+   "angles": [
+    "Supreme court",
+    "SC"
+   ],
+   "score": 51,
+   "band": "medium",
+   "why": {
+    "syllabus": 20,
+    "angles": 10,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "166bbbbdef85",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "time": "10:50",
+   "title": "Union Minister Ashwini Vaishnaw to present National Rail Service Awards in Jaipur",
+   "summary": "Union Minister for Railways, Information and Broadcasting, Ashwini Vaishnaw, will present the National Rail Service Awards at a programme to be held in Jaipur this noon. Earlier, speaking to reporters at Jaipur Airport, Mr Vaishnaw, referring to the Women’s Reservation Bill, said that it would provide an opportunity for half of the country’s population to […]",
+   "facts": [],
+   "source": "AIR News — National",
+   "sourceId": "air-national",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/union-minister-ashwini-vaishnaw-to-present-national-rail-service-awards-in-jaipur/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Award",
+    "Bill",
+    "Railways",
+    "Union Minister"
+   ],
+   "score": 48,
+   "band": "medium",
+   "why": {
+    "syllabus": 14,
+    "angles": 20,
+    "ap": 0,
+    "importance": 9,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "520bd58c77c1",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "time": "07:59",
+   "title": "In Bihar, everyone feels the pinch of inflation",
+   "summary": "From doctors running small hospitals to coaching centre owners, from storekeepers to domestic helps, everyone has a ‘price rise’ story to tell in Bihar; inflation has put healthcare beyond the reach of many and family budgets have been spread too thin",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "From doctors running small hospitals to coaching centre owners, from storekeepers to domestic helps, everyone has a ‘price rise’ story to tell in Bihar; inflation has put healthcare beyond the reach of many and family budgets have been spread too thin"
+    }
+   ],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [
+    "The Hindu — Economy",
+    "The Hindu — Business"
+   ],
+   "url": "https://www.thehindu.com/news/national/bihar/in-bihar-everyone-feels-the-pinch-of-inflation/article71804574.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-C4",
+     "exam": "G1",
+     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
+    },
+    {
+     "code": "G2-M2A-U2",
+     "exam": "G2",
+     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Family"
+   ],
+   "score": 47,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 3,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "b98b71b0acb6",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "time": "11:04",
+   "title": "India hands over Five Elite Mithun Bulls to Bhutan to strengthen scientific breeding and livestock development",
+   "summary": "Elite Mithun Bulls to Support Controlled Breeding, Genetic Diversity and Improved Livestock Stock Development across Bhutan Transfer of Mithuns to Bhutan Marks Significant Milestone in Strengthening India-Bhutan Bilateral Cooperation in Animal Husbandry and Livestock Development: Dr. M.",
+   "facts": [
+    {
+     "angle": "Agreement / MoU",
+     "text": "It is to be noted that the export was carried out in accordance with applicable regulatory requirements, including the Export Authorisation of the Directorate General of Foreign Trade, approval and Access and Benefit Sharing Agreement of the National Biodiversity Authority under the Biological Di…"
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Agriculture & Farmers Welfare",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348685&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment",
+    "Economy",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    },
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    },
+    {
+     "code": "G2-M2A-U5",
+     "exam": "G2",
+     "label": "Agriculture and Allied, Industrial and Services Sectors of Andhra Pradesh - Production Trends, Cropping Pattern, Rural Credit, Agricultural Marketing, Schemes, Industry Policy and Incentives, MSMEs, Industrial Corridors, IT and Electronics"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Agriculture"
+   ],
+   "score": 47,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 13,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "bf6be1c11229",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "time": "10:46",
+   "title": "PM Modi hails Dholavira’s recognition as Best Tourism Village 2026 by UN World Tourism Organisation",
+   "summary": "Prime Minister Narendra Modi has expressed happiness over Dholavira in Gujarat being recognised as a Best Tourism Village 2026 by the United Nations World Tourism Organisation. In a social media post , the Prime Minister said that after Dhordo received the prestigious recognition in 2023, Dholavira has brought further recognition to Kutch.",
+   "facts": [],
+   "source": "AIR News — National",
+   "sourceId": "air-national",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/pm-modi-hails-dholaviras-recognition-as-best-tourism-village-2026-by-un-world-tourism-organisation/",
+   "bucket": "international",
+   "scope": "international",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    },
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Post",
+    "UN"
+   ],
+   "score": 46,
+   "band": "medium",
+   "why": {
+    "syllabus": 18,
+    "angles": 10,
+    "ap": 0,
+    "importance": 3,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "bb0eaea6ce10",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "time": "08:30",
+   "title": "Abandoned oil refinery becomes wildlife haven with 3,200 species and rare bees",
+   "summary": "",
+   "facts": [],
+   "source": "Times of India — Science",
+   "sourceId": "toi-science",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/science/wildlife/an-oil-refinery-project-abandoned-after-the-1970s-oil-crisis-has-become-a-uk-wildlife-hotspot-now-home-to-more-than-3200-species-rare-bees-and-rising-nightingale-numbers/articleshow/136484756.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-F22",
+     "exam": "G1",
+     "label": "Environmental Science - Issues and Concerns, Legal Aspects and Treaties, Biodiversity, Climate Change, Forest and Wildlife, Pollution, Disaster Management, Biotechnology and Nanotechnology, Genetic Engineering, Health and Environment"
+    },
+    {
+     "code": "G2-M2B-U3",
+     "exam": "G2",
+     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
+    }
+   ],
+   "topics": [
+    "Wildlife and forest governance"
+   ],
+   "angles": [],
+   "score": 45,
+   "band": "medium",
+   "why": {
+    "syllabus": 30,
+    "angles": 0,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "7eb09614ae61",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "time": "07:00",
+   "title": "South London river revived through 1.4-km project to reconnect wildlife habitats",
+   "summary": "",
+   "facts": [],
+   "source": "Times of India — Science",
+   "sourceId": "toi-science",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/science/nature/a-south-london-river-is-being-brought-back-to-life-after-decades-of-pollution-and-habitat-damage-a-1-4-km-restoration-project-aims-to-reconnect-wildlife-habitats/articleshow/136527471.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment",
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G1-F22",
+     "exam": "G1",
+     "label": "Environmental Science - Issues and Concerns, Legal Aspects and Treaties, Biodiversity, Climate Change, Forest and Wildlife, Pollution, Disaster Management, Biotechnology and Nanotechnology, Genetic Engineering, Health and Environment"
+    },
+    {
+     "code": "G2-M2B-U3",
+     "exam": "G2",
+     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
+    }
+   ],
+   "topics": [
+    "Wildlife and forest governance"
+   ],
+   "angles": [],
+   "score": 45,
+   "band": "medium",
+   "why": {
+    "syllabus": 30,
+    "angles": 0,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "5ffe1f804ff1",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "time": "11:10",
+   "title": "\"Bihar Is Part Of Me, I Am A Bihari\": Governor Syed Ata Hasnain To NDTV",
+   "summary": "NDTV Bihar Samvaad: As ex-officio Chancellor of Bihar's state universities, Lieutenant General Syed Ata Hasnain (retired) said while youth from the state already join the armed forces in large numbers, Bihar needed greater representation in the officer cadre",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "NDTV Bihar Samvaad: As ex-officio Chancellor of Bihar's state universities, Lieutenant General Syed Ata Hasnain (retired) said while youth from the state already join the armed forces in large numbers, Bihar needed greater representation in the officer cadre"
+    }
+   ],
+   "source": "NDTV — India",
+   "sourceId": "ndtv-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.ndtv.com/india-news/ndtv-bihar-samvaad-bihar-is-part-of-me-i-am-a-bihari-governor-syed-ata-hasnain-to-ndtv-12453283#publisher=newsstand",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Governor"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "265978bb407a",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "time": "07:32",
+   "title": "From UPI to solar power: PM Modi showcases India's economic progress in Canada",
+   "summary": "Modi told Toronto’s Indian diaspora that India was advancing in growth, poverty reduction, payments and manufacturing. India recorded 7.9% growth from July to September and aims to join the world’s three largest economies. He cited a World Bank estimate that nearly 500 million people escaped poverty in 10 to 12 years, and highlighted solar energy, non-fossil electricity, UPI and phone manufacturing.",
+   "facts": [
+    {
+     "angle": "Firsts / records",
+     "text": "India recorded 7.9% growth from July to September and aims to join the world’s three largest economies."
+    },
+    {
+     "angle": "Figures",
+     "text": "He cited a World Bank estimate that nearly 500 million people escaped poverty in 10 to 12 years, and highlighted solar energy, non-fossil electricity, UPI and phone manufacturing."
+    }
+   ],
+   "source": "Times of India — Top stories",
+   "sourceId": "toi-top",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/business/india-business/we-dream-we-deliver-pm-modi-highlights-indias-economic-growth-digital-payments-push/articleshow/136670709.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment",
+    "Economy",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-F19",
+     "exam": "G1",
+     "label": "Information and Communication Technology - Nature and Scope, ICT in Daily Life, ICT and Industry, ICT and Governance, Netiquettes, Cyber Security"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    },
+    {
+     "code": "G2-M2B-U2",
+     "exam": "G2",
+     "label": "Energy Management - Installed Capacities and Demand, National Energy Policy, National Policy on Biofuels, Bharat Stage Norms, Non-Renewable and Renewable Energy, New Initiatives in the Renewable Sector"
+    },
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Years"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "fd6800bd6b24",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "time": "11:19",
+   "title": "IMD update: Severe cyclone Kaani crosses Maldives coast; heavy rain, winds to persist",
+   "summary": "The cyclone prompted the government to declare a state of national disaster on Thursday. President Mohamed Muizzu warned of “significant risks” to life and property, according to agency reports",
+   "facts": [],
+   "source": "BusinessLine — Economy",
+   "sourceId": "bl-economy",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindubusinessline.com/economy/agri-business/imd-update-severe-cyclone-kaani-crosses-maldives-coast-heavy-rain-winds-to-persist/article71802835.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-D1",
+     "exam": "G1",
+     "label": "General Geography - Earth in the Solar System, Motions, Time, Seasons, Interior of the Earth, Landforms, Atmosphere, Climate, Oceans, Hydrological Disasters, Marine and Continental Resources"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Reports"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "5487f63fdd15",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "time": "11:27",
+   "title": "Resilience that pays: Why climate-adjusted farm economics must lead agriculture’s next chapter",
+   "summary": "Sustainability is no longer an option; it is a responsibility we are ready to share with every partner in the value chain, for the generations to come",
+   "facts": [],
+   "source": "BusinessLine — Economy",
+   "sourceId": "bl-economy",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindubusinessline.com/economy/agri-business/resilience-that-pays-why-climate-adjusted-farm-economics-must-lead-agricultures-next-chapter/article71805565.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Agriculture"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "5e781a668630",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "time": "09:40",
+   "title": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases",
+   "summary": "The US is reopening a port in Texas to live cattle shipments in the latest move by the Trump administration to ease a domestic beef shortage, even as cases of the parasitic New World screwworm surge.",
+   "facts": [],
+   "source": "Mint — News",
+   "sourceId": "mint-news",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.livemint.com/news/us-news/us-to-open-texas-port-for-mexican-cattle-despite-screwworm-cases-11797048658941.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G1-D4",
+     "exam": "G1",
+     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Administration"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
   {
    "id": "047bd32b26a1",
    "date": "2026-12-12",
@@ -254,6 +1383,179 @@
     "ap": 0,
     "importance": 6,
     "reuse": 5
+   },
+   "digest": true
+  },
+  {
+   "id": "e5644abd2a82",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "time": "08:01",
+   "title": "'Vive l'amitié': PM Modi's french touch at Indian diaspora's address",
+   "summary": "Prime Minister Narendra Modi addressed the Indian diaspora in Toronto during his official Canada visit. He led “Vive l’amitié” and “Merci beaucoup,” highlighting shared values and language links between nations. Modi said India and Canada targeted 70 billion Canadian dollars in bilateral trade by 2030. CEPA negotiations covered energy, minerals, AI and agriculture, with officials expecting expanded markets and jobs.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Modi said India and Canada targeted 70 billion Canadian dollars in bilateral trade by 2030."
+    }
+   ],
+   "source": "Times of India — India",
+   "sourceId": "toi-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [
+    "Times of India — Top stories"
+   ],
+   "url": "https://timesofindia.indiatimes.com/india/vive-lamiti-pm-modis-french-touch-at-indian-diasporas-address/articleshow/136670801.cms",
+   "bucket": "international",
+   "scope": "international",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Polity, Society & IR",
+    "Geography",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    },
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "trade",
+    "Language",
+    "Agriculture"
+   ],
+   "score": 42,
+   "band": "medium",
+   "why": {
+    "syllabus": 18,
+    "angles": 15,
+    "ap": 0,
+    "importance": 4,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "de2e2dee88fe",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "time": "10:36",
+   "title": "Delhi, Sikkim, Tripura, Haryana and Rajasthan Assemblies ratify Constitution Amendment Bill",
+   "summary": "Delhi Chief Minister Rekha Gupta calls Congress and the Samajwadi Party as ‘traitors’ for standing in the way of 33% reservation for women",
+   "facts": [],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/delhi-sikkim-tripura-haryana-and-rajasthan-assemblies-ratify-constitution-amendment-bill/article71805170.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Bill",
+    "Constitution",
+    "Amendment"
+   ],
+   "score": 40,
+   "band": "medium",
+   "why": {
+    "syllabus": 14,
+    "angles": 15,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "16750606e123",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "title": "Assam invites Japanese semiconductor companies to explore investment",
+   "summary": "Assam Chief Minister Himanta Biswa Sarma met representatives of Japanese semiconductor and technology companies in Tokyo on December 10 and invited them to explore cooper",
+   "facts": [],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/assam-invites-japanese-semiconductor-companies-to-explore-investment/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-F19",
+     "exam": "G1",
+     "label": "Information and Communication Technology - Nature and Scope, ICT in Daily Life, ICT and Industry, ICT and Governance, Netiquettes, Cyber Security"
+    },
+    {
+     "code": "G2-M2B-U1",
+     "exam": "G2",
+     "label": "Technology Missions, Policies and Applications - National S&T Policy"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 39,
+   "band": "low",
+   "why": {
+    "syllabus": 24,
+    "angles": 0,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
    },
    "digest": true
   },
@@ -427,6 +1729,54 @@
    "digest": true
   },
   {
+   "id": "7d87b9659f50",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "title": "TTD and IIT Tirupati sign two agreements for youth skills training",
+   "summary": "Tirumala Tirupati Devasthanams (TTD) and the Indian Institute of Technology Tirupati signed two agreements for a skills development programme and an education service ini",
+   "facts": [
+    {
+     "angle": "Agreement / MoU",
+     "text": "Tirumala Tirupati Devasthanams (TTD) and the Indian Institute of Technology Tirupati signed two agreements for a skills development programme and an education service ini"
+    }
+   ],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/ttd-and-iit-tirupati-sign-two-agreements-for-youth-skills-training/",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [],
+   "topics": [
+    "Tirumala Tirupati Devasthanams (TTD)"
+   ],
+   "angles": [
+    "Agreement",
+    "IIT"
+   ],
+   "score": 32,
+   "band": "low",
+   "why": {
+    "syllabus": 2,
+    "angles": 10,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 0
+   },
+   "digest": true
+  },
+  {
    "id": "295bdc39ec48",
    "date": "2026-12-12",
    "pubDate": "2026-12-12",
@@ -484,6 +1834,57 @@
    "digest": true
   },
   {
+   "id": "3545c7194d75",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "title": "Bihar transfers ₹1,228.32 crore in social security pensions",
+   "summary": "Bihar transferred ₹1,228,31,80,800 through direct benefit transfer to the bank accounts of 1,11,66,528 social security pensioners.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Bihar transferred ₹1,228,31,80,800 through direct benefit transfer to the bank accounts of 1,11,66,528 social security pensioners."
+    }
+   ],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/bihar-transfers-%e2%82%b91228-32-crore-in-social-security-pensions/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Social security"
+   ],
+   "score": 24,
+   "band": "low",
+   "why": {
+    "syllabus": 12,
+    "angles": 5,
+    "ap": 0,
+    "importance": 2,
+    "reuse": 5
+   },
+   "digest": true
+  },
+  {
    "id": "c1138e9c6b3d",
    "date": "2026-12-12",
    "pubDate": "2026-12-12",
@@ -530,6 +1931,63 @@
     "ap": 0,
     "importance": 4,
     "reuse": 0
+   },
+   "digest": true
+  },
+  {
+   "id": "a65fe102a47d",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "title": "Manas Swamp Deer Population Rises to 174",
+   "summary": "On 11 December 2026, Assam Forest Minister Jayanta Malla Baruah announced that the eastern swamp deer population in Manas National Park had risen from five in 2006 to 174",
+   "facts": [
+    {
+     "angle": "GI tag / designation",
+     "text": "On 11 December 2026, Assam Forest Minister Jayanta Malla Baruah announced that the eastern swamp deer population in Manas National Park had risen from five in 2006 to 174"
+    }
+   ],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/manas-swamp-deer-population-rises-to-174/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-D2",
+     "exam": "G1",
+     "label": "Physical Geography of the World, India and Andhra Pradesh - Physical Divisions, Earthquakes, Landslides, Drainage, Climate and Monsoon, Vegetation, Parks and Sanctuaries, Soils, Rocks and Minerals"
+    },
+    {
+     "code": "G2-M2B-U3",
+     "exam": "G2",
+     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "National Park"
+   ],
+   "score": 22,
+   "band": "low",
+   "why": {
+    "syllabus": 12,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 5
    },
    "digest": true
   },
@@ -727,6 +2185,56 @@
    "digest": true
   },
   {
+   "id": "8dfa2b303c09",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "title": "KUFOS Transfers Jackfruit-Seed Flour Technology for Chocolate",
+   "summary": "On 11 December 2026, the Kerala University of Fisheries and Ocean Studies (KUFOS) announced a technology that uses flour made from underutilised jackfruit seeds in chocol",
+   "facts": [],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/kufos-transfers-jackfruit-seed-flour-technology-for-chocolate/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    },
+    {
+     "code": "G2-M2A-U5",
+     "exam": "G2",
+     "label": "Agriculture and Allied, Industrial and Services Sectors of Andhra Pradesh - Production Trends, Cropping Pattern, Rural Credit, Agricultural Marketing, Schemes, Industry Policy and Incentives, MSMEs, Industrial Corridors, IT and Electronics"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "University"
+   ],
+   "score": 19,
+   "band": "low",
+   "why": {
+    "syllabus": 12,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 2
+   },
+   "digest": true
+  },
+  {
    "id": "2e4b7fb8084a",
    "date": "2026-12-12",
    "pubDate": "2026-12-12",
@@ -766,6 +2274,53 @@
     "ap": 0,
     "importance": 0,
     "reuse": 5
+   },
+   "digest": true
+  },
+  {
+   "id": "a61732499c89",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "title": "Bihar Cabinet approves more than 50 agenda items",
+   "summary": "The Bihar Cabinet approved more than 50 agenda items at a meeting in Patna on 11 December 2026. It approved about ₹871.44 crore for acquiring around 1,089.56 acres and de",
+   "facts": [
+    {
+     "angle": "Cabinet decision",
+     "text": "The Bihar Cabinet approved more than 50 agenda items at a meeting in Patna on 11 December 2026."
+    },
+    {
+     "angle": "Figures",
+     "text": "It approved about ₹871.44 crore for acquiring around 1,089.56 acres and de"
+    }
+   ],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/bihar-cabinet-approves-more-than-50-agenda-items/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [],
+   "topics": [],
+   "angles": [],
+   "score": 12,
+   "band": "low",
+   "why": {
+    "syllabus": 4,
+    "angles": 0,
+    "ap": 0,
+    "importance": 8,
+    "reuse": 0
    },
    "digest": true
   },
@@ -847,6 +2402,89 @@
    "why": {
     "syllabus": 0,
     "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 0
+   },
+   "digest": true
+  },
+  {
+   "id": "3d2cac93cd0a",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "title": "Army Selects 17 Inno-Yoddha Innovations for Industry Development",
+   "summary": "On December 11, 2026, Army Chief General Dhiraj Seth reviewed 32 shortlisted innovations at the Indian Army’s annual Ideas and Innovations Competition, Inno-Yoddha 2026-2",
+   "facts": [],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/army-selects-17-inno-yoddha-innovations-for-industry-development/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [],
+   "topics": [],
+   "angles": [
+    "Industry"
+   ],
+   "score": 9,
+   "band": "low",
+   "why": {
+    "syllabus": 4,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 0
+   },
+   "digest": true
+  },
+  {
+   "id": "f3feadd8d760",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "title": "Guwahati Airport Terminal 2 Wins 2026 Prix Versailles Prize",
+   "summary": "Terminal 2 of Lokpriya Gopinath Bordoloi International Airport in Guwahati won the World Special Prize for Interior Design at the 2026 Prix Versailles.",
+   "facts": [
+    {
+     "angle": "Award",
+     "text": "Terminal 2 of Lokpriya Gopinath Bordoloi International Airport in Guwahati won the World Special Prize for Interior Design at the 2026 Prix Versailles."
+    }
+   ],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/guwahati-airport-terminal-2-wins-2026-prix-versailles-prize/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment"
+   ],
+   "units": [],
+   "topics": [],
+   "angles": [
+    "Award"
+   ],
+   "score": 9,
+   "band": "low",
+   "why": {
+    "syllabus": 4,
+    "angles": 5,
     "ap": 0,
     "importance": 0,
     "reuse": 0
@@ -1060,6 +2698,50 @@
    "digest": true
   },
   {
+   "id": "2fe99eb51ff2",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "title": "Japan Announces Five-Year Defence Budget of 66.3 Trillion Yen",
+   "summary": "Japanese Prime Minister Sanae Takaichi announced a record five-year defence budget of 66.3 trillion yen (about $410 billion) on 11 December 2026.",
+   "facts": [
+    {
+     "angle": "Firsts / records",
+     "text": "Japanese Prime Minister Sanae Takaichi announced a record five-year defence budget of 66.3 trillion yen (about $410 billion) on 11 December 2026."
+    }
+   ],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/japan-announces-five-year-defence-budget-of-66-3-trillion-yen/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [],
+   "topics": [],
+   "angles": [],
+   "score": 8,
+   "band": "low",
+   "why": {
+    "syllabus": 4,
+    "angles": 0,
+    "ap": 0,
+    "importance": 4,
+    "reuse": 0
+   },
+   "digest": true
+  },
+  {
    "id": "dc6eb9cf240c",
    "date": "2026-12-12",
    "pubDate": "2026-12-12",
@@ -1211,6 +2893,50 @@
    "topics": [],
    "angles": [
     "Union Minister"
+   ],
+   "score": 5,
+   "band": "low",
+   "why": {
+    "syllabus": 0,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 0
+   },
+   "digest": true
+  },
+  {
+   "id": "a9caa45c9e5e",
+   "date": "2026-12-12",
+   "pubDate": "2026-12-12",
+   "title": "IRFC Becomes India’s 15th Maharatna CPSE",
+   "summary": "The Department of Public Enterprises conferred Maharatna status on the Indian Railway Finance Corporation (IRFC) on 10 December 2026.",
+   "facts": [
+    {
+     "angle": "Award",
+     "text": "The Department of Public Enterprises conferred Maharatna status on the Indian Railway Finance Corporation (IRFC) on 10 December 2026."
+    }
+   ],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/irfc-becomes-indias-15th-maharatna-cpse/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Current Affairs",
+   "subjects": [
+    "Current Affairs"
+   ],
+   "units": [],
+   "topics": [],
+   "angles": [
+    "MAHARATNA"
    ],
    "score": 5,
    "band": "low",
