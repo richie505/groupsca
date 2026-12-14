@@ -1,12 +1,12 @@
 {
  "version": 1,
  "date": "2026-12-13",
- "updated": "2026-12-13T22:59:36.720Z",
+ "updated": "2026-12-14T04:07:27.799Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 550,
+   "found": 554,
    "error": null
   },
   {
@@ -24,7 +24,7 @@
   {
    "id": "air",
    "name": "AIR News",
-   "found": 57,
+   "found": 58,
    "error": null
   },
   {
@@ -54,7 +54,7 @@
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 44,
+   "found": 43,
    "error": null
   },
   {
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 3,
+   "found": 8,
    "error": null
   },
   {
@@ -168,7 +168,7 @@
   {
    "id": "hans-ap",
    "name": "The Hans India — Andhra Pradesh",
-   "found": 47,
+   "found": 22,
    "error": null
   },
   {
@@ -180,7 +180,7 @@
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 98,
+   "found": 125,
    "error": null
   },
   {
@@ -1611,6 +1611,89 @@
    }
   },
   {
+   "id": "fa8469428b71",
+   "date": "2026-12-13",
+   "pubDate": "2026-12-13",
+   "time": "06:51",
+   "title": "List of Outcomes: Prime Minister’s visit to Canada",
+   "summary": "13 DEC 2026 6:51AM by PIB Delhi Comprehensive Economic Partnership Agreement (CEPA). Agreement on Customs Mutual Administrative Assistance. Authorised Economic Operator–Mutual Recognition Arrangement (AEO-MRA). Elevating the Nuclear Cooperation Working Group to the NSA-level. Virtual Centre of Excellence on Carbon Management between Petroleum Technology Research Centre and IIT Bombay.",
+   "facts": [
+    {
+     "angle": "Agreement / MoU",
+     "text": "13 DEC 2026 6:51AM by PIB Delhi Comprehensive Economic Partnership Agreement (CEPA)."
+    },
+    {
+     "angle": "Agreement / MoU",
+     "text": "Agreement on Customs Mutual Administrative Assistance."
+    },
+    {
+     "angle": "Agreement / MoU",
+     "text": "Master Services Agreement between Oil India Limited and Petroleum Technology Research Centre."
+    },
+    {
+     "angle": "Agreement / MoU",
+     "text": "Defence, Security and Counter-Terrorism Cooperation Agreement between India and Canada on Protection of Classified Information."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Prime Minister's Office",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348956&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography",
+    "Polity, Society & IR",
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    },
+    {
+     "code": "G1-C2",
+     "exam": "G1",
+     "label": "National Income and its Concepts; India's National Accounts; Demographic Issues; Poverty and Inequalities; Occupational Structure and Unemployment; Employment and Poverty Eradication Schemes; Rural and Urban Development"
+    },
+    {
+     "code": "G1-D3",
+     "exam": "G1",
+     "label": "Social Geography of the World, India and Andhra Pradesh - Distribution, Density, Growth, Sex Ratio, Literacy, Occupational Structure, SC/ST Population, Rural-Urban Components, Racial/Tribal/Religious/Linguistic Groups, Urbanisation, Migration and Metropolitan Regions"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Agreement",
+    "Services",
+    "IIT"
+   ],
+   "score": 51,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 15,
+    "ap": 0,
+    "importance": 7,
+    "reuse": 5
+   }
+  },
+  {
    "id": "5e0dc07cd7ef",
    "date": "2026-12-13",
    "pubDate": "2026-12-13",
@@ -2100,6 +2183,60 @@
    "angles": [
     "Irrigation",
     "Acquisition"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "1c00ef01cdd3",
+   "date": "2026-12-13",
+   "pubDate": "2026-12-13",
+   "time": "23:36",
+   "title": "Why the RBI may raise rates further",
+   "summary": "RBI’s efforts to stabilise the rupee brought a surge of liquidity into the banking system, accelerating money and credit growth and adding to inflationary pressures; with core inflation rising, fuel price adjustments looming and the rupee’s recovery carrying costs, further rate hikes may be needed",
+   "facts": [],
+   "source": "The Hindu — Economy",
+   "sourceId": "hindu-economy",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [
+    "The Hindu — Business"
+   ],
+   "url": "https://www.thehindu.com/business/Economy/why-the-rbi-may-raise-rates-further/article71810713.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C4",
+     "exam": "G1",
+     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
+    },
+    {
+     "code": "G2-M2A-U2",
+     "exam": "G2",
+     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "RBI",
+    "Money"
    ],
    "score": 49,
    "band": "medium",
@@ -2661,6 +2798,55 @@
    }
   },
   {
+   "id": "9b4a56dd06e9",
+   "date": "2026-12-13",
+   "pubDate": "2026-12-13",
+   "time": "22:50",
+   "title": "Article 21 and the expanding scope of fairness",
+   "summary": "",
+   "facts": [],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/article-21-and-the-expanding-scope-of-fairness/article71810719.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B1",
+     "exam": "G1",
+     "label": "Indian Constitution - Evolution, Features, Preamble, Fundamental Rights, Fundamental Duties, DPSP, Amendments, Significant Provisions and Basic Structure"
+    },
+    {
+     "code": "G2-M1B-U6",
+     "exam": "G2",
+     "label": "Nature of the Indian Constitution, Constitutional Development, Salient Features, Preamble, Fundamental Rights, DPSP and their Relationship, Fundamental Duties, Amendment, Basic Structure"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 45,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 0,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
    "id": "3b01c0ddc1de",
    "date": "2026-12-13",
    "pubDate": "2026-12-13",
@@ -3037,6 +3223,57 @@
    "topics": [],
    "angles": [
     "Agriculture"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "225a730a3eed",
+   "date": "2026-12-13",
+   "pubDate": "2026-12-14",
+   "time": "04:50",
+   "title": "Fungal gene helps food crops produce up to 42.4% more grain despite water shortages",
+   "summary": "",
+   "facts": [],
+   "source": "Times of India — Science",
+   "sourceId": "toi-science",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/science/earth/scientists-borrow-a-gene-from-a-fungus-growing-on-rocks-and-introduce-it-into-major-food-crops-wheat-rice-and-maize-produce-up-to-42-4-more-grain-despite-water-shortages/articleshow/136695264.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Food crops"
    ],
    "score": 44,
    "band": "medium",
@@ -3602,6 +3839,52 @@
    }
   },
   {
+   "id": "a0b73730510a",
+   "date": "2026-12-13",
+   "pubDate": "2026-12-14",
+   "time": "04:53",
+   "title": "నిజాయతీ, సత్ప్రవర్తనలే 21వ శతాబ్దపు విలువైన పెట్టుబడులు",
+   "summary": "",
+   "facts": [],
+   "source": "Eenadu — Andhra Pradesh",
+   "sourceId": "eenadu-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/general/1799/126227499",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U5",
+     "exam": "G2",
+     "label": "Agriculture and Allied, Industrial and Services Sectors of Andhra Pradesh - Production Trends, Cropping Pattern, Rural Credit, Agricultural Marketing, Schemes, Industry Policy and Incentives, MSMEs, Industrial Corridors, IT and Electronics"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Investment"
+   ],
+   "score": 42,
+   "band": "medium",
+   "why": {
+    "syllabus": 12,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   },
+   "lang": "te"
+  },
+  {
    "id": "6990baf587c3",
    "date": "2026-12-13",
    "pubDate": "2026-12-13",
@@ -3931,6 +4214,49 @@
    "digest": true
   },
   {
+   "id": "5e409247016f",
+   "date": "2026-12-13",
+   "pubDate": "2026-12-14",
+   "time": "04:30",
+   "title": "Employment scheme irregularities surface in Kurnool",
+   "summary": "According to available information, official records allegedly reflected far higher worker numbers than those actually engaged at certain sites.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/kurnool/employment-scheme-irregularities-surface-in-kurnool-1151366",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C2",
+     "exam": "G1",
+     "label": "National Income and its Concepts; India's National Accounts; Demographic Issues; Poverty and Inequalities; Occupational Structure and Unemployment; Employment and Poverty Eradication Schemes; Rural and Urban Development"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 37,
+   "band": "low",
+   "why": {
+    "syllabus": 12,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   }
+  },
+  {
    "id": "cbef038d2a5f",
    "date": "2026-12-13",
    "pubDate": "2026-12-13",
@@ -4029,212 +4355,6 @@
     "angles": 5,
     "ap": 0,
     "importance": 2,
-    "reuse": 5
-   },
-   "digest": true
-  },
-  {
-   "id": "44160a09fdca",
-   "date": "2026-12-13",
-   "pubDate": "2026-12-13",
-   "title": "Tamil Nadu allocates Rs 3 crore to prepare a plan for digital mineral monitoring platform",
-   "summary": "Tamil Nadu has allocated Rs 3 crore to prepare a detailed project report for a digital mineral administration platform. The funding is for the report and preliminary stud",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "Tamil Nadu has allocated Rs 3 crore to prepare a detailed project report for a digital mineral administration platform."
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/tamil-nadu-allocates-rs-3-crore-to-prepare-a-plan-for-digital-mineral-monitoring-platform/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Geography",
-   "subjects": [
-    "Geography",
-    "Economy"
-   ],
-   "units": [
-    {
-     "code": "G1-D2",
-     "exam": "G1",
-     "label": "Physical Geography of the World, India and Andhra Pradesh - Physical Divisions, Earthquakes, Landslides, Drainage, Climate and Monsoon, Vegetation, Parks and Sanctuaries, Soils, Rocks and Minerals"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Administration"
-   ],
-   "score": 24,
-   "band": "low",
-   "why": {
-    "syllabus": 12,
-    "angles": 5,
-    "ap": 0,
-    "importance": 2,
-    "reuse": 5
-   },
-   "digest": true
-  },
-  {
-   "id": "63e015cf277d",
-   "date": "2026-12-13",
-   "pubDate": "2026-12-13",
-   "title": "IMF Approves $1.2 Billion for Pakistan",
-   "summary": "The International Monetary Fund (IMF) Executive Board approved approximately $1.2 billion in funding for Pakistan on December 11–12, 2026, after completing reviews of the",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "The International Monetary Fund (IMF) Executive Board approved approximately $1.2 billion in funding for Pakistan on December 11–12, 2026, after completing reviews of the"
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/imf-approves-1-2-billion-for-pakistan/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR"
-   ],
-   "units": [
-    {
-     "code": "G1-B6",
-     "exam": "G1",
-     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "IMF"
-   ],
-   "score": 22,
-   "band": "low",
-   "why": {
-    "syllabus": 12,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 5
-   },
-   "digest": true
-  },
-  {
-   "id": "52779185408d",
-   "date": "2026-12-13",
-   "pubDate": "2026-12-13",
-   "title": "IMF Article IV Consultations and Global Economic Surveillance",
-   "summary": "The IMF conducts country-level and global surveillance to assess economic policies, identify vulnerabilities and support stability in the international monetary system.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/imf-article-iv-consultations-and-global-economic-surveillance/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR"
-   ],
-   "units": [
-    {
-     "code": "G1-B6",
-     "exam": "G1",
-     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "IMF"
-   ],
-   "score": 22,
-   "band": "low",
-   "why": {
-    "syllabus": 12,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 5
-   },
-   "digest": true
-  },
-  {
-   "id": "a65fe102a47d",
-   "date": "2026-12-13",
-   "pubDate": "2026-12-13",
-   "title": "Manas Swamp Deer Population Rises to 174",
-   "summary": "On 11 December 2026, Assam Forest Minister Jayanta Malla Baruah announced that the eastern swamp deer population in Manas National Park had risen from five in 2006 to 174",
-   "facts": [
-    {
-     "angle": "GI tag / designation",
-     "text": "On 11 December 2026, Assam Forest Minister Jayanta Malla Baruah announced that the eastern swamp deer population in Manas National Park had risen from five in 2006 to 174"
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/manas-swamp-deer-population-rises-to-174/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Geography",
-   "subjects": [
-    "Geography",
-    "Science, Tech & Environment"
-   ],
-   "units": [
-    {
-     "code": "G1-D2",
-     "exam": "G1",
-     "label": "Physical Geography of the World, India and Andhra Pradesh - Physical Divisions, Earthquakes, Landslides, Drainage, Climate and Monsoon, Vegetation, Parks and Sanctuaries, Soils, Rocks and Minerals"
-    },
-    {
-     "code": "G2-M2B-U3",
-     "exam": "G2",
-     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "National Park"
-   ],
-   "score": 22,
-   "band": "low",
-   "why": {
-    "syllabus": 12,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
     "reuse": 5
    },
    "digest": true
