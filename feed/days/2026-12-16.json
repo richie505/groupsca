@@ -1,12 +1,12 @@
 {
  "version": 1,
  "date": "2026-12-16",
- "updated": "2026-12-16T18:11:07.069Z",
+ "updated": "2026-12-16T21:30:50.902Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 731,
+   "found": 732,
    "error": null
   },
   {
@@ -24,7 +24,7 @@
   {
    "id": "air",
    "name": "AIR News",
-   "found": 51,
+   "found": 61,
    "error": null
   },
   {
@@ -36,14 +36,14 @@
   {
    "id": "ie-india",
    "name": "Indian Express — India",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "ie-explained",
    "name": "Indian Express — Explained",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "toi-india",
@@ -54,7 +54,7 @@
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 47,
+   "found": 46,
    "error": null
   },
   {
@@ -96,8 +96,8 @@
   {
    "id": "ie-economy",
    "name": "Indian Express — Economy",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "mint-news",
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 9,
+   "found": 7,
    "error": null
   },
   {
@@ -174,20 +174,20 @@
   {
    "id": "sakshi",
    "name": "Sakshi",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 10,
+   "error": null
   },
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 146,
+   "found": 106,
    "error": null
   },
   {
    "id": "ie-hyderabad",
    "name": "Indian Express — Hyderabad",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "hindu-telangana",
@@ -512,6 +512,78 @@
     "angles": 5,
     "ap": 20,
     "importance": 4,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "876536e1b3b8",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-17",
+   "time": "02:17",
+   "title": "India-EU FTA to provide preferential access to 99.5% of India’s exports: PM Modi",
+   "summary": "Prime Minister Narendra Modi has said that the free trade agreement between India and the European Union will provide preferential market access to 99.5 per cent of India’s exports to the European Union. In a social media post, PM Modi described the India-EU free trade agreement as the largest-ever FTA in the country’s history and […]",
+   "facts": [
+    {
+     "angle": "Agreement / MoU",
+     "text": "Prime Minister Narendra Modi has said that the free trade agreement between India and the European Union will provide preferential market access to 99.5 per cent of India’s exports to the European Union."
+    },
+    {
+     "angle": "Agreement / MoU",
+     "text": "In a social media post, PM Modi described the India-EU free trade agreement as the largest-ever FTA in the country’s history and […]"
+    }
+   ],
+   "source": "AIR News — Business",
+   "sourceId": "air-business",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/india-eu-fta-to-provide-preferential-access-to-99-5-of-indias-exports-pm-modi/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    },
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [
+    "India-EU relations and the FTA"
+   ],
+   "angles": [
+    "trade",
+    "Agreement",
+    "Export",
+    "Post",
+    "Exports"
+   ],
+   "score": 74,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 20,
+    "ap": 0,
+    "importance": 9,
     "reuse": 15
    }
   },
@@ -2937,6 +3009,70 @@
    }
   },
   {
+   "id": "b1542b460875",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-17",
+   "time": "02:19",
+   "title": "PM Modi, Roberta Metsola welcome India-EU FTA as historic milestone",
+   "summary": "Prime Minister Narendra Modi met President of the European Parliament Roberta Metsola in Brussels. During the meeting, the two leaders welcomed the signing of the India-European Union Free Trade Agreement as a historic milestone. Prime Minister Modi underlined that the Parliaments of India and the European Union represent close to two billion citizens across two […]",
+   "facts": [
+    {
+     "angle": "Agreement / MoU",
+     "text": "During the meeting, the two leaders welcomed the signing of the India-European Union Free Trade Agreement as a historic milestone."
+    }
+   ],
+   "source": "AIR News — International",
+   "sourceId": "air-international",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/pm-modi-roberta-metsola-welcome-india-eu-fta-as-historic-milestone/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    }
+   ],
+   "topics": [
+    "India-EU relations and the FTA"
+   ],
+   "angles": [
+    "trade",
+    "Agreement"
+   ],
+   "score": 58,
+   "band": "medium",
+   "why": {
+    "syllabus": 26,
+    "angles": 10,
+    "ap": 0,
+    "importance": 7,
+    "reuse": 15
+   }
+  },
+  {
    "id": "8abbce659689",
    "date": "2026-12-16",
    "pubDate": "2026-12-16",
@@ -3006,6 +3142,58 @@
     "angles": 20,
     "ap": 0,
     "importance": 6,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "11e767cc1175",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-16",
+   "time": "23:50",
+   "title": "Andhra Pradesh govt. explores ways to increase Floor Space Index in Amaravati",
+   "summary": "",
+   "facts": [],
+   "source": "The Hindu — Andhra Pradesh",
+   "sourceId": "hindu-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [
+    "The Hindu — National",
+    "The Hindu — Vijayawada"
+   ],
+   "url": "https://www.thehindu.com/news/cities/Vijayawada/andhra-pradesh-govt-explores-ways-to-increase-floor-space-index-in-amaravati/article71823594.ece",
+   "bucket": "ap",
+   "scope": "dynamic",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-C5",
+     "exam": "G1",
+     "label": "Andhra Pradesh Economy after Bifurcation (2014) and the A.P. Reorganisation Act, 2014 - Economic Issues, Central Assistance, Special Status and the Controversy"
+    }
+   ],
+   "topics": [
+    "Amaravati Capital Region"
+   ],
+   "angles": [
+    "Index"
+   ],
+   "score": 57,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 20,
+    "importance": 3,
     "reuse": 5
    }
   },
@@ -4043,6 +4231,78 @@
    }
   },
   {
+   "id": "afd5cb9d178e",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-16",
+   "time": "23:39",
+   "title": "Prime Minister meets with the President of the European Parliament",
+   "summary": "16 DEC 2026 11:39PM by PIB Delhi Prime Minister Shri Narendra Modi met today the President of the European Parliament, H.E. Ms. Roberta Metsola, in Brussels during his official visit to Belgium. The two leaders recalled the historic State Visit to India of President of the European Council, H.E. Ant&oacute;nio Costa and President of the European Commission, H.E.",
+   "facts": [
+    {
+     "angle": "Summit / exercise",
+     "text": "Ursula von der Leyen as Guests of Honour for the Republic Day, and the 16th India-EU Summit held in January 2026."
+    },
+    {
+     "angle": "Agreement / MoU",
+     "text": "The leaders welcomed the signing of the India-European Union Free Trade Agreement as a historic milestone. ​Prime Minister underlined that the Parliaments of India and the European Union represent close to two billion citizens across two of the world’s largest and most diverse democratic societies."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Prime Minister's Office",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350726&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G1-B1",
+     "exam": "G1",
+     "label": "Indian Constitution - Evolution, Features, Preamble, Fundamental Rights, Fundamental Duties, DPSP, Amendments, Significant Provisions and Basic Structure"
+    }
+   ],
+   "topics": [
+    "India-EU relations and the FTA"
+   ],
+   "angles": [
+    "Summit"
+   ],
+   "score": 53,
+   "band": "medium",
+   "why": {
+    "syllabus": 26,
+    "angles": 5,
+    "ap": 0,
+    "importance": 7,
+    "reuse": 15
+   }
+  },
+  {
    "id": "0f6b18e942de",
    "date": "2026-12-16",
    "pubDate": "2026-12-16",
@@ -4229,6 +4489,71 @@
     "ap": 0,
     "importance": 3,
     "reuse": 15
+   }
+  },
+  {
+   "id": "a80ebb1cdeca",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-17",
+   "time": "02:23",
+   "title": "Industry bodies welcome landmark India-EU free trade agreement",
+   "summary": "Industry bodies have welcomed the landmark Free Trade Agreement signed between India and the European Union. FICCI Secretary General Anant Swarup described the agreement as a historic milestone in India’s trade relations. Speaking to the media, Mr Swarup said the agreement would open up immense opportunities for Indian exporters and industries, particularly micro, small and […]",
+   "facts": [
+    {
+     "angle": "Agreement / MoU",
+     "text": "Industry bodies have welcomed the landmark Free Trade Agreement signed between India and the European Union."
+    },
+    {
+     "angle": "Agreement / MoU",
+     "text": "FICCI Secretary General Anant Swarup described the agreement as a historic milestone in India’s trade relations."
+    },
+    {
+     "angle": "Agreement / MoU",
+     "text": "Speaking to the media, Mr Swarup said the agreement would open up immense opportunities for Indian exporters and industries, particularly micro, small and […]"
+    }
+   ],
+   "source": "AIR News — Business",
+   "sourceId": "air-business",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/industry-bodies-welcome-landmark-india-eu-free-trade-agreement/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    }
+   ],
+   "topics": [
+    "India-EU relations and the FTA"
+   ],
+   "angles": [
+    "trade",
+    "Agreement",
+    "Industries",
+    "Industry"
+   ],
+   "score": 52,
+   "band": "medium",
+   "why": {
+    "syllabus": 20,
+    "angles": 20,
+    "ap": 0,
+    "importance": 7,
+    "reuse": 5
    }
   },
   {
@@ -4599,269 +4924,6 @@
     "importance": 7,
     "reuse": 15
    }
-  },
-  {
-   "id": "f03089515fa4",
-   "date": "2026-12-16",
-   "pubDate": "2026-12-16",
-   "time": "20:01",
-   "title": "Sashakt Udyam, Samriddh Bharat: Celebrating Indias Historic Achievement of Lifting 50 Crore Citizens Out of Poverty",
-   "summary": "Addressing the gathering Union Minister Shri Jitan Ram Manjhi said that bringing nearly 50 crore citizens out of poverty reflects the collective efforts of the Government, States, institutions, industry and citizens and emphasised the role of Ministry of MSME in employment generation and creation of sustainable livelihoods.",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "Addressing the gathering Union Minister Shri Jitan Ram Manjhi said that bringing nearly 50 crore citizens out of poverty reflects the collective efforts of the Government, States, institutions, industry and citizens and emphasised the role of Ministry of MSME in employment generation and creation…"
-    },
-    {
-     "angle": "Figures",
-     "text": "Highlighting the significance of bringing 50 crore citizens out of poverty in a country with a population of more than 140 crore, the Union Minister underscored the Prime Minister's unwavering commitment for a strong, inclusive Viksit Bharat @2047."
-    },
-    {
-     "angle": "Figures",
-     "text": "The Minister said that under PM Vishwakarma Yojana 2.0 the Government aims to reach a target of 1 crore beneficiaries."
-    },
-    {
-     "angle": "Figures",
-     "text": "He emphasised that MSMEs contribute to inclusive growth through employment self-employment, particularly in rural, semi-urban and smaller towns, and underscored women’s participation, noting that nearly 38 per cent of registered MSMEs are women-owned."
-    }
-   ],
-   "source": "PIB",
-   "sourceId": "pib",
-   "official": true,
-   "ministry": "Ministry of Micro,Small & Medium Enterprises",
-   "alsoIn": [],
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350556&reg=3&lang=1",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy",
-    "Science, Tech & Environment",
-    "Polity, Society & IR",
-    "Geography"
-   ],
-   "units": [
-    {
-     "code": "G2-M2A-U3",
-     "exam": "G2",
-     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
-    },
-    {
-     "code": "G1-C3",
-     "exam": "G1",
-     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
-    },
-    {
-     "code": "G1-B6",
-     "exam": "G1",
-     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
-    },
-    {
-     "code": "G1-C1",
-     "exam": "G1",
-     "label": "Basic Characteristics of the Indian Economy; Planning since Independence; NITI Aayog; Growth and Distributive Justice; HDI; Environmental Degradation; Sustainable Development"
-    }
-   ],
-   "topics": [
-    "India-EU relations and the FTA"
-   ],
-   "angles": [
-    "Union Minister"
-   ],
-   "score": 51,
-   "band": "medium",
-   "why": {
-    "syllabus": 26,
-    "angles": 5,
-    "ap": 0,
-    "importance": 15,
-    "reuse": 5
-   }
-  },
-  {
-   "id": "68713e3d6c1d",
-   "date": "2026-12-16",
-   "pubDate": "2026-12-16",
-   "time": "09:29",
-   "title": "Gaganyaan: ISRO conducts new test to validate design of main parachute",
-   "summary": "The space agency said that the test conducted in Sheopur, Madhya Pradesh, was the first time that a two-stage reefing configuration was introduced in a parachute system in India",
-   "facts": [
-    {
-     "angle": "Firsts / records",
-     "text": "The space agency said that the test conducted in Sheopur, Madhya Pradesh, was the first time that a two-stage reefing configuration was introduced in a parachute system in India"
-    }
-   ],
-   "source": "The Hindu — National",
-   "sourceId": "hindu-national",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [
-    "The Hindu — Science & Technology"
-   ],
-   "url": "https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Science, Tech & Environment",
-   "subjects": [
-    "Science, Tech & Environment"
-   ],
-   "units": [
-    {
-     "code": "G1-F20",
-     "exam": "G1",
-     "label": "Technology in Space and Defence - Indian Space Programme, ISRO, Satellite Programmes, IRNSS, IRS, Defence and Academic Satellites, DRDO"
-    },
-    {
-     "code": "G2-M2B-U1",
-     "exam": "G2",
-     "label": "Technology Missions, Policies and Applications - National S&T Policy"
-    }
-   ],
-   "topics": [
-    "ISRO and the space programme"
-   ],
-   "angles": [
-    "ISRO"
-   ],
-   "score": 50,
-   "band": "medium",
-   "why": {
-    "syllabus": 30,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "12f00ee4a961",
-   "date": "2026-12-16",
-   "pubDate": "2026-12-16",
-   "time": "14:53",
-   "title": "ISRO tests new Gaganyaan parachute system in MP for safe astronaut return from space",
-   "summary": "ISRO has tested two-stage reefing parachutes in Sheopur as part of efforts to strengthen Gaganyaan crew-module safety during return. An Indian Air Force aircraft released a 5.25-tonne instrumented platform from 2.5 kilometres. After drogue stabilisation and two reefing stages, the main parachutes opened at 1 kilometre, slowing the platform for a safe landing.",
-   "facts": [
-    {
-     "angle": "Space / defence",
-     "text": "ISRO has tested two-stage reefing parachutes in Sheopur as part of efforts to strengthen Gaganyaan crew-module safety during return."
-    },
-    {
-     "angle": "Space / defence",
-     "text": "ISRO said the design should cut structural loads and boost system reliability."
-    }
-   ],
-   "source": "Times of India — Top stories",
-   "sourceId": "toi-top",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://timesofindia.indiatimes.com/city/nagpur/how-will-indias-astronauts-return-safely-from-space-isro-tests-a-new-two-stage-parachute-system-in-mp-to-reduce-landing-forces-and-ensure-a-safer-touchdown-of-the-gaganyaan-crew-module/articleshow/136784536.cms",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Science, Tech & Environment",
-   "subjects": [
-    "Science, Tech & Environment"
-   ],
-   "units": [
-    {
-     "code": "G1-F20",
-     "exam": "G1",
-     "label": "Technology in Space and Defence - Indian Space Programme, ISRO, Satellite Programmes, IRNSS, IRS, Defence and Academic Satellites, DRDO"
-    },
-    {
-     "code": "G2-M2B-U1",
-     "exam": "G2",
-     "label": "Technology Missions, Policies and Applications - National S&T Policy"
-    }
-   ],
-   "topics": [
-    "ISRO and the space programme"
-   ],
-   "angles": [
-    "ISRO"
-   ],
-   "score": 50,
-   "band": "medium",
-   "why": {
-    "syllabus": 30,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "f119afa41d2d",
-   "date": "2026-12-16",
-   "pubDate": "2026-12-16",
-   "title": "ISRO Tests Two-Stage Main Parachute for Gaganyaan",
-   "summary": "On 15 December 2026, a new two-stage-reefing main-parachute design for Gaganyaan’s Crew Module was tested at Sheopur, Madhya Pradesh.",
-   "facts": [
-    {
-     "angle": "Space / defence",
-     "text": "On 15 December 2026, a new two-stage-reefing main-parachute design for Gaganyaan’s Crew Module was tested at Sheopur, Madhya Pradesh."
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/isro-tests-two-stage-main-parachute-for-gaganyaan/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Science, Tech & Environment",
-   "subjects": [
-    "Science, Tech & Environment"
-   ],
-   "units": [
-    {
-     "code": "G1-F20",
-     "exam": "G1",
-     "label": "Technology in Space and Defence - Indian Space Programme, ISRO, Satellite Programmes, IRNSS, IRS, Defence and Academic Satellites, DRDO"
-    },
-    {
-     "code": "G2-M2B-U1",
-     "exam": "G2",
-     "label": "Technology Missions, Policies and Applications - National S&T Policy"
-    }
-   ],
-   "topics": [
-    "ISRO and the space programme"
-   ],
-   "angles": [
-    "ISRO"
-   ],
-   "score": 50,
-   "band": "medium",
-   "why": {
-    "syllabus": 30,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 15
-   },
-   "digest": true
   },
   {
    "id": "e2e2e67bee24",
