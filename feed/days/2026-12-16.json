@@ -1,7 +1,7 @@
 {
  "version": 1,
  "date": "2026-12-16",
- "updated": "2026-12-16T21:30:50.902Z",
+ "updated": "2026-12-16T23:40:14.093Z",
  "sources": [
   {
    "id": "pib",
@@ -24,7 +24,7 @@
   {
    "id": "air",
    "name": "AIR News",
-   "found": 61,
+   "found": 58,
    "error": null
   },
   {
@@ -36,14 +36,14 @@
   {
    "id": "ie-india",
    "name": "Indian Express — India",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "ie-explained",
    "name": "Indian Express — Explained",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "toi-india",
@@ -54,7 +54,7 @@
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 46,
+   "found": 44,
    "error": null
   },
   {
@@ -96,8 +96,8 @@
   {
    "id": "ie-economy",
    "name": "Indian Express — Economy",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "mint-news",
@@ -174,20 +174,20 @@
   {
    "id": "sakshi",
    "name": "Sakshi",
-   "found": 10,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 106,
+   "found": 139,
    "error": null
   },
   {
    "id": "ie-hyderabad",
    "name": "Indian Express — Hyderabad",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "hindu-telangana",
@@ -2155,6 +2155,148 @@
     "angles": 20,
     "ap": 0,
     "importance": 7,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "628dad9da8fc",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-17",
+   "time": "03:50",
+   "title": "Iowa restores 277-acre wildlife area damaged by coal mining for nearly $4m",
+   "summary": "Iowa’s 277-acre Pella Wildlife Area has reopened after years of restoration transformed former coal-mining land. Decades-old damage had left poor soils, unstable slopes and degraded ponds. Crews removed invasive plants, improved soil conditions, reduced erosion and began restoring wetlands. About 165 acres are slated for native prairie, while cover crops protect the ground before winter seeding.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "About 165 acres are slated for native prairie, while cover crops protect the ground before winter seeding."
+    }
+   ],
+   "source": "Times of India — Top stories",
+   "sourceId": "toi-top",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/science/nature/coal-mining-left-a-stretch-of-land-in-iowa-with-dangerous-slopes-and-poor-quality-ponds-a-nearly-4-million-reclamation-project-has-reshaped-the-terrain-restored-wetlands-and-reopened-the-277-acre-wildlife-area/articleshow/136788527.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment",
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G2-M2B-U3",
+     "exam": "G2",
+     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
+    },
+    {
+     "code": "G1-D2",
+     "exam": "G1",
+     "label": "Physical Geography of the World, India and Andhra Pradesh - Physical Divisions, Earthquakes, Landslides, Drainage, Climate and Monsoon, Vegetation, Parks and Sanctuaries, Soils, Rocks and Minerals"
+    },
+    {
+     "code": "G1-F22",
+     "exam": "G1",
+     "label": "Environmental Science - Issues and Concerns, Legal Aspects and Treaties, Biodiversity, Climate Change, Forest and Wildlife, Pollution, Disaster Management, Biotechnology and Nanotechnology, Genetic Engineering, Health and Environment"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [
+    "Wildlife and forest governance"
+   ],
+   "angles": [
+    "Years",
+    "Soils",
+    "Wetlands"
+   ],
+   "score": 60,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 15,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "628dad9da8fc",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-17",
+   "time": "03:50",
+   "title": "Pella Wildlife Area Reopening: Iowa reopens 277-acre site; restored wetlands boost habitat",
+   "summary": "Iowa’s 277-acre Pella Wildlife Area has reopened after years of restoration transformed former coal-mining land. Decades-old damage had left poor soils, unstable slopes and degraded ponds. Crews removed invasive plants, improved soil conditions, reduced erosion and began restoring wetlands. About 165 acres are slated for native prairie, while cover crops protect the ground before winter seeding.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "About 165 acres are slated for native prairie, while cover crops protect the ground before winter seeding."
+    }
+   ],
+   "source": "Times of India — Science",
+   "sourceId": "toi-science",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/science/nature/coal-mining-left-a-stretch-of-land-in-iowa-with-dangerous-slopes-and-poor-quality-ponds-a-nearly-4-million-reclamation-project-has-reshaped-the-terrain-restored-wetlands-and-reopened-the-277-acre-wildlife-area/articleshow/136788527.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment",
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G2-M2B-U3",
+     "exam": "G2",
+     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
+    },
+    {
+     "code": "G1-D2",
+     "exam": "G1",
+     "label": "Physical Geography of the World, India and Andhra Pradesh - Physical Divisions, Earthquakes, Landslides, Drainage, Climate and Monsoon, Vegetation, Parks and Sanctuaries, Soils, Rocks and Minerals"
+    },
+    {
+     "code": "G1-F22",
+     "exam": "G1",
+     "label": "Environmental Science - Issues and Concerns, Legal Aspects and Treaties, Biodiversity, Climate Change, Forest and Wildlife, Pollution, Disaster Management, Biotechnology and Nanotechnology, Genetic Engineering, Health and Environment"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [
+    "Wildlife and forest governance"
+   ],
+   "angles": [
+    "Years",
+    "Soils",
+    "Wetlands"
+   ],
+   "score": 60,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 15,
+    "ap": 0,
+    "importance": 0,
     "reuse": 15
    }
   },
@@ -4231,6 +4373,58 @@
    }
   },
   {
+   "id": "a5eb9a2945c0",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-17",
+   "time": "02:46",
+   "title": "3 deals in 4 days: Tariff cuts on 99.5% EU imports under FTA",
+   "summary": "",
+   "facts": [],
+   "source": "Times of India — India",
+   "sourceId": "toi-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/india/3-deals-in-4-days-tariff-cuts-on-99-5-eu-imports-under-fta/articleshow/136802496.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Import",
+    "Imports"
+   ],
+   "score": 53,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 4,
+    "reuse": 15
+   }
+  },
+  {
    "id": "afd5cb9d178e",
    "date": "2026-12-16",
    "pubDate": "2026-12-16",
@@ -4492,6 +4686,68 @@
    }
   },
   {
+   "id": "ff2392001d8e",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-17",
+   "time": "04:46",
+   "title": "India-EU FTA sets roadmap to double bilateral trade in five years: Piyush Goyal",
+   "summary": "Union Commerce and Industry Minister Piyush Goyal has said that the India-EU Free Trade Agreement will set a roadmap for doubling bilateral trade over the next five years. Addressing a press conference in Brussels, Belgium, the Union Minister said the agreement is comprehensive and lays out a roadmap for the shared prosperity of India and […]",
+   "facts": [
+    {
+     "angle": "Agreement / MoU",
+     "text": "Union Commerce and Industry Minister Piyush Goyal has said that the India-EU Free Trade Agreement will set a roadmap for doubling bilateral trade over the next five years."
+    },
+    {
+     "angle": "Agreement / MoU",
+     "text": "Addressing a press conference in Brussels, Belgium, the Union Minister said the agreement is comprehensive and lays out a roadmap for the shared prosperity of India and […]"
+    }
+   ],
+   "source": "AIR News — Business",
+   "sourceId": "air-business",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/india-eu-fta-sets-roadmap-to-double-bilateral-trade-in-five-years-piyush-goyal/",
+   "bucket": "international",
+   "scope": "international",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    }
+   ],
+   "topics": [
+    "India-EU relations and the FTA"
+   ],
+   "angles": [
+    "trade",
+    "Agreement",
+    "Years",
+    "Union Minister",
+    "Industry"
+   ],
+   "score": 52,
+   "band": "medium",
+   "why": {
+    "syllabus": 20,
+    "angles": 20,
+    "ap": 0,
+    "importance": 7,
+    "reuse": 5
+   }
+  },
+  {
    "id": "a80ebb1cdeca",
    "date": "2026-12-16",
    "pubDate": "2026-12-17",
@@ -4682,250 +4938,6 @@
    }
   },
   {
-   "id": "0278ac087776",
-   "date": "2026-12-16",
-   "pubDate": "2026-12-16",
-   "time": "20:26",
-   "title": "Union Jal Shakti Minister Shri C R Patil Chairs 40th Annual General Meeting of NWDA Society and 26th Meeting of Special Committee for Interlinking of Rivers (SCILR) in New Delhi",
-   "summary": "16 DEC 2026 8:26PM by PIB Delhi The 40 th Annual General Meeting of NWDA Society and 26 th Meeting of Special Committee for Interlinking of Rivers (SCILR) was held under the chairmanship of Shri C R Patil, Union Minister for Jal Shakti, on 16 th December, 2026 at New Delhi. Vijay Kumar Choudhary, Minister, Jal Shakti, Uttar Pradesh, Sh. Swatantra Dev Singh, Minister, WRD, Rajasthan, Sh.",
-   "facts": [],
-   "source": "PIB",
-   "sourceId": "pib",
-   "official": true,
-   "ministry": "Ministry of Jal Shakti",
-   "alsoIn": [],
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350574&reg=3&lang=1",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Geography",
-   "subjects": [
-    "Geography",
-    "Economy"
-   ],
-   "units": [
-    {
-     "code": "G2-S2",
-     "exam": "G2",
-     "label": "Screening S2. Geography"
-    },
-    {
-     "code": "G1-D2",
-     "exam": "G1",
-     "label": "Physical Geography of the World, India and Andhra Pradesh - Physical Divisions, Earthquakes, Landslides, Drainage, Climate and Monsoon, Vegetation, Parks and Sanctuaries, Soils, Rocks and Minerals"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Union Minister",
-    "Rivers"
-   ],
-   "score": 52,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 10,
-    "ap": 0,
-    "importance": 3,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "3398314efd7a",
-   "date": "2026-12-16",
-   "pubDate": "2026-12-16",
-   "time": "11:08",
-   "title": "HC orders family pension for 1st wife despite husband's second marriage",
-   "summary": "Tripura High Court ruled nomination could not override the wife's pension entitlement after his death. The woman married the employee in 1986, and marriage remained valid despite separation and maintenance disputes. His nominee acknowledged the petitioner as his first wife but claimed he later married her. The court deemed that marriage invalid because his marriage had not been dissolved through divorce.",
-   "facts": [
-    {
-     "angle": "Judgment",
-     "text": "Tripura High Court ruled nomination could not override the wife's pension entitlement after his death."
-    },
-    {
-     "angle": "Firsts / records",
-     "text": "His nominee acknowledged the petitioner as his first wife but claimed he later married her."
-    }
-   ],
-   "source": "Times of India — Top stories",
-   "sourceId": "toi-top",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://timesofindia.indiatimes.com/city/guwahati/a-tripura-woman-married-govt-employee-in-1986-lived-separately-for-years-after-marital-disputes-and-sought-maintenance-hc-orders-family-pension-despite-his-second-wifes-nomination-grants-9-interest-after-ruling-his-second-marriage-invalid/articleshow/136778443.cms",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR"
-   ],
-   "units": [
-    {
-     "code": "G2-S3",
-     "exam": "G2",
-     "label": "Screening S3. Indian Society"
-    },
-    {
-     "code": "G2-M1B-U7",
-     "exam": "G2",
-     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
-    }
-   ],
-   "topics": [
-    "High Courts and judicial infrastructure"
-   ],
-   "angles": [
-    "High Court",
-    "Family"
-   ],
-   "score": 51,
-   "band": "medium",
-   "why": {
-    "syllabus": 20,
-    "angles": 10,
-    "ap": 0,
-    "importance": 6,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "4a0fb82d14a9",
-   "date": "2026-12-16",
-   "pubDate": "2026-12-16",
-   "time": "14:21",
-   "title": "India wins 2026 UN Small Island Developing States Partnerships Award for climate and disaster insurance project",
-   "summary": "India has received the 2026 Small Island Developing States Partnerships Award from the United Nations for a climate and disaster insurance project in Fiji, supported through the India-UN Development Partnership Fund. UN General Assembly President Kalilur Rahman presented the award to India’s Permanent Representative to the UN, P.",
-   "facts": [
-    {
-     "angle": "Award",
-     "text": "India has received the 2026 Small Island Developing States Partnerships Award from the United Nations for a climate and disaster insurance project in Fiji, supported through the India-UN Development Partnership Fund."
-    },
-    {
-     "angle": "Award",
-     "text": "UN General Assembly President Kalilur Rahman presented the award to India’s Permanent Representative to the UN, P."
-    }
-   ],
-   "source": "AIR News — International",
-   "sourceId": "air-international",
-   "official": true,
-   "ministry": "",
-   "alsoIn": [
-    "GKToday"
-   ],
-   "url": "https://newsonair.gov.in/india-wins-2026-un-small-island-developing-states-partnerships-award-for-climate-and-disaster-insurance-project/",
-   "bucket": "international",
-   "scope": "international",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy",
-    "Polity, Society & IR",
-    "Science, Tech & Environment"
-   ],
-   "units": [
-    {
-     "code": "G2-M2A-U2",
-     "exam": "G2",
-     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
-    },
-    {
-     "code": "G1-B6",
-     "exam": "G1",
-     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Award",
-    "States",
-    "UN"
-   ],
-   "score": 51,
-   "band": "medium",
-   "why": {
-    "syllabus": 18,
-    "angles": 15,
-    "ap": 0,
-    "importance": 3,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "8591380f04c6",
-   "date": "2026-12-16",
-   "pubDate": "2026-12-16",
-   "time": "08:18",
-   "title": "PM Modi put forward several proposals at G20 Summit, including initiatives on clean energy and start-ups: MEA",
-   "summary": "Prime Minister Narendra Modi put forward several concrete proposals and recommendations at the G20 Summit in Miami. Briefing the media after the conclusion of the Summit this morning, Foreign Secretary Vikram Misri highlighted G20 DEEP, G20 FAIR, G20 FAST, the G20 Clean Cooking Partnership, the G20 Startup Innovation Fund and the G20 Critical Minerals Circularity […]",
-   "facts": [
-    {
-     "angle": "Summit / exercise",
-     "text": "Prime Minister Narendra Modi put forward several concrete proposals and recommendations at the G20 Summit in Miami."
-    },
-    {
-     "angle": "Summit / exercise",
-     "text": "Briefing the media after the conclusion of the Summit this morning, Foreign Secretary Vikram Misri highlighted G20 DEEP, G20 FAIR, G20 FAST, the G20 Clean Cooking Partnership, the G20 Startup Innovation Fund and the G20 Critical Minerals Circularity […]"
-    }
-   ],
-   "source": "AIR News — International",
-   "sourceId": "air-international",
-   "official": true,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://newsonair.gov.in/pm-modi-put-forward-several-proposals-at-g20-summit-including-initiatives-on-clean-energy-and-start-ups-mea/",
-   "bucket": "international",
-   "scope": "international",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR",
-    "Economy",
-    "Geography"
-   ],
-   "units": [
-    {
-     "code": "G1-B6",
-     "exam": "G1",
-     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
-    },
-    {
-     "code": "G1-C3",
-     "exam": "G1",
-     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Summit"
-   ],
-   "score": 51,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 5,
-    "ap": 0,
-    "importance": 7,
-    "reuse": 15
-   }
-  },
-  {
    "id": "e2e2e67bee24",
    "date": "2026-12-16",
    "pubDate": "2026-12-16",
@@ -5021,6 +5033,52 @@
     "importance": 0,
     "reuse": 5
    }
+  },
+  {
+   "id": "fb1344519503",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-17",
+   "time": "05:03",
+   "title": "స్థానిక సంస్థలకు స్వచ్ఛత రేటింగ్‌.. అవార్డులు: చంద్రబాబు",
+   "summary": "",
+   "facts": [],
+   "source": "Eenadu — Andhra Pradesh",
+   "sourceId": "eenadu-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/general/1799/126229386",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U10",
+     "exam": "G2",
+     "label": "Centralization vs Decentralization; Community Development Programme; Balwant Rai Mehta and Ashok Mehta Committees; 73rd and 74th Constitutional Amendment Acts and their Implementation"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Awards"
+   ],
+   "score": 42,
+   "band": "medium",
+   "why": {
+    "syllabus": 12,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   },
+   "lang": "te"
   },
   {
    "id": "ee93638c98f2",
