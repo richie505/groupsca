@@ -1,12 +1,12 @@
 {
  "version": 1,
  "date": "2026-12-15",
- "updated": "2026-12-16T06:20:09.942Z",
+ "updated": "2026-12-16T08:18:17.075Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 668,
+   "found": 672,
    "error": null
   },
   {
@@ -24,7 +24,7 @@
   {
    "id": "air",
    "name": "AIR News",
-   "found": 49,
+   "found": 50,
    "error": null
   },
   {
@@ -54,7 +54,7 @@
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 46,
+   "found": 43,
    "error": null
   },
   {
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 9,
+   "found": 10,
    "error": null
   },
   {
@@ -168,7 +168,7 @@
   {
    "id": "hans-ap",
    "name": "The Hans India — Andhra Pradesh",
-   "found": 32,
+   "found": 46,
    "error": null
   },
   {
@@ -180,7 +180,7 @@
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 136,
+   "found": 138,
    "error": null
   },
   {
@@ -204,8 +204,8 @@
   {
    "id": "affairscloud",
    "name": "AffairsCloud",
-   "found": 0,
-   "error": "timed out"
+   "found": 14,
+   "error": null
   }
  ],
  "items": [
@@ -2913,6 +2913,64 @@
     "ap": 0,
     "importance": 3,
     "reuse": 15
+   }
+  },
+  {
+   "id": "de5cbfef3824",
+   "date": "2026-12-15",
+   "pubDate": "2026-12-16",
+   "time": "05:00",
+   "title": "Major push for long-pending water projects in Chittoor region",
+   "summary": "The state cabinet, at its recent meeting, approved allocations for a number of important reservoir and lift irrigation works in the district.",
+   "facts": [
+    {
+     "angle": "Cabinet decision",
+     "text": "The state cabinet, at its recent meeting, approved allocations for a number of important reservoir and lift irrigation works in the district."
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/tirupathi/major-push-for-long-pending-water-projects-in-chittoor-region-1152208",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Irrigation",
+    "Allocation",
+    "Reservoir"
+   ],
+   "score": 58,
+   "band": "medium",
+   "why": {
+    "syllabus": 12,
+    "angles": 15,
+    "ap": 20,
+    "importance": 6,
+    "reuse": 5
    }
   },
   {

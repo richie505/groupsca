@@ -1,12 +1,12 @@
 {
  "version": 1,
  "date": "2026-12-16",
- "updated": "2026-12-16T06:20:09.942Z",
+ "updated": "2026-12-16T08:18:17.075Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 668,
+   "found": 672,
    "error": null
   },
   {
@@ -24,7 +24,7 @@
   {
    "id": "air",
    "name": "AIR News",
-   "found": 49,
+   "found": 50,
    "error": null
   },
   {
@@ -54,7 +54,7 @@
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 46,
+   "found": 43,
    "error": null
   },
   {
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 9,
+   "found": 10,
    "error": null
   },
   {
@@ -168,7 +168,7 @@
   {
    "id": "hans-ap",
    "name": "The Hans India — Andhra Pradesh",
-   "found": 32,
+   "found": 46,
    "error": null
   },
   {
@@ -180,7 +180,7 @@
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 136,
+   "found": 138,
    "error": null
   },
   {
@@ -204,8 +204,8 @@
   {
    "id": "affairscloud",
    "name": "AffairsCloud",
-   "found": 0,
-   "error": "timed out"
+   "found": 14,
+   "error": null
   }
  ],
  "items": [
@@ -273,6 +273,61 @@
     "angles": 15,
     "ap": 20,
     "importance": 4,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "0f60c61e465e",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-16",
+   "time": "12:26",
+   "title": "Nearly 6,000 complaints of human rights violations went unheard in Andhra Pradesh for two years: IJR",
+   "summary": "Only two of the nine sanctioned posts in the investigation wing of the Andhra Pradesh State Human Rights Commission are filled, a 78% vacancy",
+   "facts": [],
+   "source": "The Hindu — Andhra Pradesh",
+   "sourceId": "hindu-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [
+    "The Hindu — National"
+   ],
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/nearly-6000-complaints-of-human-rights-violations-went-unheard-in-andhra-pradesh-for-two-years-ijr/article71821021.ece",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-M1B-U8",
+     "exam": "G2",
+     "label": "Distribution of Legislative and Executive Powers; Union-State Legislative, Administrative and Financial Relations; Constitutional Bodies; Human Rights Commission; RTI; Lokpal and Lok Ayukta"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Years",
+    "Post",
+    "Human Rights"
+   ],
+   "score": 68,
+   "band": "high",
+   "why": {
+    "syllabus": 18,
+    "angles": 15,
+    "ap": 20,
+    "importance": 0,
     "reuse": 15
    }
   },
@@ -632,6 +687,142 @@
    }
   },
   {
+   "id": "581a21bb090c",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-16",
+   "time": "12:01",
+   "title": "India-US interim trade agreement to open new market opportunities for Indian exporters, farmers and MSMEs",
+   "summary": "The conclusion of negotiations on India-US Interim Bilateral Trade Agreement, announced during Prime Minister Narendra Modi’s visit to the United States, is expected to open up new market opportunities for Indian exporters, farmers, fishermen and small businesses. The pact aims to boost exports, create employment opportunities and strengthen bilateral economic ties.",
+   "facts": [
+    {
+     "angle": "Agreement / MoU",
+     "text": "The conclusion of negotiations on India-US Interim Bilateral Trade Agreement, announced during Prime Minister Narendra Modi’s visit to the United States, is expected to open up new market opportunities for Indian exporters, farmers, fishermen and small businesses."
+    },
+    {
+     "angle": "Agreement / MoU",
+     "text": "The pact aims to boost exports, create employment opportunities and strengthen bilateral economic ties."
+    }
+   ],
+   "source": "AIR News — International",
+   "sourceId": "air-international",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/india-us-interim-trade-agreement-to-open-new-market-opportunities-for-indian-exporters-farmers-and-msmes/",
+   "bucket": "international",
+   "scope": "international",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Polity, Society & IR",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    },
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "trade",
+    "Agreement",
+    "Export",
+    "Pact",
+    "Exports",
+    "States"
+   ],
+   "score": 60,
+   "band": "high",
+   "why": {
+    "syllabus": 18,
+    "angles": 20,
+    "ap": 0,
+    "importance": 7,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "423ba6a7f55d",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-16",
+   "time": "13:10",
+   "title": "Puducherry CM moves resolution thanking Centre for 33% women’s reservation in legislatures",
+   "summary": "Rangasamy today moved a government resolution in the Legislative Assembly, thanking the Centre for enacting laws to provide 33 per cent reservation for women and increase the strength of the Lok Sabha and State Legislative Assemblies. The resolution welcomed the three legislations passed by Parliament earlier this month – the […]",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Rangasamy today moved a government resolution in the Legislative Assembly, thanking the Centre for enacting laws to provide 33 per cent reservation for women and increase the strength of the Lok Sabha and State Legislative Assemblies."
+    }
+   ],
+   "source": "AIR News — Regional",
+   "sourceId": "air-national",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/puducherry-cm-moves-resolution-thanking-centre-for-33-womens-reservation-in-legislatures/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Resolution",
+    "Legislative assembly"
+   ],
+   "score": 60,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 10,
+    "ap": 0,
+    "importance": 5,
+    "reuse": 15
+   }
+  },
+  {
    "id": "1072a097d00a",
    "date": "2026-12-16",
    "pubDate": "2026-12-16",
@@ -681,6 +872,74 @@
     "angles": 15,
     "ap": 0,
     "importance": 4,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "a2b124b75720",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-16",
+   "time": "12:15",
+   "title": "Election Commission announces elections to 12 Uttar Pradesh Legislative Council seats",
+   "summary": "The Election Commission today announced elections to 12 seats of the Uttar Pradesh State Legislative Council. Notification for the polls will be issued on Monday, and voting will take place on 7th January. 12 Members, including Chairperson Kunwar Manvendra Singh, Ministers Arvind Kumar Sharma and Swatantra Dev […]",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "12 Members, including Chairperson Kunwar Manvendra Singh, Ministers Arvind Kumar Sharma and Swatantra Dev […]"
+    }
+   ],
+   "source": "AIR News — Regional",
+   "sourceId": "air-national",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/election-commission-announces-elections-to-12-uttar-pradesh-legislative-council-seats/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M1B-U8",
+     "exam": "G2",
+     "label": "Distribution of Legislative and Executive Powers; Union-State Legislative, Administrative and Financial Relations; Constitutional Bodies; Human Rights Commission; RTI; Lokpal and Lok Ayukta"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Members",
+    "Election Commission",
+    "Legislative council"
+   ],
+   "score": 57,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 15,
+    "ap": 0,
+    "importance": 3,
     "reuse": 15
    }
   },
@@ -1041,6 +1300,258 @@
    "digest": true
   },
   {
+   "id": "8de2c1e71ded",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-16",
+   "time": "11:14",
+   "title": "T.N.’s State Public Health Laboratory to take up external quality assurance services for government labs",
+   "summary": "The SPHL has obtained accreditation from the National Accreditation Board for Testing and Calibration Laboratories",
+   "facts": [],
+   "source": "The Hindu — Science & Technology",
+   "sourceId": "hindu-scitech",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/cities/chennai/tns-state-public-health-laboratory-to-take-up-external-quality-assurance-services-for-government-labs/article71819179.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-F22",
+     "exam": "G1",
+     "label": "Environmental Science - Issues and Concerns, Legal Aspects and Treaties, Biodiversity, Climate Change, Forest and Wildlife, Pollution, Disaster Management, Biotechnology and Nanotechnology, Genetic Engineering, Health and Environment"
+    },
+    {
+     "code": "G2-M2B-U5",
+     "exam": "G2",
+     "label": "Environment and Health - Global Warming, Climate Change, Acid Rain, Ozone Depletion, Ocean Acidification; International Initiatives and India's Role; Sustainable Development; Disease Burden, Epidemics and Pandemics; Healthcare Delivery and Public Health Initiatives"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Services",
+    "Laboratory",
+    "Health"
+   ],
+   "score": 54,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 15,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "454df1405fdb",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-16",
+   "time": "11:56",
+   "title": "Voting For 12 UP Legislative Council Seats To Be Held On January 7",
+   "summary": "The seats are elected by members of the Uttar Pradesh Legislative Assembly, and the terms of the 12 sitting members are due to expire on January 30, 2027.",
+   "facts": [],
+   "source": "NDTV — India",
+   "sourceId": "ndtv-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.ndtv.com/india-news/voting-for-12-up-legislative-council-seats-to-be-held-on-january-7-12470854#publisher=newsstand",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Members",
+    "Legislative council",
+    "Legislative assembly"
+   ],
+   "score": 54,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 15,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "89dd9d229367",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-16",
+   "time": "13:39",
+   "title": "Year End review of Animal Husbandry and Dairy Department for the year 2026",
+   "summary": "Growth in the sector The Indian livestock sector has rapidly emerged as a vital pillar of the national economy. Between 2022–23 and 2024–25, the Gross Value Added (GVA) of the livestock sector surged by nearly 17.20% (at 2022–23 base prices). In 2024–25, the sector accounted for 24.84% of the total agriculture and allied sector GVA and 4.80% of India’s overall GVA (at current prices).",
+   "facts": [
+    {
+     "angle": "Index / rank",
+     "text": "India is ranked first in milk production contributing 25% of global milk production."
+    },
+    {
+     "angle": "Figures",
+     "text": "Milk production is growing at Compound Annual Growth Rate (CAGR) of 5.14% over the past 12 years from 146.31 million tonnes during 2014-15 to 253.81 million tonnes during 2025-26."
+    },
+    {
+     "angle": "Index / rank",
+     "text": "According to Food and Agriculture Organization Corporate Statistical Database (FAOSTAT) production data (2024), India ranks 2 nd in Egg Production and 4 th in meat production in the world."
+    },
+    {
+     "angle": "Figures",
+     "text": "Egg production in the country has increased from 78.48 billion in 2014-15 to 156.88 billion Nos. in 2025-26."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Fisheries, Animal Husbandry & Dairying",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350248&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "History & Culture",
+    "Polity, Society & IR",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    },
+    {
+     "code": "G2-M2A-U5",
+     "exam": "G2",
+     "label": "Agriculture and Allied, Industrial and Services Sectors of Andhra Pradesh - Production Trends, Cropping Pattern, Rural Credit, Agricultural Marketing, Schemes, Industry Policy and Incentives, MSMEs, Industrial Corridors, IT and Electronics"
+    },
+    {
+     "code": "G2-M2A-U1",
+     "exam": "G2",
+     "label": "Structure of the Indian Economy, Economic Planning and Policy - National Income, Occupational Pattern, Growth vs Development, Planning Strategy, New Economic Reforms 1991, Decentralization of Financial Resources, NITI Aayog"
+    },
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Services",
+    "Health"
+   ],
+   "score": 54,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 5,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "3398314efd7a",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-16",
+   "time": "11:08",
+   "title": "HC orders family pension for 1st wife despite husband's second marriage",
+   "summary": "Tripura High Court ruled nomination could not override the wife's pension entitlement after his death. The woman married the employee in 1986, and marriage remained valid despite separation and maintenance disputes. His nominee acknowledged the petitioner as his first wife but claimed he later married her. The court deemed that marriage invalid because his marriage had not been dissolved through divorce.",
+   "facts": [
+    {
+     "angle": "Judgment",
+     "text": "Tripura High Court ruled nomination could not override the wife's pension entitlement after his death."
+    },
+    {
+     "angle": "Firsts / records",
+     "text": "His nominee acknowledged the petitioner as his first wife but claimed he later married her."
+    }
+   ],
+   "source": "Times of India — Top stories",
+   "sourceId": "toi-top",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/city/guwahati/a-tripura-woman-married-govt-employee-in-1986-lived-separately-for-years-after-marital-disputes-and-sought-maintenance-hc-orders-family-pension-despite-his-second-wifes-nomination-grants-9-interest-after-ruling-his-second-marriage-invalid/articleshow/136778443.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [
+    "High Courts and judicial infrastructure"
+   ],
+   "angles": [
+    "High Court",
+    "Family"
+   ],
+   "score": 51,
+   "band": "medium",
+   "why": {
+    "syllabus": 20,
+    "angles": 10,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
    "id": "8591380f04c6",
    "date": "2026-12-16",
    "pubDate": "2026-12-16",
@@ -1163,6 +1674,64 @@
    }
   },
   {
+   "id": "f119afa41d2d",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-16",
+   "title": "ISRO Tests Two-Stage Main Parachute for Gaganyaan",
+   "summary": "On 15 December 2026, a new two-stage-reefing main-parachute design for Gaganyaan’s Crew Module was tested at Sheopur, Madhya Pradesh.",
+   "facts": [
+    {
+     "angle": "Space / defence",
+     "text": "On 15 December 2026, a new two-stage-reefing main-parachute design for Gaganyaan’s Crew Module was tested at Sheopur, Madhya Pradesh."
+    }
+   ],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/isro-tests-two-stage-main-parachute-for-gaganyaan/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-F20",
+     "exam": "G1",
+     "label": "Technology in Space and Defence - Indian Space Programme, ISRO, Satellite Programmes, IRNSS, IRS, Defence and Academic Satellites, DRDO"
+    },
+    {
+     "code": "G2-M2B-U1",
+     "exam": "G2",
+     "label": "Technology Missions, Policies and Applications - National S&T Policy"
+    }
+   ],
+   "topics": [
+    "ISRO and the space programme"
+   ],
+   "angles": [
+    "ISRO"
+   ],
+   "score": 50,
+   "band": "medium",
+   "why": {
+    "syllabus": 30,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   },
+   "digest": true
+  },
+  {
    "id": "7cb9ff212fd3",
    "date": "2026-12-16",
    "pubDate": "2026-12-16",
@@ -1213,6 +1782,59 @@
     "reuse": 15
    },
    "digest": true
+  },
+  {
+   "id": "d6de42173dee",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-16",
+   "time": "18:35",
+   "title": "A new fish species adds to a northeastern river’s biodiversity records",
+   "summary": "During a routine field survey in 2015, Lalramliana and his team came across a rather plain looking silver fish in Mizoram’s Kawlchaw village. Collected from the Kaladan river flowing through the state’s Lawngtlai district, the fish had dark borders around its scales, a white underside and a distinctive dark spot extending across the scales near […]",
+   "facts": [],
+   "source": "Mongabay India",
+   "sourceId": "mongabay-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://india.mongabay.com/2026/12/a-new-fish-species-adds-to-a-northeastern-rivers-biodiversity-records/",
+   "bucket": "dynamic",
+   "scope": "dynamic",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment",
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G1-F22",
+     "exam": "G1",
+     "label": "Environmental Science - Issues and Concerns, Legal Aspects and Treaties, Biodiversity, Climate Change, Forest and Wildlife, Pollution, Disaster Management, Biotechnology and Nanotechnology, Genetic Engineering, Health and Environment"
+    },
+    {
+     "code": "G2-M2B-U3",
+     "exam": "G2",
+     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Borders",
+    "Biodiversity"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
   },
   {
    "id": "e2e2e67bee24",
@@ -1440,6 +2062,59 @@
     "ap": 0,
     "importance": 12,
     "reuse": 5
+   }
+  },
+  {
+   "id": "a2833b0da37f",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-16",
+   "time": "13:23",
+   "title": "Two national highways among 71 blocked roads as snowfall, rain lash Himachal; Lahaul-Spiti worst hit",
+   "summary": "Fresh snowfall and rain have blocked 71 roads, including two national highways, and disrupted 98 transformers across Himachal Pradesh, officials said.",
+   "facts": [],
+   "source": "Hindustan Times — India",
+   "sourceId": "ht-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.hindustantimes.com/india-news/two-national-highways-among-71-blocked-roads-as-snowfall-rain-lash-himachal-lahaul-spiti-worst-hit-101797400278612.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G1-D4",
+     "exam": "G1",
+     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [
+    "National Highways and land use"
+   ],
+   "angles": [
+    "Highways"
+   ],
+   "score": 48,
+   "band": "medium",
+   "why": {
+    "syllabus": 28,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
    }
   },
   {
@@ -1687,6 +2362,61 @@
    "why": {
     "syllabus": 20,
     "angles": 15,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "707713aeb8f1",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-16",
+   "time": "13:13",
+   "title": "Supreme Court ruling: Hotels must obtain separate music copyright licence for cable TV in rooms, pay royalties",
+   "summary": "The Supreme Court has upheld a Calcutta High Court order requiring hotels to obtain copyright licences for music played through cable TV in guest rooms. The ruling means hotels may have to pay separate royalties even when their cable operators hold broadcasting licences.",
+   "facts": [
+    {
+     "angle": "Judgment",
+     "text": "The Supreme Court has upheld a Calcutta High Court order requiring hotels to obtain copyright licences for music played through cable TV in guest rooms."
+    }
+   ],
+   "source": "Mint — News",
+   "sourceId": "mint-news",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.livemint.com/news/india/supreme-court-ruling-hotels-must-obtain-separate-music-copyright-licence-for-cable-tv-in-rooms-pay-royalties-11797406130828.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [
+    "Supreme Court and judicial review",
+    "High Courts and judicial infrastructure"
+   ],
+   "angles": [
+    "Supreme court",
+    "High Court"
+   ],
+   "score": 45,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
     "ap": 0,
     "importance": 6,
     "reuse": 5
@@ -2011,6 +2741,113 @@
    "digest": true
   },
   {
+   "id": "c1a4cdf471e4",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-16",
+   "title": "UIDAI Orders Post-Quantum Security Upgrade for Aadhaar Links",
+   "summary": "On 9 December 2026, the Unique Identification Authority of India (UIDAI) directed Authentication Service Agencies (ASAs) to upgrade the security of links used for Aadhaar",
+   "facts": [],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/uidai-orders-post-quantum-security-upgrade-for-aadhaar-links/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-F19",
+     "exam": "G1",
+     "label": "Information and Communication Technology - Nature and Scope, ICT in Daily Life, ICT and Industry, ICT and Governance, Netiquettes, Cyber Security"
+    },
+    {
+     "code": "G2-M2B-U1",
+     "exam": "G2",
+     "label": "Technology Missions, Policies and Applications - National S&T Policy"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Post"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   },
+   "digest": true
+  },
+  {
+   "id": "a9ac759bb8cd",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-16",
+   "time": "12:04",
+   "title": "US President Donald Trump addresses AI, trade and Russia-Ukraine conflict after G20 Summit in Miami",
+   "summary": "The G20 Leaders’ Summit in Miami, United States, concluded with US President Donald Trump addressing a range of global issues at a press conference this morning. These included Artificial Intelligence, trade relations and the ongoing Russia-Ukraine conflict. On Artificial Intelligence, Mr Trump said the US was open to discussing basic safety guidelines with individual […]",
+   "facts": [
+    {
+     "angle": "Summit / exercise",
+     "text": "The G20 Leaders’ Summit in Miami, United States, concluded with US President Donald Trump addressing a range of global issues at a press conference this morning."
+    }
+   ],
+   "source": "AIR News — International",
+   "sourceId": "air-international",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/us-president-donald-trump-addresses-ai-trade-and-russia-ukraine-conflict-after-g20-summit-in-miami/",
+   "bucket": "international",
+   "scope": "international",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "trade",
+    "Conflict",
+    "States",
+    "Artificial Intelligence",
+    "Summit"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 12,
+    "angles": 20,
+    "ap": 0,
+    "importance": 7,
+    "reuse": 5
+   }
+  },
+  {
    "id": "17c4d0d0105a",
    "date": "2026-12-16",
    "pubDate": "2026-12-16",
@@ -2181,6 +3018,183 @@
    }
   },
   {
+   "id": "3e16db927039",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-16",
+   "time": "13:30",
+   "title": "Climate’s impact on seasonal migration in Maharashtra",
+   "summary": "As the climate crisis intensifies, seasonal migration may become more pronounced, making it increasingly urgent for both traditional destinations and emerging ones, including cities and industrial zones, to recognise migrant workers’ climate vulnerabilities",
+   "facts": [],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [
+    "The Hindu — Science & Technology",
+    "The Hindu — Energy & Environment"
+   ],
+   "url": "https://www.thehindu.com/opinion/op-ed/climates-impact-on-seasonal-migration-in-maharashtra/article71819676.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography",
+    "Polity, Society & IR",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-D3",
+     "exam": "G1",
+     "label": "Social Geography of the World, India and Andhra Pradesh - Distribution, Density, Growth, Sex Ratio, Literacy, Occupational Structure, SC/ST Population, Rural-Urban Components, Racial/Tribal/Religious/Linguistic Groups, Urbanisation, Migration and Metropolitan Regions"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 42,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 0,
+    "ap": 0,
+    "importance": 3,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "b8826e2bdd55",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-16",
+   "time": "12:57",
+   "title": "Jal Shakti Ministry invites citizens to share feedback on rainwater harvesting and water conservation structures",
+   "summary": "The Ministry of Jal Shakti has opened the Citizen Feedback facility on the Jal Sanchay Jan Bhagidari: Catch the Rain (JSJB:CTR) 2026 Portal with effect from 1st of this month. The initiative provides citizens across the country an opportunity to share their feedback on rainwater harvesting, artificial groundwater recharge, water conservation and storage structures reported […]",
+   "facts": [],
+   "source": "AIR News — National",
+   "sourceId": "air-national",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/jal-shakti-ministry-invites-citizens-to-share-feedback-on-rainwater-harvesting-and-water-conservation-structures/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography",
+    "Science, Tech & Environment",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-D2",
+     "exam": "G1",
+     "label": "Physical Geography of the World, India and Andhra Pradesh - Physical Divisions, Earthquakes, Landslides, Drainage, Climate and Monsoon, Vegetation, Parks and Sanctuaries, Soils, Rocks and Minerals"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    },
+    {
+     "code": "G2-M2B-U3",
+     "exam": "G2",
+     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 42,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 0,
+    "ap": 0,
+    "importance": 3,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "9aad3cb36d83",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-16",
+   "time": "13:32",
+   "title": "BMWs, chocolates, wines & more: What could get cheaper in India after EU trade deal",
+   "summary": "India and the European Union are set to sign an agreement lowering tariffs on imports of cars, wine, spirits, beer, chocolate, medicines, machinery and medical equipment. Indian exports worth nearly $33 billion will gain duty-free access, while selected farm sectors remain protected.",
+   "facts": [
+    {
+     "angle": "Agreement / MoU",
+     "text": "India and the European Union are set to sign an agreement lowering tariffs on imports of cars, wine, spirits, beer, chocolate, medicines, machinery and medical equipment."
+    },
+    {
+     "angle": "Figures",
+     "text": "Indian exports worth nearly $33 billion will gain duty-free access, while selected farm sectors remain protected."
+    }
+   ],
+   "source": "Times of India — Top stories",
+   "sourceId": "toi-top",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/business/india-business/bmws-chocolates-wines-more-what-could-get-cheaper-in-india-after-india-eu-trade-deal/articleshow/136782382.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Polity, Society & IR",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "trade",
+    "Agreement",
+    "Import",
+    "Export",
+    "Exports",
+    "Imports"
+   ],
+   "score": 41,
+   "band": "medium",
+   "why": {
+    "syllabus": 12,
+    "angles": 20,
+    "ap": 0,
+    "importance": 4,
+    "reuse": 5
+   }
+  },
+  {
    "id": "d1ba1aa17c75",
    "date": "2026-12-16",
    "pubDate": "2026-12-16",
@@ -2235,6 +3249,110 @@
     "importance": 4,
     "reuse": 5
    }
+  },
+  {
+   "id": "76b7b121e817",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-16",
+   "time": "11:39",
+   "title": "Uttar Pradesh moves Supreme Court against HC order withdrawing Noida DM's NSA detention powers",
+   "summary": "It is the second time in just over three months of the UP government approaching the Supreme Court against a judgment indicting the same district magistrate.",
+   "facts": [
+    {
+     "angle": "Judgment",
+     "text": "It is the second time in just over three months of the UP government approaching the Supreme Court against a judgment indicting the same district magistrate."
+    }
+   ],
+   "source": "Hindustan Times — India",
+   "sourceId": "ht-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.hindustantimes.com/india-news/up-government-moves-sc-against-hc-order-stripping-noida-dm-of-nsa-detention-powers-medha-roopam-101797401059120.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [
+    "Supreme Court and judicial review"
+   ],
+   "angles": [
+    "Supreme court"
+   ],
+   "score": 40,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "fc79a7cb15e1",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-16",
+   "title": "West Bengal Assembly passes bill proposing changes to electricity duty",
+   "summary": "The West Bengal Assembly passed a bill to amend the Bengal Electricity Duty Act, 1935, on December 15, 2026. The bill proposes raising electricity duty from 20 paise to 6",
+   "facts": [],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/west-bengal-assembly-passes-bill-proposing-changes-to-electricity-duty/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M2B-U2",
+     "exam": "G2",
+     "label": "Energy Management - Installed Capacities and Demand, National Energy Policy, National Policy on Biofuels, Bharat Stage Norms, Non-Renewable and Renewable Energy, New Initiatives in the Renewable Sector"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill"
+   ],
+   "score": 39,
+   "band": "low",
+   "why": {
+    "syllabus": 18,
+    "angles": 5,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 10
+   },
+   "digest": true
   },
   {
    "id": "8a20196d58d2",
@@ -2443,6 +3561,53 @@
    "ministry": "",
    "alsoIn": [],
    "url": "https://www.gktoday.in/who-prequalifies-seven-semaglutide-products-for-diabetes/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Health",
+    "WHO"
+   ],
+   "score": 18,
+   "band": "low",
+   "why": {
+    "syllabus": 6,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 2
+   },
+   "digest": true
+  },
+  {
+   "id": "9ed8567a3bee",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-16",
+   "title": "WHO-IRCH Holds 17th Annual Meeting on Herbal Medicines in Jaipur",
+   "summary": "The World Health Organization&rsquo;s International Regulatory Cooperation for Herbal Medicines (WHO-IRCH) held its 17th annual meeting and an international workshop in J",
+   "facts": [],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/who-irch-holds-17th-annual-meeting-on-herbal-medicines-in-jaipur/",
    "bucket": "national",
    "scope": "national",
    "ap": false,
@@ -2766,807 +3931,6 @@
     "ap": 0,
     "importance": 0,
     "reuse": 2
-   },
-   "digest": true
-  },
-  {
-   "id": "6b44f286c556",
-   "date": "2026-12-16",
-   "pubDate": "2026-12-16",
-   "title": "KSOU receives in-principle approval for PMKVY skill training project worth over ₹40 crore",
-   "summary": "The Ministry of Skill Development and Entrepreneurship has given in-principle approval to Karnataka State Open University (KSOU) to train 18,780 candidates in the first p",
-   "facts": [
-    {
-     "angle": "Firsts / records",
-     "text": "The Ministry of Skill Development and Entrepreneurship has given in-principle approval to Karnataka State Open University (KSOU) to train 18,780 candidates in the first p"
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/ksou-receives-in-principle-approval-for-pmkvy-skill-training-project-worth-over-%e2%82%b940-crore/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy"
-   ],
-   "units": [
-    {
-     "code": "G1-C2",
-     "exam": "G1",
-     "label": "National Income and its Concepts; India's National Accounts; Demographic Issues; Poverty and Inequalities; Occupational Structure and Unemployment; Employment and Poverty Eradication Schemes; Rural and Urban Development"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "University"
-   ],
-   "score": 15,
-   "band": "low",
-   "why": {
-    "syllabus": 6,
-    "angles": 5,
-    "ap": 0,
-    "importance": 2,
-    "reuse": 2
-   },
-   "digest": true
-  },
-  {
-   "id": "3442a6e59f7a",
-   "date": "2026-12-16",
-   "pubDate": "2026-12-16",
-   "time": "07:00",
-   "title": "Current Affairs 16 December 2026",
-   "summary": "We are here for you to provide the important Recent and Latest Current Affairs December 16 2026, which have unique updates of Latest Current Affairs 2026 events from all newspapers such as The Hindu, The Economic Times, PIB, Times of India, PTI, Indian Express, Business Standard and all Government official websites.",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "We are here for you to provide the important Recent and Latest Current Affairs December 16 2026, which have unique updates of Latest Current Affairs 2026 events from all newspapers such as The Hindu, The Economic Times, PIB, Times of India, PTI, Indian Express, Business Standard and all Governmen…"
-    },
-    {
-     "angle": "Firsts / records",
-     "text": "Our Current Affairs December 2026 events will […] The post Current Affairs 16 December 2026 appeared first on AffairsCloud.com ."
-    }
-   ],
-   "source": "AffairsCloud",
-   "sourceId": "affairscloud",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://affairscloud.com/current-affairs-16-december-2026/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Newspaper",
-    "Post"
-   ],
-   "score": 14,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 10,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "11997f0bc3f0",
-   "date": "2026-12-16",
-   "pubDate": "2026-12-16",
-   "title": "Important Indigenous Peoples of South America",
-   "summary": "South America is home to hundreds of Indigenous peoples whose communities span environments from the Amazon basin to the Andes. Their locations, languages and cultural pr",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/important-indigenous-peoples-of-south-america/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Language",
-    "Indigenous"
-   ],
-   "score": 14,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 10,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "bfd272267cad",
-   "date": "2026-12-16",
-   "pubDate": "2026-12-16",
-   "title": "ADB and AU Small Finance Bank sign $200-million financing deal",
-   "summary": "The Asian Development Bank (ADB) and AU Small Finance Bank signed a financing agreement of up to $200 million for agricultural solar projects and loans to micro, small, a",
-   "facts": [
-    {
-     "angle": "Agreement / MoU",
-     "text": "The Asian Development Bank (ADB) and AU Small Finance Bank signed a financing agreement of up to $200 million for agricultural solar projects and loans to micro, small, a"
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/adb-and-au-small-finance-bank-sign-200-million-financing-deal/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Agreement"
-   ],
-   "score": 13,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 5,
-    "ap": 0,
-    "importance": 4,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "a355f76a73ad",
-   "date": "2026-12-16",
-   "pubDate": "2026-12-16",
-   "title": "Karnataka Konkani Sahitya Academy announces its 2026 awards",
-   "summary": "The Karnataka Konkani Sahitya Academy has announced three 2026 honour awards. Hilrod Joseph Goveas of Mangaluru was selected in the literature category, Bernard J.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/karnataka-konkani-sahitya-academy-announces-its-2026-awards/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Award",
-    "Literature"
-   ],
-   "score": 10,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 10,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "cd92e10deba6",
-   "date": "2026-12-16",
-   "pubDate": "2026-12-16",
-   "title": "Sai Sudharsan Sets List A Captaincy Record with 231",
-   "summary": "Sai Sudharsan scored 231 runs from 153 balls for Tamil Nadu against Bihar at Sanosara Cricket Ground A in Rajkot on 14 December 2026.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/sai-sudharsan-sets-list-a-captaincy-record-with-231/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Cricket",
-    "Trophy"
-   ],
-   "score": 10,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 10,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "41df873e255f",
-   "date": "2026-12-16",
-   "pubDate": "2026-12-16",
-   "title": "IAF’s Three HTT-40 Trainers Scheduled for Formal Induction",
-   "summary": "The Indian Air Force (IAF) is reported to be scheduled to formally induct three indigenous HTT-40 basic trainer aircraft on 22 December 2026 at Air Force Station Tambaram",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/iafs-three-htt-40-trainers-scheduled-for-formal-induction/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy",
-    "Science, Tech & Environment"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Indigenous"
-   ],
-   "score": 9,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "83b930afa559",
-   "date": "2026-12-16",
-   "pubDate": "2026-12-16",
-   "title": "Important Telecom Technologies for Indoor Connectivity",
-   "summary": "Indoor connectivity systems extend reliable voice and data services into buildings where walls, materials and complex layouts weaken outdoor mobile signals.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/important-telecom-technologies-for-indoor-connectivity/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Services"
-   ],
-   "score": 9,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "cb90d1e20044",
-   "date": "2026-12-16",
-   "pubDate": "2026-12-16",
-   "title": "California Condor Programme Hatches 15 Chicks in 2026",
-   "summary": "The Oregon Zoo&#8217;s California Condor Conservation Programme had its most successful breeding season, hatching 15 healthy California condor chicks at its conservation",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/california-condor-programme-hatches-15-chicks-in-2026/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Science, Tech & Environment",
-   "subjects": [
-    "Science, Tech & Environment",
-    "Polity, Society & IR"
-   ],
-   "units": [
-    {
-     "code": "G2-M2B-U3",
-     "exam": "G2",
-     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
-    }
-   ],
-   "topics": [],
-   "angles": [],
-   "score": 8,
-   "band": "low",
-   "why": {
-    "syllabus": 6,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 2
-   },
-   "digest": true
-  },
-  {
-   "id": "8b5789ce9604",
-   "date": "2026-12-16",
-   "pubDate": "2026-12-16",
-   "title": "QatarEnergy Cuts Petronet LNG Supplies by One-Third for 2027",
-   "summary": "QatarEnergy will reduce Petronet LNG Limited’s contracted supply of liquefied natural gas (LNG)—natural gas cooled into liquid form for transport—from 7.5 million metric",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "QatarEnergy will reduce Petronet LNG Limited’s contracted supply of liquefied natural gas (LNG)—natural gas cooled into liquid form for transport—from 7.5 million metric"
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/qatarenergy-cuts-petronet-lng-supplies-by-one-third-for-2027/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1"
-   ],
-   "subject": "Geography",
-   "subjects": [
-    "Geography"
-   ],
-   "units": [
-    {
-     "code": "G1-D4",
-     "exam": "G1",
-     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
-    }
-   ],
-   "topics": [],
-   "angles": [],
-   "score": 8,
-   "band": "low",
-   "why": {
-    "syllabus": 6,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 2
-   },
-   "digest": true
-  },
-  {
-   "id": "8715e1d25e19",
-   "date": "2026-12-16",
-   "pubDate": "2026-12-16",
-   "title": "Cochin Shipyard opens TARINI centre at CUSAT",
-   "summary": "Cochin Shipyard Limited (CSL) opened TARINI, a Centre of Excellence in Sustainable Shipbuilding Technology, at the Department of Ship Technology at Cochin University of S",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/cochin-shipyard-opens-tarini-centre-at-cusat/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "University"
-   ],
-   "score": 5,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "63e2e57c29ae",
-   "date": "2026-12-16",
-   "pubDate": "2026-12-16",
-   "title": "HAL’s Light Utility Helicopter completes high-altitude trials in Ladakh",
-   "summary": "Hindustan Aeronautics Limited (HAL) completed the second series of high-altitude trials for its indigenous Light Utility Helicopter (LUH) near Leh, Ladakh, with operation",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/hals-light-utility-helicopter-completes-high-altitude-trials-in-ladakh/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Indigenous"
-   ],
-   "score": 5,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "1ec5fb79ed8a",
-   "date": "2026-12-16",
-   "pubDate": "2026-12-16",
-   "title": "Jharkhand skater Rudransh Sharma wins silver and bronze medals at national championship",
-   "summary": "Jharkhand skater Rudransh Sharma won a silver medal and a bronze medal at the 64th National Roller Skating Championship in Bengaluru.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/jharkhand-skater-rudransh-sharma-wins-silver-and-bronze-medals-at-national-championship/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Championship"
-   ],
-   "score": 5,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "9228aa9e3b33",
-   "date": "2026-12-16",
-   "pubDate": "2026-12-16",
-   "title": "Lockheed Martin Proposes C-130J Production Hub in India",
-   "summary": "Lockheed Martin has proposed setting up a C-130J Super Hercules production hub in India, outside the United States. The proposal, announced on 15 December 2026, depends o",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/lockheed-martin-proposes-c-130j-production-hub-in-india/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "States"
-   ],
-   "score": 5,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "ad84e17c04d5",
-   "date": "2026-12-16",
-   "pubDate": "2026-12-16",
-   "title": "Russia’s Sarmat Missile Is on Active Combat Duty",
-   "summary": "Russian President Vladimir Putin said on 13 December 2026 that the RS-28 Sarmat intercontinental ballistic missile had been placed on active combat duty.",
-   "facts": [
-    {
-     "angle": "Space / defence",
-     "text": "Russian President Vladimir Putin said on 13 December 2026 that the RS-28 Sarmat intercontinental ballistic missile had been placed on active combat duty."
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/russias-sarmat-missile-is-on-active-combat-duty/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Missile"
-   ],
-   "score": 5,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "ecc404cf4bda",
-   "date": "2026-12-16",
-   "pubDate": "2026-12-16",
-   "title": "Six Countries Expand the TRIPP Regional Connectivity Initiative",
-   "summary": "On 15 December 2026, the United States, Armenia, Azerbaijan, Kazakhstan, Uzbekistan and T&uuml;rkiye signed a declaration in Doral, Florida, expanding the Trump Route for Inte",
-   "facts": [
-    {
-     "angle": "Agreement / MoU",
-     "text": "On 15 December 2026, the United States, Armenia, Azerbaijan, Kazakhstan, Uzbekistan and T&uuml;rkiye signed a declaration in Doral, Florida, expanding the Trump Route for Inte"
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/six-countries-expand-the-tripp-regional-connectivity-initiative/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "States"
-   ],
-   "score": 5,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "04a1d83c8c78",
-   "date": "2026-12-16",
-   "pubDate": "2026-12-16",
-   "title": "Types and Applications of Two-Dimensional Materials",
-   "summary": "Two-dimensional materials are crystalline sheets that are only one or a few atoms thick. Their confined structure gives them properties distinct from bulk materials, maki",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/types-and-applications-of-two-dimensional-materials/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Applications"
-   ],
-   "score": 5,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "b03a7358ca37",
-   "date": "2026-12-16",
-   "pubDate": "2026-12-16",
-   "title": "IISER Berhampur hosts international conference on synthetic and biomolecular chemistry",
-   "summary": "The Indian Institute of Science Education and Research (IISER) Berhampur hosted the International Conference on Synthetic and Biomolecular Chemistry (ICSBC-2026).",
-   "facts": [
-    {
-     "angle": "Summit / exercise",
-     "text": "The Indian Institute of Science Education and Research (IISER) Berhampur hosted the International Conference on Synthetic and Biomolecular Chemistry (ICSBC-2026)."
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/iiser-berhampur-hosts-international-conference-on-synthetic-and-biomolecular-chemistry/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR",
-    "Science, Tech & Environment"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [],
-   "score": 4,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "a44f82aeeb2a",
-   "date": "2026-12-16",
-   "pubDate": "2026-12-16",
-   "title": "ILS Bhubaneswar Researchers Identify Muscle-Development Protein",
-   "summary": "Researchers at the BRIC-Institute of Life Sciences (ILS), Bhubaneswar, identified circSmad1-194aa, a 194-amino-acid protein produced from a circular RNA linked to the Sma",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/ils-bhubaneswar-researchers-identify-muscle-development-protein/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Science, Tech & Environment",
-   "subjects": [
-    "Science, Tech & Environment"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [],
-   "score": 4,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
    },
    "digest": true
   }
