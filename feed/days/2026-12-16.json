@@ -1,12 +1,12 @@
 {
  "version": 1,
  "date": "2026-12-16",
- "updated": "2026-12-16T23:40:14.093Z",
+ "updated": "2026-12-17T06:50:59.110Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 732,
+   "found": 740,
    "error": null
   },
   {
@@ -24,7 +24,7 @@
   {
    "id": "air",
    "name": "AIR News",
-   "found": 58,
+   "found": 45,
    "error": null
   },
   {
@@ -54,7 +54,7 @@
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 44,
+   "found": 46,
    "error": null
   },
   {
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 7,
+   "found": 9,
    "error": null
   },
   {
@@ -168,7 +168,7 @@
   {
    "id": "hans-ap",
    "name": "The Hans India — Andhra Pradesh",
-   "found": 55,
+   "found": 60,
    "error": null
   },
   {
@@ -180,7 +180,7 @@
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 139,
+   "found": 155,
    "error": null
   },
   {
@@ -204,8 +204,8 @@
   {
    "id": "affairscloud",
    "name": "AffairsCloud",
-   "found": 14,
-   "error": null
+   "found": 0,
+   "error": "timed out"
   }
  ],
  "items": [
@@ -1237,6 +1237,72 @@
     "ap": 12,
     "importance": 15,
     "reuse": 5
+   }
+  },
+  {
+   "id": "7085ce058191",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-17",
+   "time": "05:47",
+   "title": "ZP chief reviews devpt & water supply works",
+   "summary": "Immediately after assuming charge, Nellore Zilla Parishad Chairman Polamreddy Srinivasulu Reddy held a review meeting with Panchayat Raj and RWS officials, directing them to expedite 15th Finance Commission projects, ensure quality CC roads, and prioritise rural drinking water supply.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/nellore/zp-chief-reviews-devpt-water-supply-works-1152383",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Geography",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    },
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    },
+    {
+     "code": "G2-M1B-U10",
+     "exam": "G2",
+     "label": "Centralization vs Decentralization; Community Development Programme; Balwant Rai Mehta and Ashok Mehta Committees; 73rd and 74th Constitutional Amendment Acts and their Implementation"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    }
+   ],
+   "topics": [
+    "AP Panchayati Raj and local bodies",
+    "Finance Commission and fiscal federalism"
+   ],
+   "angles": [
+    "Finance Commission"
+   ],
+   "score": 66,
+   "band": "high",
+   "why": {
+    "syllabus": 26,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 15
    }
   },
   {
@@ -2707,6 +2773,60 @@
    }
   },
   {
+   "id": "eebe6859ab6a",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-17",
+   "time": "05:50",
+   "title": "RBI’s new bond route may reduce banks’ reliance on CDs, raise NBFC borrowing costs",
+   "summary": "In a circular dated 4 December, RBI said aggregate issuance of such bonds will be capped at 25% of a bank’s Tier-I capital as of 31 March of the preceding year.",
+   "facts": [],
+   "source": "Mint — News",
+   "sourceId": "mint-news",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.livemint.com/news/rbis-new-bond-route-may-reduce-banks-reliance-on-cds-raise-nbfc-borrowing-costs-11797408384980.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C4",
+     "exam": "G1",
+     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
+    },
+    {
+     "code": "G2-M2A-U2",
+     "exam": "G2",
+     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "RBI",
+    "Banks",
+    "Bonds",
+    "NBFC"
+   ],
+   "score": 59,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
    "id": "6457df669bdf",
    "date": "2026-12-16",
    "pubDate": "2026-12-16",
@@ -4151,6 +4271,65 @@
    }
   },
   {
+   "id": "b5e0a60dfea1",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-16",
+   "time": "22:14",
+   "title": "The new math behind RBI panel’s 2029 post-quantum deadline",
+   "summary": "An RBI report has called on banks to adopt post-quantum cryptography by 2029 to guard against the threat posed by quantum computers; the Controller of Certifying Authorities has directed that all new electronic signature certificates use longer keys as an interim security measure",
+   "facts": [],
+   "source": "The Hindu — Science & Technology",
+   "sourceId": "hindu-scitech",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/sci-tech/science/the-new-math-behind-rbi-panels-2029-post-quantum-deadline/article71824255.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G2-M2B-U1",
+     "exam": "G2",
+     "label": "Technology Missions, Policies and Applications - National S&T Policy"
+    },
+    {
+     "code": "G1-C4",
+     "exam": "G1",
+     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
+    },
+    {
+     "code": "G2-M2A-U2",
+     "exam": "G2",
+     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Post",
+    "RBI",
+    "Banks"
+   ],
+   "score": 54,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 15,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
    "id": "fc2bd3e3ceb2",
    "date": "2026-12-16",
    "pubDate": "2026-12-16",
@@ -4748,147 +4927,6 @@
    }
   },
   {
-   "id": "a80ebb1cdeca",
-   "date": "2026-12-16",
-   "pubDate": "2026-12-17",
-   "time": "02:23",
-   "title": "Industry bodies welcome landmark India-EU free trade agreement",
-   "summary": "Industry bodies have welcomed the landmark Free Trade Agreement signed between India and the European Union. FICCI Secretary General Anant Swarup described the agreement as a historic milestone in India’s trade relations. Speaking to the media, Mr Swarup said the agreement would open up immense opportunities for Indian exporters and industries, particularly micro, small and […]",
-   "facts": [
-    {
-     "angle": "Agreement / MoU",
-     "text": "Industry bodies have welcomed the landmark Free Trade Agreement signed between India and the European Union."
-    },
-    {
-     "angle": "Agreement / MoU",
-     "text": "FICCI Secretary General Anant Swarup described the agreement as a historic milestone in India’s trade relations."
-    },
-    {
-     "angle": "Agreement / MoU",
-     "text": "Speaking to the media, Mr Swarup said the agreement would open up immense opportunities for Indian exporters and industries, particularly micro, small and […]"
-    }
-   ],
-   "source": "AIR News — Business",
-   "sourceId": "air-business",
-   "official": true,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://newsonair.gov.in/industry-bodies-welcome-landmark-india-eu-free-trade-agreement/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR",
-    "Economy"
-   ],
-   "units": [
-    {
-     "code": "G1-B6",
-     "exam": "G1",
-     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
-    }
-   ],
-   "topics": [
-    "India-EU relations and the FTA"
-   ],
-   "angles": [
-    "trade",
-    "Agreement",
-    "Industries",
-    "Industry"
-   ],
-   "score": 52,
-   "band": "medium",
-   "why": {
-    "syllabus": 20,
-    "angles": 20,
-    "ap": 0,
-    "importance": 7,
-    "reuse": 5
-   }
-  },
-  {
-   "id": "d01569136841",
-   "date": "2026-12-16",
-   "pubDate": "2026-12-16",
-   "time": "22:36",
-   "title": "Ministry of DoNER Celebrates India’s Historic Achievement of Lifting Nearly 50 Crore Citizens Out of Poverty",
-   "summary": "Scindia and Union Minister of State Dr. Sukanta Majumdar interact with beneficiaries from the North East at ‘India’s Poverty Eradication Success Story’ event in New Delhi Twelve years ago, India looked to the world for new technology and opportunity; today, the world looks to India: Shri Jyotiraditya M.",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "The event was organized to celebrate the nation’s landmark achievement of lifting nearly 50 crore citizens out of poverty and advancing inclusive socio-economic development across the North Eastern Region."
-    },
-    {
-     "angle": "Figures",
-     "text": "Observing that lifting nearly 50 crore citizens out of poverty equates to more than one-and-a-half times the population of the United States and the entire population of Europe, Shri Scindia said, “Twelve years ago, we used to look towards the world for new technology, new opportunities, and new …"
-    }
-   ],
-   "source": "PIB",
-   "sourceId": "pib",
-   "official": true,
-   "ministry": "Ministry of Development of North-East Region",
-   "alsoIn": [],
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350715&reg=3&lang=1",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy",
-    "Polity, Society & IR",
-    "Science, Tech & Environment",
-    "Geography"
-   ],
-   "units": [
-    {
-     "code": "G2-M2B-U5",
-     "exam": "G2",
-     "label": "Environment and Health - Global Warming, Climate Change, Acid Rain, Ozone Depletion, Ocean Acidification; International Initiatives and India's Role; Sustainable Development; Disease Burden, Epidemics and Pandemics; Healthcare Delivery and Public Health Initiatives"
-    },
-    {
-     "code": "G1-C1",
-     "exam": "G1",
-     "label": "Basic Characteristics of the Indian Economy; Planning since Independence; NITI Aayog; Growth and Distributive Justice; HDI; Environmental Degradation; Sustainable Development"
-    },
-    {
-     "code": "G1-D4",
-     "exam": "G1",
-     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
-    },
-    {
-     "code": "G2-S3",
-     "exam": "G2",
-     "label": "Screening S3. Indian Society"
-    }
-   ],
-   "topics": [
-    "National Highways and land use"
-   ],
-   "angles": [
-    "Years",
-    "Union Minister"
-   ],
-   "score": 52,
-   "band": "medium",
-   "why": {
-    "syllabus": 26,
-    "angles": 10,
-    "ap": 0,
-    "importance": 11,
-    "reuse": 5
-   }
-  },
-  {
    "id": "e2b81d03cc82",
    "date": "2026-12-16",
    "pubDate": "2026-12-16",
@@ -4982,6 +5020,161 @@
    "band": "medium",
    "why": {
     "syllabus": 24,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "d6444272e098",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-17",
+   "time": "05:29",
+   "title": "Vijayawada: City gears up for Avakai Amaravati cultural show",
+   "summary": "Chief Minister N Chandrababu Naidu will inaugurate the festival today MP Kesineni Sivanath (Chinni) inspected the arrangements with Tourism Department officials and representatives of Teamwork Arts",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/vijayawada/vijayawada-city-gears-up-for-avakai-amaravati-cultural-show-1152373",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C5",
+     "exam": "G1",
+     "label": "Andhra Pradesh Economy after Bifurcation (2014) and the A.P. Reorganisation Act, 2014 - Economic Issues, Central Assistance, Special Status and the Controversy"
+    }
+   ],
+   "topics": [
+    "Amaravati Capital Region"
+   ],
+   "angles": [],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "59ef9cf1ab6f",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-17",
+   "time": "05:24",
+   "title": "CM Naidu: Chartered Accountants underpin nation’s progress",
+   "summary": "Addressing ICAI’s World Forum of Accountants 2026 in Visakhapatnam, AP CM Chandrababu Naidu highlights Rs 32.49 lakh crore in investment proposals, Google's $15B data centre, Polavaram's March completion target, and a new escrow incentive mechanism.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Addressing ICAI’s World Forum of Accountants 2026 in Visakhapatnam, AP CM Chandrababu Naidu highlights Rs 32.49 lakh crore in investment proposals, Google's $15B data centre, Polavaram's March completion target, and a new escrow incentive mechanism."
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/visakhapatnam/cm-naidu-chartered-accountants-underpin-nations-progress-1152371",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-C5",
+     "exam": "G1",
+     "label": "Andhra Pradesh Economy after Bifurcation (2014) and the A.P. Reorganisation Act, 2014 - Economic Issues, Central Assistance, Special Status and the Controversy"
+    },
+    {
+     "code": "G1-F19",
+     "exam": "G1",
+     "label": "Information and Communication Technology - Nature and Scope, ICT in Daily Life, ICT and Industry, ICT and Governance, Netiquettes, Cyber Security"
+    },
+    {
+     "code": "G2-M2A-U5",
+     "exam": "G2",
+     "label": "Agriculture and Allied, Industrial and Services Sectors of Andhra Pradesh - Production Trends, Cropping Pattern, Rural Credit, Agricultural Marketing, Schemes, Industry Policy and Incentives, MSMEs, Industrial Corridors, IT and Electronics"
+    }
+   ],
+   "topics": [
+    "Polavaram Irrigation Project"
+   ],
+   "angles": [],
+   "score": 47,
+   "band": "medium",
+   "why": {
+    "syllabus": 20,
+    "angles": 0,
+    "ap": 20,
+    "importance": 2,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "a42923e1efd9",
+   "date": "2026-12-16",
+   "pubDate": "2026-12-17",
+   "time": "05:31",
+   "title": "Stella college promotes energy conservation",
+   "summary": "The Department of Physics at Maris Stella College, Vijayawada, marked National Energy Conservation Week with creative competitions, school outreach, and a campus-wide ‘Pause the Power’ initiative that saved 40 units of electricity.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/vijayawada/stella-college-promotes-energy-conservation-1152374",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G2-M2B-U3",
+     "exam": "G2",
+     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
+    },
+    {
+     "code": "G2-M2B-U2",
+     "exam": "G2",
+     "label": "Energy Management - Installed Capacities and Demand, National Energy Policy, National Policy on Biofuels, Bharat Stage Norms, Non-Renewable and Renewable Energy, New Initiatives in the Renewable Sector"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 43,
+   "band": "medium",
+   "why": {
+    "syllabus": 18,
     "angles": 0,
     "ap": 20,
     "importance": 0,
