@@ -1,12 +1,12 @@
 {
  "version": 1,
  "date": "2026-12-19",
- "updated": "2026-12-19T05:54:04.417Z",
+ "updated": "2026-12-19T13:27:36.946Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 847,
+   "found": 863,
    "error": null
   },
   {
@@ -24,7 +24,7 @@
   {
    "id": "air",
    "name": "AIR News",
-   "found": 45,
+   "found": 43,
    "error": null
   },
   {
@@ -36,25 +36,25 @@
   {
    "id": "ie-india",
    "name": "Indian Express — India",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "ie-explained",
    "name": "Indian Express — Explained",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "toi-india",
    "name": "Times of India — India",
-   "found": 19,
+   "found": 20,
    "error": null
   },
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 46,
+   "found": 45,
    "error": null
   },
   {
@@ -96,8 +96,8 @@
   {
    "id": "ie-economy",
    "name": "Indian Express — Economy",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "mint-news",
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 7,
+   "found": 11,
    "error": null
   },
   {
@@ -174,20 +174,20 @@
   {
    "id": "sakshi",
    "name": "Sakshi",
-   "found": 10,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 169,
+   "found": 173,
    "error": null
   },
   {
    "id": "ie-hyderabad",
    "name": "Indian Express — Hyderabad",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "hindu-telangana",
@@ -209,6 +209,654 @@
   }
  ],
  "items": [
+  {
+   "id": "aea4802908df",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "11:47",
+   "title": "Applied mathematics and computation drive technological innovation, says ISRO scientist",
+   "summary": "Rathish Kumar observed that emerging fields such as reduced-order modelling, artificial intelligence and large language models were fundamentally rooted in mathematics.",
+   "facts": [],
+   "source": "The Hindu — Andhra Pradesh",
+   "sourceId": "hindu-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [
+    "The Hindu — Science & Technology"
+   ],
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/applied-mathematics-and-computation-drive-technological-innovation-says-isro-scientist/article71834038.ece",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G2-M2B-U1",
+     "exam": "G2",
+     "label": "Technology Missions, Policies and Applications - National S&T Policy"
+    },
+    {
+     "code": "G1-F19",
+     "exam": "G1",
+     "label": "Information and Communication Technology - Nature and Scope, ICT in Daily Life, ICT and Industry, ICT and Governance, Netiquettes, Cyber Security"
+    },
+    {
+     "code": "G1-F20",
+     "exam": "G1",
+     "label": "Technology in Space and Defence - Indian Space Programme, ISRO, Satellite Programmes, IRNSS, IRS, Defence and Academic Satellites, DRDO"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Language",
+    "ISRO",
+    "Artificial Intelligence"
+   ],
+   "score": 74,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 15,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "536db78306c5",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "13:14",
+   "title": "Maryland Lt Governor Calls On CM Naidu in Amaravati",
+   "summary": "Amongst other issues, the two sides discussed cooperation in areas such as quantum computing, AI, and healthcare as well as information security",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/maryland-lt-governor-calls-on-cm-naidu-in-amaravati-1153378",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    },
+    {
+     "code": "G1-C5",
+     "exam": "G1",
+     "label": "Andhra Pradesh Economy after Bifurcation (2014) and the A.P. Reorganisation Act, 2014 - Economic Issues, Central Assistance, Special Status and the Controversy"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [
+    "Amaravati Capital Region"
+   ],
+   "angles": [
+    "Governor"
+   ],
+   "score": 70,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "053048d8d5d0",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "12:06",
+   "title": "Weather stress turns 2026 into a difficult year for agriculture and horticulture in Chittoor",
+   "summary": "From a crash in Totapuri mango prices to heat-damaged tomatoes, the weather-related stress exposed the vulnerability of Chittoor’s agricultural trade",
+   "facts": [],
+   "source": "The Hindu — Andhra Pradesh",
+   "sourceId": "hindu-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/weather-stress-turns-2026-into-a-difficult-year-for-agriculture-and-horticulture-in-chittoor/article71832066.ece",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    },
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U5",
+     "exam": "G2",
+     "label": "Agriculture and Allied, Industrial and Services Sectors of Andhra Pradesh - Production Trends, Cropping Pattern, Rural Credit, Agricultural Marketing, Schemes, Industry Policy and Incentives, MSMEs, Industrial Corridors, IT and Electronics"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "trade",
+    "Agriculture"
+   ],
+   "score": 69,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "3c4d1bfd322d",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "13:45",
+   "title": "AI, Deep tech and Quantum Technology to shape next Industrial Revolution: Dr Jitendra Singh",
+   "summary": "The Minister said, India's growing confidence to compete against global benchmarks, coupled with its expanding technological capabilities and stable policy environment, is creating the foundations for the next industrial revolution, which will be shaped by Artificial Intelligence (AI), Deep tech and Quantum technology.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "He said the era of working in silos is over and manufacturing competitiveness will increasingly depend on bringing together different disciplines, technologies, research institutions and industry partners."
+    },
+    {
+     "angle": "Figures",
+     "text": "He also referred to the nearly ten-fold growth in India's space manufacturing sector, from around 300 crore six years ago to nearly 3,000 crore today, reflecting the expanding contribution of non-government entities to advanced manufacturing."
+    },
+    {
+     "angle": "Firsts / records",
+     "text": "He said indigenous capabilities are being strengthened in marine research and technology, with the recent launch of the country's first fully indigenous research vessel, Sagar Manthan, reflecting the growing role of domestic manufacturing and private-sector participation in strategic areas."
+    },
+    {
+     "angle": "Figures",
+     "text": "Defence exports have reached nearly 23,000 crore, of which approximately 15,000 crore has been contributed by the private sector."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Science & Technology",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351830&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment",
+    "Economy",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    },
+    {
+     "code": "G2-M2B-U1",
+     "exam": "G2",
+     "label": "Technology Missions, Policies and Applications - National S&T Policy"
+    },
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2B-U3",
+     "exam": "G2",
+     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Export",
+    "Exports",
+    "Revolution",
+    "Indigenous"
+   ],
+   "score": 68,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 9,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "406aa208f24e",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "16:52",
+   "title": "GSV to Advance Manufacturing Sector, Tunnel Engineering, Defence Logistics and Solution Mindset: Shri Ashwini Vaishnaw",
+   "summary": "To Accelerate Railways Education through Technical Entry Scheme and IRMS Trainings Gati Shakti Vishwavidyalaya held its 3rd Meeting of University Court at Rail Bhawan in New Delhi 19 DEC 2026 4:52PM by PIB Delhi Gati Shakti Vishwavidyalaya (GSV) held its 3 rd Court meeting at Rail Bhawan in New Delhi under the Chairmanship of the University Chancellor, Sh.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "The university expects to have 4880 students in its academic degree programs (apart from executive trainings and skilling programs) within 5 years, and shall additionally hire around two hundred faculty members to continue the growth momentum."
+    },
+    {
+     "angle": "Figures",
+     "text": "Special focus was given on setting up of “Precision Manufacturing Institute” within GSV, in perfect synergy with Industry, for skilling youth to support country’s top priority in the manufacturing sector (Railways, Electronics & Semiconductors, Aerospace & Defence etc)."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Railways",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351892&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Geography",
+    "Polity, Society & IR",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-D4",
+     "exam": "G1",
+     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "University",
+    "Railways",
+    "Members",
+    "Union Minister",
+    "Industry"
+   ],
+   "score": 68,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 9,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "7029dc41f965",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "12:10",
+   "title": "Minister of State for Commerce and Industry Shri Jitin Prasada Holds Bilateral Meeting with Morocco’s Minister Delegate for Foreign Trade",
+   "summary": "India and Morocco Explore Cooperation in Emerging Technologies, Infrastructure, Trade and Investment 19 DEC 2026 12:10PM by PIB Delhi Minister of State for Commerce and Industry Shri Jitin Prasada held a bilateral meeting with H.E. Mr. Omar Hejira, Minister Delegate in Charge of Foreign Trade, Kingdom of Morocco, on 18 December 2026 in New Delhi, on the sidelines of the Bharat Arab Business Conclave.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "The Moroccan delegation included senior representatives of industry associations from the automotive (AMICA), information technology and telecommunications (APEBI), and fisheries (FENIP) sectors."
+    },
+    {
+     "angle": "Report / committee",
+     "text": "The meeting provided an opportunity to review bilateral economic relations and advance the outcomes of the 7th Session of the India–Morocco Joint Commission, co-chaired by the two Ministers during Shri Jitin Prasada’s visit to Morocco on 24–25 August 2026."
+    },
+    {
+     "angle": "Figures",
+     "text": "The Joint Commission had set an ambitious target of doubling bilateral trade over the next five years."
+    },
+    {
+     "angle": "Figures",
+     "text": "Bilateral merchandise trade stood at approximately USD 3.96 billion in FY 2025–26, comprising Indian exports of around USD 1.07 billion and imports of approximately USD 2.90 billion."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Commerce & Industry",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351788&reg=3&lang=1",
+   "bucket": "international",
+   "scope": "international",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Science, Tech & Environment",
+    "Polity, Society & IR",
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    },
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    },
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G1-F19",
+     "exam": "G1",
+     "label": "Information and Communication Technology - Nature and Scope, ICT in Daily Life, ICT and Industry, ICT and Governance, Netiquettes, Cyber Security"
+    }
+   ],
+   "topics": [
+    "AP urban infrastructure and ULBs",
+    "India-EU relations and the FTA"
+   ],
+   "angles": [
+    "trade",
+    "Industry"
+   ],
+   "score": 62,
+   "band": "high",
+   "why": {
+    "syllabus": 26,
+    "angles": 10,
+    "ap": 0,
+    "importance": 11,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "26a36376d9d7",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "18:27",
+   "title": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike",
+   "summary": "In December, the central bank raised the repo rate to 6% and maintained a calibrated tightening stance",
+   "facts": [],
+   "source": "The Hindu — Economy",
+   "sourceId": "hindu-economy",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [
+    "The Hindu — Business"
+   ],
+   "url": "https://www.thehindu.com/business/Economy/rbi-governor-calls-for-firm-and-forceful-response-to-inflation-mpc-minutes-reveal-5-1-vote-for-50-bps-hike/article71834470.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C4",
+     "exam": "G1",
+     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
+    },
+    {
+     "code": "G2-M2A-U2",
+     "exam": "G2",
+     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
+    },
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [
+    "RBI and monetary policy"
+   ],
+   "angles": [
+    "Governor",
+    "RBI",
+    "Repo"
+   ],
+   "score": 60,
+   "band": "high",
+   "why": {
+    "syllabus": 26,
+    "angles": 15,
+    "ap": 0,
+    "importance": 4,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "61fe7d084e2a",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "14:06",
+   "title": "Indian-origin researcher finds climate change made a strong El Niño 6.5 times more likely",
+   "summary": "Researchers at the University of Melbourne say human-driven warming has made an exceptionally strong El Niño forecast about 6.5 times more likely. Using a relative oceanic index, they distinguished Pacific temperature patterns from warming across tropical oceans.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Their simulations put the event at once in 1,900 preindustrial years, versus once in 290 today, with implications for monsoons, rainfall, heat, drought and fire risks in India and Australia."
+    }
+   ],
+   "source": "Times of India — Science",
+   "sourceId": "toi-science",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/science/earth/an-indian-origin-researcher-at-the-university-of-melbourne-led-a-study-comparing-todays-climate-with-the-pre-industrial-era-it-found-that-warming-made-an-el-nio-of-the-forecast-strength-6-5-times-more-likely/articleshow/136826384.cms",
+   "bucket": "international",
+   "scope": "international",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-D2",
+     "exam": "G1",
+     "label": "Physical Geography of the World, India and Andhra Pradesh - Physical Divisions, Earthquakes, Landslides, Drainage, Climate and Monsoon, Vegetation, Parks and Sanctuaries, Soils, Rocks and Minerals"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    },
+    {
+     "code": "G1-D1",
+     "exam": "G1",
+     "label": "General Geography - Earth in the Solar System, Motions, Time, Seasons, Interior of the Earth, Landforms, Atmosphere, Climate, Oceans, Hydrological Disasters, Marine and Continental Resources"
+    },
+    {
+     "code": "G2-M2B-U5",
+     "exam": "G2",
+     "label": "Environment and Health - Global Warming, Climate Change, Acid Rain, Ozone Depletion, Ocean Acidification; International Initiatives and India's Role; Sustainable Development; Disease Burden, Epidemics and Pandemics; Healthcare Delivery and Public Health Initiatives"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "University",
+    "Years",
+    "Index",
+    "Rainfall",
+    "Climate Change"
+   ],
+   "score": 59,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "16968c86fb18",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "13:41",
+   "title": "Government Steps Up Efforts to Strengthen Export Credit and Boost Export Growth",
+   "summary": "Despite global headwinds, India's export sector has demonstrated sustained growth, with total exports reaching US$ 863.1 billion in FY 2025-26, marking the fifth consecutive year of growth. The momentum has continued in FY 2026-27, with total exports estimated at US$ 568.84 billion during April–October, registering a year-on-year growth of 16.66%.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Despite global headwinds, India's export sector has demonstrated sustained growth, with total exports reaching US$ 863.1 billion in FY 2025-26, marking the fifth consecutive year of growth."
+    },
+    {
+     "angle": "Figures",
+     "text": "The momentum has continued in FY 2026-27, with total exports estimated at US$ 568.84 billion during April–October, registering a year-on-year growth of 16.66%."
+    },
+    {
+     "angle": "Figures",
+     "text": "To provide further impetus to export growth, Public Sector Banks (PSBs) have been advised to undertake measures to enhance the availability of export credit and improve access to finance for exporters, particularly Micro, Small and Medium Enterprises (MSMEs)."
+    },
+    {
+     "angle": "Figures",
+     "text": "Banks have been providing consistent support to exporters, with export credit outstanding estimated at ₹2.33 lakh crore in FY 2026, registering a growth of 7.9% over the previous year."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Finance",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351828&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Science, Tech & Environment",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    },
+    {
+     "code": "G2-M2A-U1",
+     "exam": "G2",
+     "label": "Structure of the Indian Economy, Economic Planning and Policy - National Income, Occupational Pattern, Growth vs Development, Planning Strategy, New Economic Reforms 1991, Decentralization of Financial Resources, NITI Aayog"
+    },
+    {
+     "code": "G1-C4",
+     "exam": "G1",
+     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
+    }
+   ],
+   "topics": [
+    "RBI and monetary policy"
+   ],
+   "angles": [
+    "trade",
+    "Export",
+    "Banks",
+    "Economic growth",
+    "Exports"
+   ],
+   "score": 56,
+   "band": "medium",
+   "why": {
+    "syllabus": 26,
+    "angles": 20,
+    "ap": 0,
+    "importance": 5,
+    "reuse": 5
+   }
+  },
   {
    "id": "a3ff05769f2e",
    "date": "2026-12-19",
@@ -263,6 +911,329 @@
     "reuse": 15
    },
    "digest": true
+  },
+  {
+   "id": "07974bf2cd4a",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "13:43",
+   "title": "India emerging as a global destination for cost-effective healthcare, pharmaceutical innovation and preventive medicine: Dr Jitendra Singh",
+   "summary": "The Minister said, India's next phase of scientific growth will be driven by the convergence of biotechnology, artificial intelligence, deep technology and medical sciences, with interdisciplinary research, stronger industry partnerships and national institutional collaborations playing a crucial role in translating scientific discoveries into affordable healthcare solutions.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "He also referred to the ₹1 lakh crore Research Development and Innovation (RDI) Fund, designed to encourage private-sector investment in research and development through a collaborative funding mechanism."
+    },
+    {
+     "angle": "Figures",
+     "text": "The Minister said that between January and November 2026, SKIMS recorded over 14 lakh OPD attendances, 3.07 lakh emergency attendances, 1,04,806 admissions and 22,047 surgeries."
+    },
+    {
+     "angle": "Figures",
+     "text": "Speaking about India's growing biotechnology and pharmaceutical capabilities, Dr. Jitendra Singh said the country's bioeconomy has expanded from around USD 10 billion in 2014 to nearly USD 195 billion and is projected to reach USD 300 billion by 2030."
+    },
+    {
+     "angle": "Figures",
+     "text": "India's pharmaceutical industry, currently valued at around USD 60 billion, is projected to reach USD 130 billion by 2030."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Science & Technology",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351829&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment",
+    "Geography",
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-F22",
+     "exam": "G1",
+     "label": "Environmental Science - Issues and Concerns, Legal Aspects and Treaties, Biodiversity, Climate Change, Forest and Wildlife, Pollution, Disaster Management, Biotechnology and Nanotechnology, Genetic Engineering, Health and Environment"
+    },
+    {
+     "code": "G1-F18",
+     "exam": "G1",
+     "label": "Science and Technology - Nature and Scope, Relevance to Daily Life, National S&T Policy"
+    },
+    {
+     "code": "G2-M2B-U1",
+     "exam": "G2",
+     "label": "Technology Missions, Policies and Applications - National S&T Policy"
+    },
+    {
+     "code": "G1-F19",
+     "exam": "G1",
+     "label": "Information and Communication Technology - Nature and Scope, ICT in Daily Life, ICT and Industry, ICT and Governance, Netiquettes, Cyber Security"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Years",
+    "Union Minister",
+    "Indigenous",
+    "Vaccine"
+   ],
+   "score": 54,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 5,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "22c8d2749937",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "17:53",
+   "title": "India’s Exports Grow Over 16% to $568 Billion During April-October",
+   "summary": "India’s export sector has been estimated at 568 billion dollars during April-October in financial year 2026-27. This is a year-on-year growth of over 16 percent from its corresponding last year. Despite global headwinds, India’s export sector demonstrated sustained growth, with total exports reaching 863 billion dollars in financial year 2025-26, marking the fifth consecutive year […]",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "India’s export sector has been estimated at 568 billion dollars during April-October in financial year 2026-27."
+    },
+    {
+     "angle": "Figures",
+     "text": "This is a year-on-year growth of over 16 percent from its corresponding last year."
+    },
+    {
+     "angle": "Figures",
+     "text": "Despite global headwinds, India’s export sector demonstrated sustained growth, with total exports reaching 863 billion dollars in financial year 2025-26, marking the fifth consecutive year […]"
+    }
+   ],
+   "source": "AIR News — Business",
+   "sourceId": "air-business",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/indias-exports-grow-over-16-to-568-billion-during-april-october/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Export",
+    "Exports"
+   ],
+   "score": 54,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 5,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "5cf82f2d8c9c",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "17:55",
+   "title": "Microsoft advances post-quantum security deadline to 2027, citing AI risks",
+   "summary": "The company has brought forward its target to transition critical products and services to stronger cryptography by two years, as emerging AI capabilities add urgency to the migration",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "The company has brought forward its target to transition critical products and services to stronger cryptography by two years, as emerging AI capabilities add urgency to the migration"
+    }
+   ],
+   "source": "The Hindu — Business",
+   "sourceId": "hindu-business",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/business/Industry/microsoft-advances-post-quantum-security-deadline-to-2027-citing-ai-risks/article71832671.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography",
+    "Science, Tech & Environment",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-D3",
+     "exam": "G1",
+     "label": "Social Geography of the World, India and Andhra Pradesh - Distribution, Density, Growth, Sex Ratio, Literacy, Occupational Structure, SC/ST Population, Rural-Urban Components, Racial/Tribal/Religious/Linguistic Groups, Urbanisation, Migration and Metropolitan Regions"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    },
+    {
+     "code": "G2-M2B-U1",
+     "exam": "G2",
+     "label": "Technology Missions, Policies and Applications - National S&T Policy"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Years",
+    "Post",
+    "Services"
+   ],
+   "score": 54,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 15,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "3a8f64d84f17",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "title": "Madras High Court orders TVK MLA to pay ₹1 lakh for misuse of SC/ST Act",
+   "summary": "The Madras High Court quashed an SC/ST (Prevention of Atrocities) Act case against employees of a private factory in Puducherry. The case followed a dispute after TVK MLA",
+   "facts": [
+    {
+     "angle": "Judgment",
+     "text": "The Madras High Court quashed an SC/ST (Prevention of Atrocities) Act case against employees of a private factory in Puducherry."
+    }
+   ],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/madras-high-court-orders-tvk-mla-to-pay-%e2%82%b91-lakh-for-misuse-of-sc-st-act/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [
+    "High Courts and judicial infrastructure"
+   ],
+   "angles": [
+    "High Court",
+    "SC",
+    "ST   Act",
+    "ST"
+   ],
+   "score": 53,
+   "band": "medium",
+   "why": {
+    "syllabus": 20,
+    "angles": 20,
+    "ap": 0,
+    "importance": 8,
+    "reuse": 5
+   },
+   "digest": true
+  },
+  {
+   "id": "36215729d4df",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "14:00",
+   "title": "Rainfall & snowfall likely over J&K, Ladakh & Muzaffarabad during next 2 days",
+   "summary": "India Meteorological Department (IMD) has forecast dense fog over Delhi, Uttar Pradesh, Uttarakhand, Punjab, Haryana, Chandigarh, Bihar, Odisha, and north-eastern states for the day. According to IMD, cold day conditions are also expected to prevail over Jammu and Kashmir, Ladakh, Himachal Pradesh and Uttarakhand today. IMD said that heavy rainfall and snowfall are likely […]",
+   "facts": [],
+   "source": "AIR News — National",
+   "sourceId": "air-national",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/imd-forecasts-dense-fog-over-several-states/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G1-D2",
+     "exam": "G1",
+     "label": "Physical Geography of the World, India and Andhra Pradesh - Physical Divisions, Earthquakes, Landslides, Drainage, Climate and Monsoon, Vegetation, Parks and Sanctuaries, Soils, Rocks and Minerals"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Rainfall",
+    "States"
+   ],
+   "score": 52,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 3,
+    "reuse": 15
+   }
   },
   {
    "id": "e2afcf7311f7",
@@ -349,6 +1320,392 @@
    }
   },
   {
+   "id": "53cbf4af36fd",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "16:42",
+   "title": "MP seeks immediate closure of ethanol plant in Erode district over pollution concerns",
+   "summary": "In a representation to the government, Mr. Subbarayan raised concerns over the functioning of the bio-ethanol division of SPAC Starch Products (India) Private Limited, located adjacent to an Arunthathiyar settlement in Ramachandrapuram",
+   "facts": [],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/cities/Coimbatore/mp-seeks-immediate-closure-of-ethanol-plant-in-erode-district-over-pollution-concerns/article71834604.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-F21",
+     "exam": "G1",
+     "label": "Energy Requirement and Efficiency - India's Energy Needs and Deficit, Energy Resources and Dependence, Energy Policy, Government Policies and Programmes, Solar, Wind and Nuclear Energy"
+    },
+    {
+     "code": "G2-M2B-U2",
+     "exam": "G2",
+     "label": "Energy Management - Installed Capacities and Demand, National Energy Policy, National Policy on Biofuels, Bharat Stage Norms, Non-Renewable and Renewable Energy, New Initiatives in the Renewable Sector"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Settlement",
+    "Pollution"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "01d9ed3deef3",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "12:56",
+   "title": "National Workshop on Leveraging AI in Rural Development 2.0",
+   "summary": "“Building a Future-Ready Rural India through AI, Innovation and Convergence” 19 DEC 2026 12:56PM by PIB Delhi The Department of Rural Development (DoRD), Ministry of Rural Development, Government of India, is organising a one-day National Workshop on Leveraging AI in Rural Development 2.0 on 21 December 2026 at Bharat Mandapam, New Delhi.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "It will bring together senior Government officials, technology leaders, domain experts, academia, startups and development partners to deliberate on the responsible and effective application of AI in rural development programmes."
+    },
+    {
+     "angle": "Figures",
+     "text": "It seeks to strengthen technology and AI-driven convergence and synergise efforts across Central Ministries/Departments (M/Ds), States and other stakeholders."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Rural Development",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351808&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Polity, Society & IR",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-C2",
+     "exam": "G1",
+     "label": "National Income and its Concepts; India's National Accounts; Demographic Issues; Poverty and Inequalities; Occupational Structure and Unemployment; Employment and Poverty Eradication Schemes; Rural and Urban Development"
+    },
+    {
+     "code": "G1-F19",
+     "exam": "G1",
+     "label": "Information and Communication Technology - Nature and Scope, ICT in Daily Life, ICT and Industry, ICT and Governance, Netiquettes, Cyber Security"
+    },
+    {
+     "code": "G2-M2B-U1",
+     "exam": "G2",
+     "label": "Technology Missions, Policies and Applications - National S&T Policy"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    }
+   ],
+   "topics": [
+    "Finance Commission and fiscal federalism"
+   ],
+   "angles": [
+    "Artificial Intelligence"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 26,
+    "angles": 5,
+    "ap": 0,
+    "importance": 3,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "c6c267a37adf",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "title": "Olavara Mundyakkavu Sacred Grove Wins Kerala Biodiversity Conservation Award for 2025",
+   "summary": "Olavara Mundyakkavu Devaswom in Thrikkaripur, Kasaragod district, has received Kerala&rsquo;s 2025 State Biodiversity Conservation Award for the best sacred grove conserv",
+   "facts": [
+    {
+     "angle": "Award",
+     "text": "Olavara Mundyakkavu Devaswom in Thrikkaripur, Kasaragod district, has received Kerala&rsquo;s 2025 State Biodiversity Conservation Award for the best sacred grove conserv"
+    }
+   ],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/olavara-mundyakkavu-sacred-grove-wins-kerala-biodiversity-conservation-award-for-2025/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G2-M2B-U3",
+     "exam": "G2",
+     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
+    },
+    {
+     "code": "G1-F22",
+     "exam": "G1",
+     "label": "Environmental Science - Issues and Concerns, Legal Aspects and Treaties, Biodiversity, Climate Change, Forest and Wildlife, Pollution, Disaster Management, Biotechnology and Nanotechnology, Genetic Engineering, Health and Environment"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Award",
+    "Biodiversity"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   },
+   "digest": true
+  },
+  {
+   "id": "ea021c9bf49a",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "16:20",
+   "title": "Petroglyphs unearthed in Keralam’s Attappady, offer clues to prehistoric life in the tribal hills",
+   "summary": "Discovery came to light after a member of Kurumba tribal community brought rock markings to the attention of researcher A.D.",
+   "facts": [],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/kerala/petroglyphs-unearthed-in-keralams-attappady-offer-clues-to-prehistoric-life-in-the-tribal-hills/article71834437.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "History & Culture",
+   "subjects": [
+    "History & Culture",
+    "Polity, Society & IR",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-A1",
+     "exam": "G1",
+     "label": "Indus Valley Civilization, Vedic Age, Mahajanapadas, Jainism & Buddhism, Magadha, Mauryas, Foreign Invasions, Kushanas, Satavahanas, Sangam Age, Sungas, Gupta Empire"
+    },
+    {
+     "code": "G2-M1A-U1",
+     "exam": "G2",
+     "label": "Pre-Historic Cultures, Satavahanas, Ikshvakus, Vishnukundins, Eastern Chalukyas of Vengi, Andhra Cholas - Society, Religion, Telugu Language, Art and Architecture"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Community",
+    "Hills"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "b1521d9e7125",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "18:08",
+   "title": "National Institute of Social Defence Invites Applications for ‘Geriatric Care Provider’ Course to Strengthen Skilled Workforce for Senior Citizen Care",
+   "summary": "The initiative aims to strengthen the geriatric care ecosystem by developing a skilled workforce of trained caregivers to address the growing care and support requirements of senior citizens.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "The Official said the regular, non-residential training programme will have a duration of 540 hours, that will be offered free of cost and eligible candidates will receive a monthly stipend of ₹1,500, subject to applicable terms and conditions."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Social Justice & Empowerment",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351916&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G1-C2",
+     "exam": "G1",
+     "label": "National Income and its Concepts; India's National Accounts; Demographic Issues; Poverty and Inequalities; Occupational Structure and Unemployment; Employment and Poverty Eradication Schemes; Rural and Urban Development"
+    },
+    {
+     "code": "G2-M2B-U3",
+     "exam": "G2",
+     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Subject",
+    "Applications",
+    "Social Defence",
+    "Social Justice"
+   ],
+   "score": 48,
+   "band": "medium",
+   "why": {
+    "syllabus": 20,
+    "angles": 20,
+    "ap": 0,
+    "importance": 3,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "067f6990bf6c",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "11:28",
+   "title": "‘SARAS Shakti Collection’ Pavilion Inaugurated. Brings premium handloom & crafts to the India Women Trade Fair (IWTF) 2026",
+   "summary": "Organised by the FICCI Ladies Organisation (FLO), the trade fair runs from December 18 to 20, 2026. Aligned with the Hon’ble Prime Minister’s vision of ‘Vocal for Local’ , ‘Atmanirbhar Bharat’ , and the national Lakhpati Didi initiative, the pavilion reinforces DAY-NRLM’s commitment to building scalable market linkages for over 10 crore rural women mobilized across the country.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Aligned with the Hon’ble Prime Minister’s vision of ‘Vocal for Local’ , ‘Atmanirbhar Bharat’ , and the national Lakhpati Didi initiative, the pavilion reinforces DAY-NRLM’s commitment to building scalable market linkages for over 10 crore rural women mobilized across the country."
+    },
+    {
+     "angle": "Figures",
+     "text": "Srinivasa, Additional Chief Secretary, Rural Development Department, Bihar; Shri Ashwani Dewangan, Mission Director, Chhattisgarh SRLM; and Mission Directors, CEOs and senior officials from SRLMs, DAY-NRLM and the Ministry, alongside representatives from FICCI FLO."
+    },
+    {
+     "angle": "Figures",
+     "text": "The pavilion at IWTF 2026 enables visitors, corporate leaders, and discerning buyers to purchase authentic, heirloom-quality products directly from the makers."
+    },
+    {
+     "angle": "Figures",
+     "text": "By giving rural women direct access to discerning urban consumers, the showcase supports higher value realization and accelerates the mission of scaling the Lakhpati Didi network toward 6 crore rural women by 2029."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Rural Development",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351787&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C2",
+     "exam": "G1",
+     "label": "National Income and its Concepts; India's National Accounts; Demographic Issues; Poverty and Inequalities; Occupational Structure and Unemployment; Employment and Poverty Eradication Schemes; Rural and Urban Development"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G2-M2A-U1",
+     "exam": "G2",
+     "label": "Structure of the Indian Economy, Economic Planning and Policy - National Income, Occupational Pattern, Growth vs Development, Planning Strategy, New Economic Reforms 1991, Decentralization of Financial Resources, NITI Aayog"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "trade",
+    "Economic growth",
+    "Yojana"
+   ],
+   "score": 47,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 15,
+    "ap": 0,
+    "importance": 3,
+    "reuse": 5
+   }
+  },
+  {
    "id": "49db02f31e96",
    "date": "2026-12-19",
    "pubDate": "2026-12-19",
@@ -398,6 +1755,57 @@
    }
   },
   {
+   "id": "c6c2d170cd2f",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "14:08",
+   "title": "Car hits divider on Tirumala Ghat Road",
+   "summary": "An accident occurred on the first Ghat Road in Tirumala when a car went out of control and struck a divider.",
+   "facts": [
+    {
+     "angle": "Firsts / records",
+     "text": "An accident occurred on the first Ghat Road in Tirumala when a car went out of control and struck a divider."
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/tirupathi/car-hits-divider-on-tirumala-ghat-road-1153392",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "History & Culture",
+   "subjects": [
+    "History & Culture"
+   ],
+   "units": [
+    {
+     "code": "G2-M1A-U2",
+     "exam": "G2",
+     "label": "Major and Minor Dynasties of Andhradesa between the 11th and 16th Centuries A.D. - Socio-Religious and Economic Conditions, Growth of Telugu Language and Literature, Art and Architecture"
+    }
+   ],
+   "topics": [
+    "Tirumala Tirupati Devasthanams (TTD)"
+   ],
+   "angles": [],
+   "score": 45,
+   "band": "medium",
+   "why": {
+    "syllabus": 20,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   }
+  },
+  {
    "id": "77399940e9ed",
    "date": "2026-12-19",
    "pubDate": "2026-12-19",
@@ -440,6 +1848,58 @@
    "topics": [],
    "angles": [
     "Known as"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "d53d46159c44",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "18:53",
+   "title": "Christian community honours Vedic scholar, poet and educationists at pre-Xmas celebrations",
+   "summary": "",
+   "facts": [],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/telangana/christian-community-honours-vedic-scholar-poet-and-educationists-at-pre-xmas-celebrations/article71834922.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "History & Culture",
+   "subjects": [
+    "History & Culture",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-A1",
+     "exam": "G1",
+     "label": "Indus Valley Civilization, Vedic Age, Mahajanapadas, Jainism & Buddhism, Magadha, Mauryas, Foreign Invasions, Kushanas, Satavahanas, Sangam Age, Sungas, Gupta Empire"
+    },
+    {
+     "code": "G2-S1",
+     "exam": "G2",
+     "label": "Screening S1. Indian History"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Community"
    ],
    "score": 44,
    "band": "medium",
@@ -533,6 +1993,169 @@
     "ap": 0,
     "importance": 5,
     "reuse": 5
+   }
+  },
+  {
+   "id": "d2ed50dabb6e",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "title": "DRDO Seeks 11 Materials-Testing Systems for Jet Engine Development",
+   "summary": "DRDO’s Gas Turbine Research Establishment (GTRE) issued a tender on 17 December 2026 to procure 11 materials-testing systems for AMTL in Hyderabad.",
+   "facts": [
+    {
+     "angle": "Space / defence",
+     "text": "DRDO’s Gas Turbine Research Establishment (GTRE) issued a tender on 17 December 2026 to procure 11 materials-testing systems for AMTL in Hyderabad."
+    }
+   ],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/drdo-seeks-11-materials-testing-systems-for-jet-engine-development/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-F20",
+     "exam": "G1",
+     "label": "Technology in Space and Defence - Indian Space Programme, ISRO, Satellite Programmes, IRNSS, IRS, Defence and Academic Satellites, DRDO"
+    },
+    {
+     "code": "G2-M2B-U1",
+     "exam": "G2",
+     "label": "Technology Missions, Policies and Applications - National S&T Policy"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "DRDO"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   },
+   "digest": true
+  },
+  {
+   "id": "fbed52c52c15",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "16:44",
+   "title": "Essar Ports wins ₹8,000 cr bid for 769-acre logistics hub in Greater Noida",
+   "summary": "The company has received a Letter of Award from DMIC Integrated Industrial Township Greater Noida Ltd for developing, operating and maintaining the greenfield facility, spread across 769 acres",
+   "facts": [
+    {
+     "angle": "Award",
+     "text": "The company has received a Letter of Award from DMIC Integrated Industrial Township Greater Noida Ltd for developing, operating and maintaining the greenfield facility, spread across 769 acres"
+    }
+   ],
+   "source": "BusinessLine — Economy",
+   "sourceId": "bl-economy",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindubusinessline.com/economy/logistics/essar-ports-wins-8000-cr-bid-for-769-acre-logistics-hub-in-greater-noida/article71834857.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G1-D4",
+     "exam": "G1",
+     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Award"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "24ada50e65f4",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "16:03",
+   "title": "Falling energy prices could limit RBI rate hikes, ICICI Bank report says",
+   "summary": "The bank expects two additional 25-basis-point increases, while identifying global energy prices and monetary policy shifts as key variables",
+   "facts": [],
+   "source": "BusinessLine — Economy",
+   "sourceId": "bl-economy",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindubusinessline.com/economy/falling-energy-prices-could-limit-rbi-rate-hikes-icici-bank-report-says/article71834769.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C4",
+     "exam": "G1",
+     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
+    },
+    {
+     "code": "G2-M2A-U2",
+     "exam": "G2",
+     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "RBI"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
    }
   },
   {
@@ -638,6 +2261,204 @@
    "digest": true
   },
   {
+   "id": "e122a375c8e8",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "title": "Two Semiconductor Materials Makers Commit to Manufacturing in India",
+   "summary": "Two major semiconductor materials manufacturers committed to manufacturing in India after talks during Union Minister for Electronics and Information Technology Ashwini V",
+   "facts": [],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/two-semiconductor-materials-makers-commit-to-manufacturing-in-india/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-F19",
+     "exam": "G1",
+     "label": "Information and Communication Technology - Nature and Scope, ICT in Daily Life, ICT and Industry, ICT and Governance, Netiquettes, Cyber Security"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    },
+    {
+     "code": "G2-M2B-U1",
+     "exam": "G2",
+     "label": "Technology Missions, Policies and Applications - National S&T Policy"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Union Minister"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   },
+   "digest": true
+  },
+  {
+   "id": "6ddf96fddfe6",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "13:40",
+   "title": "Union Health Minister Shri J. P. Nadda addresses the 52nd Convocation of AIIMS, New Delhi",
+   "summary": "Young medical professionals must dedicate themselves to education and research and strengthen the culture of excellence across all AIIMS: Union Health Minister Shri J.P. Addressing the gathering, Shri Nadda underscored the pivotal role of AIIMS, New Delhi, in shaping India's healthcare landscape over the past eight decades.",
+   "facts": [
+    {
+     "angle": "Award",
+     "text": "The Union Health Minister congratulated the graduating students, their parents, faculty members and Lifetime Achievement Award recipients, acknowledging the dedication of generations of faculty members in establishing AIIMS, New Delhi, as a premier institution."
+    },
+    {
+     "angle": "Figures",
+     "text": "Recalling the COVID-19 pandemic, he lauded the contribution of the medical fraternity and highlighted that, under the leadership of Prime Minister Shri Narendra Modi, India developed two COVID-19 vaccines within nine months and administered 220 crore doses."
+    },
+    {
+     "angle": "Figures",
+     "text": "Highlighting the expansion of medical education in the country, Shri Nadda said that the number of medical colleges had increased from 387 to 863, while undergraduate medical seats had increased from around 51,000 to over 1.43 lakh and postgraduate medical seats from around 31,000 to over 91,000."
+    },
+    {
+     "angle": "Figures",
+     "text": "The Union Health Minister also referred to the Cabinet decision taken in 2025 to allocate ₹15,000 crore for the addition of 10,000 undergraduate and postgraduate medical seats by 2029."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Health and Family Welfare",
+   "alsoIn": [
+    "AIR News — National"
+   ],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351826&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment",
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-M2B-U3",
+     "exam": "G2",
+     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
+    },
+    {
+     "code": "G2-M2B-U5",
+     "exam": "G2",
+     "label": "Environment and Health - Global Warming, Climate Change, Acid Rain, Ozone Depletion, Ocean Acidification; International Initiatives and India's Role; Sustainable Development; Disease Burden, Epidemics and Pandemics; Healthcare Delivery and Public Health Initiatives"
+    },
+    {
+     "code": "G1-F19",
+     "exam": "G1",
+     "label": "Information and Communication Technology - Nature and Scope, ICT in Daily Life, ICT and Industry, ICT and Governance, Netiquettes, Cyber Security"
+    },
+    {
+     "code": "G2-M2B-U1",
+     "exam": "G2",
+     "label": "Technology Missions, Policies and Applications - National S&T Policy"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Health",
+    "AIIMS"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 5,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "2efbc53b6869",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "11:54",
+   "title": "Union Transport Ministry encouraging use of alternative material in highway construction: Gadkari",
+   "summary": "The ministry is encouraging the use of alternative and recycled material in highway construction, including plastic waste, municipal waste and others",
+   "facts": [],
+   "source": "BusinessLine — Economy",
+   "sourceId": "bl-economy",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindubusinessline.com/news/union-transport-ministry-encouraging-use-of-alternative-material-in-highway-construction-gadkari/article71834082.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography",
+    "Science, Tech & Environment",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-D4",
+     "exam": "G1",
+     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    },
+    {
+     "code": "G2-M2B-U4",
+     "exam": "G2",
+     "label": "Waste Management and Pollution Control - Solid Waste Classification and Disposal, Types of Environmental Pollution, Pollution Control and Regulation, Transgenics and their Regulation, Eco-Friendly Technologies, Bioremediation"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Construction"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
    "id": "cc9dc42653df",
    "date": "2026-12-19",
    "pubDate": "2026-12-19",
@@ -689,6 +2510,354 @@
     "reuse": 15
    },
    "digest": true
+  },
+  {
+   "id": "33bbf0f88fd9",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "18:31",
+   "title": "AP planning to set up Indian School of Energy: Gottipati Ravi Kumar",
+   "summary": "Speaking to media, Gottipati Ravi Kumar said Andhra Pradesh is becoming recognised as a key location for green hydrogen and is formulating strategies to attract large investments in the renewable energy field.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/ap-planning-to-set-up-indian-school-of-energy-gottipati-ravi-kumar-1153461",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-F21",
+     "exam": "G1",
+     "label": "Energy Requirement and Efficiency - India's Energy Needs and Deficit, Energy Resources and Dependence, Energy Policy, Government Policies and Programmes, Solar, Wind and Nuclear Energy"
+    },
+    {
+     "code": "G2-M2B-U2",
+     "exam": "G2",
+     "label": "Energy Management - Installed Capacities and Demand, National Energy Policy, National Policy on Biofuels, Bharat Stage Norms, Non-Renewable and Renewable Energy, New Initiatives in the Renewable Sector"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Hydrogen"
+   ],
+   "score": 42,
+   "band": "medium",
+   "why": {
+    "syllabus": 12,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "d922a7e2c187",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "12:31",
+   "title": "INDIAN NAVY ASSISTS MAURITIUS NATIONAL COAST GUARD IN ANTI-NARCOTICS OPERATION OFF MAURITIUS",
+   "summary": "19 DEC 2026 12:31PM by PIB Delhi In a coordinated anti-narcotics operation off Mauritius, INS Ikshak, with embarked Mauritius National Coast Guard (NCG) Commandos, recovered approximately 360 kg of crystal methamphetamine, valued at over Rs 500 crore , from a suspicious dhow.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "19 DEC 2026 12:31PM by PIB Delhi In a coordinated anti-narcotics operation off Mauritius, INS Ikshak, with embarked Mauritius National Coast Guard (NCG) Commandos, recovered approximately 360 kg of crystal methamphetamine, valued at over Rs 500 crore , from a suspicious dhow."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Defence",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351793&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography",
+    "Polity, Society & IR",
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-D4",
+     "exam": "G1",
+     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    }
+   ],
+   "topics": [
+    "Energy diplomacy in the Indian Ocean"
+   ],
+   "angles": [],
+   "score": 42,
+   "band": "medium",
+   "why": {
+    "syllabus": 22,
+    "angles": 0,
+    "ap": 0,
+    "importance": 5,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "fad22719203c",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "17:32",
+   "title": "North Tripura Wins Two Silver SKOCH Awards for Grassroots Governance",
+   "summary": "North Tripura district has received two Silver SKOCH Awards in recognition of its outstanding achievements in grassroots governance, public welfare and environmentally sustainable development. The awards were presented for innovative initiatives undertaken by two local administrative institutions.",
+   "facts": [],
+   "source": "AIR News — Regional",
+   "sourceId": "air-national",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/north-tripura-wins-two-silver-skoch-awards-for-grassroots-governance/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Current Affairs",
+   "subjects": [
+    "Current Affairs"
+   ],
+   "units": [
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    },
+    {
+     "code": "G1-C1",
+     "exam": "G1",
+     "label": "Basic Characteristics of the Indian Economy; Planning since Independence; NITI Aayog; Growth and Distributive Justice; HDI; Environmental Degradation; Sustainable Development"
+    },
+    {
+     "code": "G2-M1B-U10",
+     "exam": "G2",
+     "label": "Centralization vs Decentralization; Community Development Programme; Balwant Rai Mehta and Ashok Mehta Committees; 73rd and 74th Constitutional Amendment Acts and their Implementation"
+    },
+    {
+     "code": "G2-M2B-U5",
+     "exam": "G2",
+     "label": "Environment and Health - Global Warming, Climate Change, Acid Rain, Ozone Depletion, Ocean Acidification; International Initiatives and India's Role; Sustainable Development; Disease Burden, Epidemics and Pandemics; Healthcare Delivery and Public Health Initiatives"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Award",
+    "Reports"
+   ],
+   "score": 42,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 3,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "8987a9db91d7",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "18:05",
+   "title": "Essar Ports wins ₹8,000 crore multimodal logistics hub project in Dadri",
+   "summary": "Spread across 769 acres, the Greater Noida logistics hub will have an annual container handling capacity of 1.44 million TEUs, along with warehousing and cold storage facilities",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Spread across 769 acres, the Greater Noida logistics hub will have an annual container handling capacity of 1.44 million TEUs, along with warehousing and cold storage facilities"
+    }
+   ],
+   "source": "Business Standard",
+   "sourceId": "bs-top",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.business-standard.com/companies/news/essar-ports-wins-rs-8000-crore-multimodal-logistics-hub-dadri-greater-noida-126121900661_1.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-D4",
+     "exam": "G1",
+     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 41,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 0,
+    "ap": 0,
+    "importance": 2,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "0904fc76f2fd",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "16:43",
+   "title": "Telangana HC order rejects Vijaya Reddy’s contention, clears path for Khairatabad by-poll",
+   "summary": "In the backdrop of Telangana High Court pronounced on Saturday, the Election Commission of India has to take a call on conducting by-election in Khairatabad",
+   "facts": [],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [
+    "The Hindu — Telangana"
+   ],
+   "url": "https://www.thehindu.com/news/national/telangana/telangana-hc-order-rejects-vijaya-reddys-contention-clears-path-to-conduct-by-poll-in-khairatabad/article71834837.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M1B-U8",
+     "exam": "G2",
+     "label": "Distribution of Legislative and Executive Powers; Union-State Legislative, Administrative and Financial Relations; Constitutional Bodies; Human Rights Commission; RTI; Lokpal and Lok Ayukta"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [
+    "High Courts and judicial infrastructure"
+   ],
+   "angles": [
+    "Election Commission",
+    "High Court"
+   ],
+   "score": 41,
+   "band": "medium",
+   "why": {
+    "syllabus": 26,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "6f3aba7b4540",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "time": "11:56",
+   "title": "UNSC members fail to reach consensus on new Secretary-General, Catherine Pollard proposed for caretake role",
+   "summary": "Members of the United Nations Security Council failed to bring consensus over choosing a new UN Secretary-General and resolved to pick up a caretaker to oversee the organisation. This resolution was taken in view of the stepping down of Secretary-General António Guterres, whose tenure ends by the year’s end.",
+   "facts": [],
+   "source": "AIR News — International",
+   "sourceId": "air-international",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/unsc-members-fail-to-reach-consensus-on-new-secretary-general-catherine-pollard-proposed-for-caretake-role/",
+   "bucket": "international",
+   "scope": "international",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Ambassador",
+    "Resolution",
+    "Members",
+    "UN"
+   ],
+   "score": 40,
+   "band": "medium",
+   "why": {
+    "syllabus": 12,
+    "angles": 20,
+    "ap": 0,
+    "importance": 3,
+    "reuse": 5
+   }
   },
   {
    "id": "a14dab84cde4",
@@ -800,6 +2969,64 @@
    "digest": true
   },
   {
+   "id": "4c61837b6b94",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "title": "Abey George appointed director of Kerala Social Audit Society",
+   "summary": "Abey George, an associate professor at the Kerala Institute of Local Administration in Thrissur, has been appointed director of the Mahatma Gandhi NREGA Social Audit Soci",
+   "facts": [
+    {
+     "angle": "Appointed",
+     "text": "Abey George, an associate professor at the Kerala Institute of Local Administration in Thrissur, has been appointed director of the Mahatma Gandhi NREGA Social Audit Soci"
+    }
+   ],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/abey-george-appointed-director-of-kerala-social-audit-society/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "History & Culture",
+   "subjects": [
+    "History & Culture"
+   ],
+   "units": [
+    {
+     "code": "G1-A6",
+     "exam": "G1",
+     "label": "Mahatma Gandhi - Thoughts, Principles, Philosophy and Satyagrahas; Sardar Patel and Subhas Chandra Bose; Dr. B.R. Ambedkar; India after Independence and Reorganisation of States"
+    },
+    {
+     "code": "G2-S1",
+     "exam": "G2",
+     "label": "Screening S1. Indian History"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Administration",
+    "NREGA",
+    "Appointed"
+   ],
+   "score": 38,
+   "band": "low",
+   "why": {
+    "syllabus": 12,
+    "angles": 15,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 5
+   },
+   "digest": true
+  },
+  {
    "id": "a000f3f16294",
    "date": "2026-12-19",
    "pubDate": "2026-12-19",
@@ -832,6 +3059,57 @@
    "topics": [],
    "angles": [
     "Schemes"
+   ],
+   "score": 22,
+   "band": "low",
+   "why": {
+    "syllabus": 12,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 5
+   },
+   "digest": true
+  },
+  {
+   "id": "c182a0078655",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "title": "WII Satellite-Tags Two Olive Ridley Turtles Near Rushikulya",
+   "summary": "Two Olive Ridley turtles were reportedly satellite-tagged near Odisha’s Rushikulya estuary on 18 December 2026. The latest tagging brings the reported total there for 202",
+   "facts": [
+    {
+     "angle": "Space / defence",
+     "text": "Two Olive Ridley turtles were reportedly satellite-tagged near Odisha’s Rushikulya estuary on 18 December 2026."
+    }
+   ],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/wii-satellite-tags-two-olive-ridley-turtles-near-rushikulya/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-M2B-U3",
+     "exam": "G2",
+     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Satellite"
    ],
    "score": 22,
    "band": "low",
@@ -901,6 +3179,344 @@
    "digest": true
   },
   {
+   "id": "f4880a9ce4d0",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "title": "Centre Proposes ₹33,500 Crore Scheme for Aircraft Manufacturing",
+   "summary": "The Civil Aviation Ministry has proposed a ₹33,500-crore incentive scheme to encourage airlines and aircraft lessors to buy Indian-made passenger aircraft.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "The Civil Aviation Ministry has proposed a ₹33,500-crore incentive scheme to encourage airlines and aircraft lessors to buy Indian-made passenger aircraft."
+    }
+   ],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/centre-proposes-%e2%82%b933500-crore-scheme-for-aircraft-manufacturing/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 19,
+   "band": "low",
+   "why": {
+    "syllabus": 12,
+    "angles": 0,
+    "ap": 0,
+    "importance": 2,
+    "reuse": 5
+   },
+   "digest": true
+  },
+  {
+   "id": "a65028397203",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "title": "Japan Commits ₹6,624.22 Crore Loan for Delhi Metro Phase 5A",
+   "summary": "India and Japan signed a &yen;111.949 billion yen loan agreement, worth about ₹6,624.22 crore, for Delhi Metro Phase 5A (I) on December 18, 2026.",
+   "facts": [
+    {
+     "angle": "Agreement / MoU",
+     "text": "India and Japan signed a &yen;111.949 billion yen loan agreement, worth about ₹6,624.22 crore, for Delhi Metro Phase 5A (I) on December 18, 2026."
+    }
+   ],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/japan-commits-%e2%82%b96624-22-crore-loan-for-delhi-metro-phase-5a/",
+   "bucket": "international",
+   "scope": "international",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [],
+   "topics": [
+    "India-Japan relations"
+   ],
+   "angles": [
+    "Agreement"
+   ],
+   "score": 19,
+   "band": "low",
+   "why": {
+    "syllabus": 8,
+    "angles": 5,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 0
+   },
+   "digest": true
+  },
+  {
+   "id": "45bb8b27fd01",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "title": "Rajasthan receives NAKSHA Promising Performer Award, ranks first in plot verification",
+   "summary": "Rajasthan received the NAKSHA Promising Performer Award from the Department of Land Resources under the Union Ministry of Rural Development.",
+   "facts": [
+    {
+     "angle": "Award",
+     "text": "Rajasthan received the NAKSHA Promising Performer Award from the Department of Land Resources under the Union Ministry of Rural Development."
+    }
+   ],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/rajasthan-receives-naksha-promising-performer-award-ranks-first-in-plot-verification/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C2",
+     "exam": "G1",
+     "label": "National Income and its Concepts; India's National Accounts; Demographic Issues; Poverty and Inequalities; Occupational Structure and Unemployment; Employment and Poverty Eradication Schemes; Rural and Urban Development"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Award",
+    "Rank"
+   ],
+   "score": 18,
+   "band": "low",
+   "why": {
+    "syllabus": 6,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 2
+   },
+   "digest": true
+  },
+  {
+   "id": "a10966adcc22",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "title": "BRICS Sherpas Meet in Jaipur Ahead of China Chairship Handover",
+   "summary": "The fourth BRICS Sherpas and Sous-Sherpas meeting opened in Jaipur on December 19, chaired by India’s BRICS Sherpa Rudrendra Tandon.",
+   "facts": [],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/brics-sherpas-meet-in-jaipur-ahead-of-china-chairship-handover/",
+   "bucket": "international",
+   "scope": "international",
+   "ap": false,
+   "exams": [
+    "G1"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 17,
+   "band": "low",
+   "why": {
+    "syllabus": 12,
+    "angles": 0,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 5
+   },
+   "digest": true
+  },
+  {
+   "id": "b4b2ad425e4d",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "title": "Child Rights Commission Proposes Curbs on Social Media and AI",
+   "summary": "The National Commission for Protection of Child Rights released draft guidelines for public consultation on 18 December 2026. They propose age-based safeguards for social",
+   "facts": [
+    {
+     "angle": "Report / committee",
+     "text": "The National Commission for Protection of Child Rights released draft guidelines for public consultation on 18 December 2026."
+    }
+   ],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/child-rights-commission-proposes-curbs-on-social-media-and-ai/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 17,
+   "band": "low",
+   "why": {
+    "syllabus": 12,
+    "angles": 0,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 5
+   },
+   "digest": true
+  },
+  {
+   "id": "969cd427594e",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "title": "IIT Kharagpur and BPR&D sign MoU on AI research for police modernisation",
+   "summary": "IIT Kharagpur and the Bureau of Police Research and Development (BPR&amp;D), under the Union Ministry of Home Affairs, signed a memorandum of understanding in New Delhi t",
+   "facts": [
+    {
+     "angle": "Agreement / MoU",
+     "text": "IIT Kharagpur and the Bureau of Police Research and Development (BPR&amp;D), under the Union Ministry of Home Affairs, signed a memorandum of understanding in New Delhi t"
+    }
+   ],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/iit-kharagpur-and-bprd-sign-mou-on-ai-research-for-police-modernisation/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-F18",
+     "exam": "G1",
+     "label": "Science and Technology - Nature and Scope, Relevance to Daily Life, National S&T Policy"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "IIT"
+   ],
+   "score": 17,
+   "band": "low",
+   "why": {
+    "syllabus": 6,
+    "angles": 5,
+    "ap": 0,
+    "importance": 4,
+    "reuse": 2
+   },
+   "digest": true
+  },
+  {
+   "id": "de9927e754af",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "title": "Chhattisgarh ranks second in national foodgrain management ranking for November 2026",
+   "summary": "Chhattisgarh ranked second among 36 states and Union Territories in the Union Department of Food and Public Distribution&rsquo;s foodgrain management ranking for November",
+   "facts": [
+    {
+     "angle": "Index / rank",
+     "text": "Chhattisgarh ranked second among 36 states and Union Territories in the Union Department of Food and Public Distribution&rsquo;s foodgrain management ranking for November"
+    }
+   ],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/chhattisgarh-ranks-second-in-national-foodgrain-management-ranking-for-november-2026/",
+   "bucket": "dynamic",
+   "scope": "dynamic",
+   "ap": false,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Current Affairs",
+   "subjects": [
+    "Current Affairs"
+   ],
+   "units": [],
+   "topics": [],
+   "angles": [
+    "Rank",
+    "States",
+    "Ranking"
+   ],
+   "score": 15,
+   "band": "low",
+   "why": {
+    "syllabus": 0,
+    "angles": 15,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 0
+   },
+   "digest": true
+  },
+  {
    "id": "27bf0d1195a7",
    "date": "2026-12-19",
    "pubDate": "2026-12-19",
@@ -936,6 +3552,59 @@
     "ap": 0,
     "importance": 6,
     "reuse": 0
+   },
+   "digest": true
+  },
+  {
+   "id": "4610a13561fb",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "title": "Nagarathna Set to Become India’s First Woman CJI in 2027",
+   "summary": "Nagarathna is expected to become India’s first woman Chief Justice of India (CJI) in September 2027. Her scheduled retirement on 29 October 2027 would leave",
+   "facts": [
+    {
+     "angle": "Firsts / records",
+     "text": "Nagarathna is expected to become India’s first woman Chief Justice of India (CJI) in September 2027."
+    }
+   ],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/nagarathna-set-to-become-indias-first-woman-cji-in-2027/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [
+    "Supreme Court and judicial review"
+   ],
+   "angles": [
+    "Chief Justice"
+   ],
+   "score": 15,
+   "band": "low",
+   "why": {
+    "syllabus": 8,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 2
    },
    "digest": true
   },
@@ -1081,6 +3750,94 @@
    "digest": true
   },
   {
+   "id": "782af2931aab",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "title": "Odisha Cabinet approves five proposals from four departments, including virtual classrooms",
+   "summary": "The Odisha Cabinet approved five proposals from four departments at its 51st meeting. The proposals covered the Housing and Urban Development Department, School and Mass",
+   "facts": [
+    {
+     "angle": "Cabinet decision",
+     "text": "The Odisha Cabinet approved five proposals from four departments at its 51st meeting."
+    }
+   ],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/odisha-cabinet-approves-five-proposals-from-four-departments-including-virtual-classrooms/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C2",
+     "exam": "G1",
+     "label": "National Income and its Concepts; India's National Accounts; Demographic Issues; Poverty and Inequalities; Occupational Structure and Unemployment; Employment and Poverty Eradication Schemes; Rural and Urban Development"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 14,
+   "band": "low",
+   "why": {
+    "syllabus": 6,
+    "angles": 0,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 2
+   },
+   "digest": true
+  },
+  {
+   "id": "9f650e80b535",
+   "date": "2026-12-19",
+   "pubDate": "2026-12-19",
+   "title": "Rare Ethiopian Water Mouse May Have Reappeared After 100 Years",
+   "summary": "Researchers in Ethiopia captured three rodents in October 2026 that appear to be the rare Ethiopian water mouse, Nilopegamys plumbeus.",
+   "facts": [],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/rare-ethiopian-water-mouse-may-have-reappeared-after-100-years/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment"
+   ],
+   "units": [],
+   "topics": [],
+   "angles": [
+    "Years",
+    "Found in"
+   ],
+   "score": 14,
+   "band": "low",
+   "why": {
+    "syllabus": 4,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 0
+   },
+   "digest": true
+  },
+  {
    "id": "a46dbecdf673",
    "date": "2026-12-19",
    "pubDate": "2026-12-19",
@@ -1121,15 +3878,15 @@
    "digest": true
   },
   {
-   "id": "b2f42c2329f4",
+   "id": "8bcd72bd7b06",
    "date": "2026-12-19",
    "pubDate": "2026-12-19",
-   "title": "Amit Shah to Chair Ministerial Group for Ahmedabad 2030 Commonwealth Games",
-   "summary": "Union Home Minister Amit Shah was appointed chair of the Group of Ministers overseeing Ahmedabad’s 2030 Commonwealth Games on December 17, 2026.",
+   "title": "India Calls for Urgent UN Security Council Reform",
+   "summary": "India called for urgent reform of the United Nations Security Council at a UN80 Initiative briefing on December 18, 2026. First Secretary Shivani Gupta said a more repres",
    "facts": [
     {
-     "angle": "Appointed",
-     "text": "Union Home Minister Amit Shah was appointed chair of the Group of Ministers overseeing Ahmedabad’s 2030 Commonwealth Games on December 17, 2026."
+     "angle": "Firsts / records",
+     "text": "First Secretary Shivani Gupta said a more repres"
     }
    ],
    "source": "GKToday",
@@ -1137,400 +3894,34 @@
    "official": false,
    "ministry": "",
    "alsoIn": [],
-   "url": "https://www.gktoday.in/amit-shah-to-chair-ministerial-group-for-ahmedabad-2030-commonwealth-games/",
-   "bucket": "national",
-   "scope": "national",
+   "url": "https://www.gktoday.in/india-calls-for-urgent-un-security-council-reform/",
+   "bucket": "international",
+   "scope": "international",
    "ap": false,
    "exams": [
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Appointed"
-   ],
-   "score": 11,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 5,
-    "ap": 0,
-    "importance": 6,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "61435f12e44c",
-   "date": "2026-12-19",
-   "pubDate": "2026-12-19",
-   "title": "Garhwal Central University awards 53 gold medals and 53 PhD degrees at convocation",
-   "summary": "Hemvati Nandan Bahuguna Garhwal University held its 13th convocation at the Swami Manmathan Auditorium on its Chauras campus in Srinagar Garhwal.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/garhwal-central-university-awards-53-gold-medals-and-53-phd-degrees-at-convocation/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "University",
-    "Award"
-   ],
-   "score": 10,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 10,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "83781bf09bf4",
-   "date": "2026-12-19",
-   "pubDate": "2026-12-19",
-   "title": "CERT-In Completes Cyber NidhiNetra-2026 Drill",
-   "summary": "The Indian Computer Emergency Response Team (CERT-In) announced on 17 December 2026 that it had completed Cyber NidhiNetra-2026, a technical cyber drill for the banking,",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/cert-in-completes-cyber-nidhinetra-2026-drill/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Emergency"
-   ],
-   "score": 9,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "5ab81416cc61",
-   "date": "2026-12-19",
-   "pubDate": "2026-12-19",
-   "title": "China Launches Taijing-6 Earth-Observation Satellite",
-   "summary": "China launched the Taijing-6 Earth-observation satellite on December 16, 2026. Built by Beijing MinoSpace, the satellite uses synthetic-aperture radar (SAR) and is design",
-   "facts": [
-    {
-     "angle": "Scheme / launch",
-     "text": "China launched the Taijing-6 Earth-observation satellite on December 16, 2026."
-    },
-    {
-     "angle": "Space / defence",
-     "text": "Built by Beijing MinoSpace, the satellite uses synthetic-aperture radar (SAR) and is design"
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/china-launches-taijing-6-earth-observation-satellite/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Science, Tech & Environment",
-   "subjects": [
-    "Science, Tech & Environment"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Satellite"
-   ],
-   "score": 9,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "543a4740c49d",
-   "date": "2026-12-19",
-   "pubDate": "2026-12-19",
-   "title": "Important Optical Properties and Applications of Materials",
-   "summary": "Optical properties describe how materials transmit, reflect, absorb, refract and scatter light. Understanding these interactions helps researchers design wavelength-selec",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/important-optical-properties-and-applications-of-materials/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy",
-    "Science, Tech & Environment"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Applications"
-   ],
-   "score": 9,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "40e9b445e45c",
-   "date": "2026-12-19",
-   "pubDate": "2026-12-19",
-   "title": "Important Personalities in the Revival of Indian Arts",
-   "summary": "The revival of Indian classical arts involved performers, educators and institution-builders who brought traditional forms into new systems of teaching and public present",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "The revival of Indian classical arts involved performers, educators and institution-builders who brought traditional forms into new systems of teaching and public present"
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/important-personalities-in-the-revival-of-indian-arts/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "PERSONALITIES"
-   ],
-   "score": 9,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "f9fbbb2c8050",
-   "date": "2026-12-19",
-   "pubDate": "2026-12-19",
-   "title": "Nandankanan Zoo Receives 77 Animals from Vantara",
-   "summary": "Nandankanan Zoological Park in Odisha has received 77 animals belonging to 17 species from Gujarat-based Radhe Krishna Temple Elephant Welfare Trust, popularly known as V",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/nandankanan-zoo-receives-77-animals-from-vantara/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
+    "G1",
     "G2"
    ],
    "subject": "Polity, Society & IR",
    "subjects": [
     "Polity, Society & IR"
    ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Known as"
-   ],
-   "score": 9,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "c7351d1fc0f6",
-   "date": "2026-12-19",
-   "pubDate": "2026-12-19",
-   "title": "SKUAST-Jammu unveils Vision 2036 with targets for farm technologies and enterprises",
-   "summary": "Sher-e-Kashmir University of Agricultural Sciences and Technology (SKUAST), Jammu, unveiled Vision 2036 under the guiding principle &ldquo;Research to Result&rdquo;.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/skuast-jammu-unveils-vision-2036-with-targets-for-farm-technologies-and-enterprises/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Science, Tech & Environment",
-   "subjects": [
-    "Science, Tech & Environment"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "University"
-   ],
-   "score": 9,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "65bc7ee748b2",
-   "date": "2026-12-19",
-   "pubDate": "2026-12-19",
-   "title": "Vikram-1 Thrusters Complete Testing for Rocket’s Second Flight",
-   "summary": "Skyroot Aerospace reported on 16 December 2026 that the Raman Mini attitude-control thrusters for its Vikram-1 rocket had completed acceptance testing for the vehicle’s s",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/vikram-1-thrusters-complete-testing-for-rockets-second-flight/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Rocket"
-   ],
-   "score": 9,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "09c361fa15e9",
-   "date": "2026-12-19",
-   "pubDate": "2026-12-19",
-   "title": "B.E.T.I. Campaign Targets Women’s Skills, Jobs and Entrepreneurship",
-   "summary": "The Ministry of Skill Development and Entrepreneurship (MSDE) launched the B.E.T.I. (Building Employability Through Inclusion) campaign on 17 December 2026.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/b-e-t-i-campaign-targets-womens-skills-jobs-and-entrepreneurship/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy",
-    "Polity, Society & IR",
-    "Science, Tech & Environment"
-   ],
    "units": [
     {
-     "code": "G1-C2",
+     "code": "G1-B6",
      "exam": "G1",
-     "label": "National Income and its Concepts; India's National Accounts; Demographic Issues; Poverty and Inequalities; Occupational Structure and Unemployment; Employment and Poverty Eradication Schemes; Rural and Urban Development"
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
     }
    ],
    "topics": [],
-   "angles": [],
-   "score": 8,
+   "angles": [
+    "UN"
+   ],
+   "score": 13,
    "band": "low",
    "why": {
     "syllabus": 6,
-    "angles": 0,
+    "angles": 5,
     "ap": 0,
     "importance": 0,
     "reuse": 2
@@ -1538,361 +3929,45 @@
    "digest": true
   },
   {
-   "id": "ea59e8730606",
+   "id": "61c8a48ef59b",
    "date": "2026-12-19",
    "pubDate": "2026-12-19",
-   "title": "Centre Approves ₹993 Crore Assistance for 59 Biogas Projects",
-   "summary": "On 16 December 2026, the Ministry of Petroleum and Natural Gas gave in-principle approval for ₹993.25 crore in capital assistance to 59 compressed-biogas projects across",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "On 16 December 2026, the Ministry of Petroleum and Natural Gas gave in-principle approval for ₹993.25 crore in capital assistance to 59 compressed-biogas projects across"
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/centre-approves-%e2%82%b9993-crore-assistance-for-59-biogas-projects/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [],
-   "score": 6,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 0,
-    "ap": 0,
-    "importance": 2,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "949428c69e76",
-   "date": "2026-12-19",
-   "pubDate": "2026-12-19",
-   "title": "Ahmedabad 2030 Adds Five Sports to Commonwealth Games Programme",
-   "summary": "Commonwealth Sport confirmed archery, badminton, shooting, squash and wrestling for the 2030 Commonwealth Games in Amdavad (Ahmedabad) on 16 December 2026.",
+   "title": "PSPCL proposes no power tariff increase in Punjab for 2027–28",
+   "summary": "Punjab State Power Corporation Limited (PSPCL) has proposed continuing the existing electricity tariff structure for 2027&ndash;28 in its Annual Revenue Requirement petit",
    "facts": [],
    "source": "GKToday",
    "sourceId": "gktoday",
    "official": false,
    "ministry": "",
    "alsoIn": [],
-   "url": "https://www.gktoday.in/ahmedabad-2030-adds-five-sports-to-commonwealth-games-programme/",
+   "url": "https://www.gktoday.in/pspcl-proposes-no-power-tariff-increase-in-punjab-for-2027-28/",
    "bucket": "national",
    "scope": "national",
    "ap": false,
    "exams": [
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Badminton"
-   ],
-   "score": 5,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "5a58177daef3",
-   "date": "2026-12-19",
-   "pubDate": "2026-12-19",
-   "title": "FDA Approves Glemway, Weekly Semaglutide–Cagrilintide Injection for Weight Management",
-   "summary": "The U.S. Food and Drug Administration (FDA) approved Glemway on December 17, 2026, for weight reduction and long-term weight maintenance in eligible adults.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/fda-approves-glemway-weekly-semaglutide-cagrilintide-injection-for-weight-management/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Administration"
-   ],
-   "score": 5,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "fd8de3c882db",
-   "date": "2026-12-19",
-   "pubDate": "2026-12-19",
-   "title": "Amit Shah lays foundation stone for ₹10-crore recycling plant in Bhiwani",
-   "summary": "Amit Shah laid the foundation stone for an integrated resource recovery and recycling plant in Bhiwani, Haryana, through a video conference from New Delhi on 17 December",
-   "facts": [
-    {
-     "angle": "Summit / exercise",
-     "text": "Amit Shah laid the foundation stone for an integrated resource recovery and recycling plant in Bhiwani, Haryana, through a video conference from New Delhi on 17 December"
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/amit-shah-lays-foundation-stone-for-%e2%82%b910-crore-recycling-plant-in-bhiwani/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [],
-   "score": 4,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "f2c777d0fb78",
-   "date": "2026-12-19",
-   "pubDate": "2026-12-19",
-   "title": "Injured Kashmir Markhor Rescued Near Line of Control in Uri",
-   "summary": "Wildlife staff and police rescued an injured adult male Kashmir markhor near Silikot village in Uri, Baramulla district, Jammu and Kashmir, on 18 December 2026.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/injured-kashmir-markhor-rescued-near-line-of-control-in-uri/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
     "G2"
    ],
    "subject": "Science, Tech & Environment",
    "subjects": [
     "Science, Tech & Environment"
    ],
-   "units": [],
-   "topics": [],
-   "angles": [],
-   "score": 4,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "78dc13fdbac4",
-   "date": "2026-12-19",
-   "pubDate": "2026-12-19",
-   "title": "Defence Ministry Revises Financial Approval Powers",
-   "summary": "Defence Minister Rajnath Singh released the revised Delegation of Financial Powers of the Ministry of Defence, or DFPM-2026, on December 17, 2026.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/defence-ministry-revises-financial-approval-powers/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [],
-   "score": 0,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "eb441dcfdcba",
-   "date": "2026-12-19",
-   "pubDate": "2026-12-19",
-   "title": "President Murmu Inaugurates Kalakshetra’s 73rd Annual Arts Festival",
-   "summary": "President Droupadi Murmu inaugurated the Kalakshetra Foundation’s 73rd Annual Arts Festival in Chennai on December 17, 2026. The occasion also marked the foundation’s 90t",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/president-murmu-inaugurates-kalakshetras-73rd-annual-arts-festival/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [],
-   "score": 0,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "8b77ccbfcc59",
-   "date": "2026-12-19",
-   "pubDate": "2026-12-19",
-   "title": "Russia Receives New Su-30SM2 Fighters for Its Aerospace Forces",
-   "summary": "Russia received a new batch of Su-30SM2 multirole fighters in December 2026, the first batch intended for the Russian Aerospace Forces that year.",
-   "facts": [
+   "units": [
     {
-     "angle": "Firsts / records",
-     "text": "Russia received a new batch of Su-30SM2 multirole fighters in December 2026, the first batch intended for the Russian Aerospace Forces that year."
+     "code": "G2-M2B-U2",
+     "exam": "G2",
+     "label": "Energy Management - Installed Capacities and Demand, National Energy Policy, National Policy on Biofuels, Bharat Stage Norms, Non-Renewable and Renewable Energy, New Initiatives in the Renewable Sector"
     }
    ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/russia-receives-new-su-30sm2-fighters-for-its-aerospace-forces/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
    "topics": [],
    "angles": [],
-   "score": 0,
+   "score": 12,
    "band": "low",
    "why": {
-    "syllabus": 0,
+    "syllabus": 6,
     "angles": 0,
     "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "933fc8f91899",
-   "date": "2026-12-19",
-   "pubDate": "2026-12-19",
-   "title": "Six male lesser floricans recorded in parts of Ajmer and Sojat in 2026",
-   "summary": "Six male lesser floricans were recorded in parts of Ajmer and Sojat in 2026. The bird also occurred in grasslands and farmland in Rajasthan, including sightings in Barmer",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/six-male-lesser-floricans-recorded-in-parts-of-ajmer-and-sojat-in-2026/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [],
-   "score": 0,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
+    "importance": 4,
+    "reuse": 2
    },
    "digest": true
   }
