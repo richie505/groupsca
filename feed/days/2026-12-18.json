@@ -1,12 +1,12 @@
 {
  "version": 1,
  "date": "2026-12-18",
- "updated": "2026-12-18T21:28:47.878Z",
+ "updated": "2026-12-19T05:54:04.417Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 844,
+   "found": 847,
    "error": null
   },
   {
@@ -36,25 +36,25 @@
   {
    "id": "ie-india",
    "name": "Indian Express — India",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "ie-explained",
    "name": "Indian Express — Explained",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "toi-india",
    "name": "Times of India — India",
-   "found": 20,
+   "found": 19,
    "error": null
   },
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 47,
+   "found": 46,
    "error": null
   },
   {
@@ -96,8 +96,8 @@
   {
    "id": "ie-economy",
    "name": "Indian Express — Economy",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "mint-news",
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 5,
+   "found": 7,
    "error": null
   },
   {
@@ -168,26 +168,26 @@
   {
    "id": "hans-ap",
    "name": "The Hans India — Andhra Pradesh",
-   "found": 58,
+   "found": 60,
    "error": null
   },
   {
    "id": "sakshi",
    "name": "Sakshi",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 10,
+   "error": null
   },
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 122,
+   "found": 169,
    "error": null
   },
   {
    "id": "ie-hyderabad",
    "name": "Indian Express — Hyderabad",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "hindu-telangana",
@@ -204,8 +204,8 @@
   {
    "id": "affairscloud",
    "name": "AffairsCloud",
-   "found": 0,
-   "error": "timed out"
+   "found": 15,
+   "error": null
   }
  ],
  "items": [
@@ -270,6 +270,60 @@
     "importance": 6,
     "reuse": 15
    }
+  },
+  {
+   "id": "ee6beaba8ea3",
+   "date": "2026-12-18",
+   "pubDate": "2026-12-19",
+   "time": "04:09",
+   "title": "అమరావతి రైల్వే లైన్‌ ప్రాజెక్ట్‌కు భూసేకరణ నోటిఫికేషన్‌",
+   "summary": "",
+   "facts": [],
+   "source": "Eenadu — Andhra Pradesh",
+   "sourceId": "eenadu-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/general/1799/126230927",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G1-C5",
+     "exam": "G1",
+     "label": "Andhra Pradesh Economy after Bifurcation (2014) and the A.P. Reorganisation Act, 2014 - Economic Issues, Central Assistance, Special Status and the Controversy"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Notification",
+    "Rail"
+   ],
+   "score": 73,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 20,
+    "importance": 4,
+    "reuse": 15
+   },
+   "lang": "te"
   },
   {
    "id": "d4a51b8f1b5d",
@@ -4469,6 +4523,52 @@
    }
   },
   {
+   "id": "5f55cfc6c60d",
+   "date": "2026-12-18",
+   "pubDate": "2026-12-19",
+   "time": "04:59",
+   "title": "శ్రీసిటీ తరహాలో నాయుడుపేట క్లస్టర్‌ పరిధిలో మరో పారిశ్రామిక నగరం.. ఏర్పాటుకు ప్రతిపాదన",
+   "summary": "",
+   "facts": [],
+   "source": "Eenadu — Andhra Pradesh",
+   "sourceId": "eenadu-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/another-industrial-city-similar-to-sri-city-to-be-developed-within-the-naidupeta-cluster/1799/126230772",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U5",
+     "exam": "G2",
+     "label": "Agriculture and Allied, Industrial and Services Sectors of Andhra Pradesh - Production Trends, Cropping Pattern, Rural Credit, Agricultural Marketing, Schemes, Industry Policy and Incentives, MSMEs, Industrial Corridors, IT and Electronics"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Established"
+   ],
+   "score": 46,
+   "band": "medium",
+   "why": {
+    "syllabus": 12,
+    "angles": 5,
+    "ap": 20,
+    "importance": 4,
+    "reuse": 5
+   },
+   "lang": "te"
+  },
+  {
    "id": "3a0d05054445",
    "date": "2026-12-18",
    "pubDate": "2026-12-18",
@@ -4512,6 +4612,62 @@
    ],
    "topics": [
     "ISRO and the space programme"
+   ],
+   "angles": [],
+   "score": 45,
+   "band": "medium",
+   "why": {
+    "syllabus": 30,
+    "angles": 0,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "f6188cfee02c",
+   "date": "2026-12-18",
+   "pubDate": "2026-12-18",
+   "time": "14:39",
+   "title": "Mekedatu survey, project in Amrabad reserve among proposals recommended by wildlife panel",
+   "summary": "",
+   "facts": [
+    {
+     "angle": "Report / committee",
+     "text": "Mekedatu survey, project in Amrabad reserve among proposals recommended by wildlife panel"
+    }
+   ],
+   "source": "Indian Express — India",
+   "sourceId": "ie-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://indianexpress.com/article/india/nbwl-mekedatu-survey-tadoba-tiger-corridor-amrabd-dindi-reservoir-11011393/",
+   "bucket": "dynamic",
+   "scope": "dynamic",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-F22",
+     "exam": "G1",
+     "label": "Environmental Science - Issues and Concerns, Legal Aspects and Treaties, Biodiversity, Climate Change, Forest and Wildlife, Pollution, Disaster Management, Biotechnology and Nanotechnology, Genetic Engineering, Health and Environment"
+    },
+    {
+     "code": "G2-M2B-U3",
+     "exam": "G2",
+     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
+    }
+   ],
+   "topics": [
+    "Wildlife and forest governance"
    ],
    "angles": [],
    "score": 45,
@@ -4709,62 +4865,6 @@
    }
   },
   {
-   "id": "9211dfd77895",
-   "date": "2026-12-18",
-   "pubDate": "2026-12-18",
-   "time": "21:23",
-   "title": "Who is KM Nataraj? SC Collegium recommends Additional Solicitor General for elevation as apex court judge",
-   "summary": "The Supreme Court Collegium has recommended senior advocate and Additional Solicitor General KM Nataraj for appointment as a Supreme Court judge. The proposal, made at a December 18 meeting, awaits Central Government approval. If appointed, Nataraj would join the court directly from the Bar.",
-   "facts": [
-    {
-     "angle": "Appointed",
-     "text": "If appointed, Nataraj would join the court directly from the Bar."
-    }
-   ],
-   "source": "Mint — News",
-   "sourceId": "mint-news",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.livemint.com/news/india/who-is-km-nataraj-sc-collegium-recommends-additional-solicitor-general-for-elevation-as-apex-court-judge-11797606115313.html",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR"
-   ],
-   "units": [
-    {
-     "code": "G2-M1B-U7",
-     "exam": "G2",
-     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
-    }
-   ],
-   "topics": [
-    "Supreme Court and judicial review"
-   ],
-   "angles": [
-    "Collegium",
-    "Supreme court",
-    "SC",
-    "Appointed"
-   ],
-   "score": 45,
-   "band": "medium",
-   "why": {
-    "syllabus": 14,
-    "angles": 20,
-    "ap": 0,
-    "importance": 6,
-    "reuse": 5
-   }
-  },
-  {
    "id": "0d0b7448ee31",
    "date": "2026-12-18",
    "pubDate": "2026-12-18",
@@ -4861,6 +4961,141 @@
    }
   },
   {
+   "id": "14bf511795d8",
+   "date": "2026-12-18",
+   "pubDate": "2026-12-19",
+   "time": "03:45",
+   "title": "Vijayawada rly division steps up energy conservation drive",
+   "summary": "As part of the observance, Divisional Railway Manager (DRM) Mohit Sonakiya administered the Energy Conservation Pledge to officers and staff at the Divisional Headquarters",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/vijayawada-rly-division-steps-up-energy-conservation-drive-1153320",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G2-M2B-U3",
+     "exam": "G2",
+     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "headquarters"
+   ],
+   "score": 42,
+   "band": "medium",
+   "why": {
+    "syllabus": 12,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "46dfb7ed01e7",
+   "date": "2026-12-18",
+   "pubDate": "2026-12-19",
+   "time": "04:37",
+   "title": "పేదలకు సంక్షేమ పథకాలే కాదు.. మెరుగైన జీవన ప్రమాణాలూ అందేలా చూడాలి",
+   "summary": "",
+   "facts": [],
+   "source": "Eenadu — Andhra Pradesh",
+   "sourceId": "eenadu-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/along-with-welfare-schemes-the-poor-also-should-have-access-to-a-better-standard-of-living/1799/126230792",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Scheme"
+   ],
+   "score": 42,
+   "band": "medium",
+   "why": {
+    "syllabus": 12,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   },
+   "lang": "te"
+  },
+  {
+   "id": "cd404d5dee0b",
+   "date": "2026-12-18",
+   "pubDate": "2026-12-19",
+   "time": "04:29",
+   "title": "‘ఆకాశ్‌’కు రూ.600 కోట్లు వెచ్చిస్తే.. రూ.43,700 కోట్ల ఆదాయం వచ్చింది",
+   "summary": "",
+   "facts": [],
+   "source": "Eenadu — Andhra Pradesh",
+   "sourceId": "eenadu-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/general/1799/126230854",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U4",
+     "exam": "G2",
+     "label": "Structure of the Andhra Pradesh Economy and Public Finance - GSDP and Sectoral Contribution, Per Capita Income, State Revenue, Expenditure, Debt, Central Assistance, External Assistance, Recent AP Budget"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 41,
+   "band": "medium",
+   "why": {
+    "syllabus": 12,
+    "angles": 0,
+    "ap": 20,
+    "importance": 4,
+    "reuse": 5
+   },
+   "lang": "te"
+  },
+  {
    "id": "4f0b85660a63",
    "date": "2026-12-18",
    "pubDate": "2026-12-19",
@@ -4944,6 +5179,51 @@
     "ap": 20,
     "importance": 0,
     "reuse": 5
+   }
+  },
+  {
+   "id": "3a841382c2d7",
+   "date": "2026-12-18",
+   "pubDate": "2026-12-19",
+   "time": "05:00",
+   "title": "TTD to procure 500 indigenous cows to boost ghee production",
+   "summary": "Approves Rs 7.50 crore for procuring milch cows through NDDB Dairy services",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Approves Rs 7.50 crore for procuring milch cows through NDDB Dairy services"
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/tirupathi/ttd-to-procure-500-indigenous-cows-to-boost-ghee-production-1153329",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [],
+   "topics": [],
+   "angles": [
+    "Services",
+    "Indigenous"
+   ],
+   "score": 36,
+   "band": "low",
+   "why": {
+    "syllabus": 4,
+    "angles": 10,
+    "ap": 20,
+    "importance": 2,
+    "reuse": 0
    }
   },
   {
