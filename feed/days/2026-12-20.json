@@ -1,12 +1,12 @@
 {
  "version": 1,
  "date": "2026-12-20",
- "updated": "2026-12-20T17:36:36.487Z",
+ "updated": "2026-12-20T20:57:27.234Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 883,
+   "found": 885,
    "error": null
   },
   {
@@ -54,7 +54,7 @@
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 47,
+   "found": 48,
    "error": null
   },
   {
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 9,
+   "found": 4,
    "error": null
   },
   {
@@ -180,7 +180,7 @@
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 160,
+   "found": 102,
    "error": null
   },
   {
@@ -848,6 +848,61 @@
     "angles": 10,
     "ap": 0,
     "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "84b9a9d71865",
+   "date": "2026-12-20",
+   "pubDate": "2026-12-20",
+   "time": "23:08",
+   "title": "India at historic juncture with women’s reservation and trade deals: PM Modi",
+   "summary": "‘Next 25 years crucial for BJP,’ says Prime Minister Modi as he urges party to embrace new ideas; calls trade agreements an opportunity for Indian economy to grow multifold in coming years",
+   "facts": [],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/india-at-historic-juncture-with-womens-reservation-and-trade-deals-pm-modi/article71838741.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "trade",
+    "Agreement",
+    "Years"
+   ],
+   "score": 60,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 15,
+    "ap": 0,
+    "importance": 0,
     "reuse": 15
    }
   },
@@ -1534,6 +1589,71 @@
    }
   },
   {
+   "id": "5bf458b9d400",
+   "date": "2026-12-20",
+   "pubDate": "2026-12-20",
+   "time": "23:48",
+   "title": "US witnesses first net migration loss in over 70 years: What are the possible economic consequences?",
+   "summary": "The US recorded net migration loss for the first time in 72 years, with 28,344 more people leaving than arriving between mid-2025 and mid-2026. Experts warn that immigration restrictions, low birthrates and an aging population could slow economic growth and strain retirement and healthcare schemes.",
+   "facts": [
+    {
+     "angle": "Firsts / records",
+     "text": "The US recorded net migration loss for the first time in 72 years, with 28,344 more people leaving than arriving between mid-2025 and mid-2026."
+    }
+   ],
+   "source": "Mint — Economy",
+   "sourceId": "mint-economy",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.livemint.com/economy/us-witnesses-first-net-migration-loss-in-over-70-years-what-are-the-possible-economic-consequences-11797788738222.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography",
+    "Economy",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-D3",
+     "exam": "G1",
+     "label": "Social Geography of the World, India and Andhra Pradesh - Distribution, Density, Growth, Sex Ratio, Literacy, Occupational Structure, SC/ST Population, Rural-Urban Components, Racial/Tribal/Religious/Linguistic Groups, Urbanisation, Migration and Metropolitan Regions"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    },
+    {
+     "code": "G2-M2A-U1",
+     "exam": "G2",
+     "label": "Structure of the Indian Economy, Economic Planning and Policy - National Income, Occupational Pattern, Growth vs Development, Planning Strategy, New Economic Reforms 1991, Decentralization of Financial Resources, NITI Aayog"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Years",
+    "Economic growth",
+    "Schemes"
+   ],
+   "score": 54,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 15,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
    "id": "55db3cc910f5",
    "date": "2026-12-20",
    "pubDate": "2026-12-20",
@@ -1892,6 +2012,70 @@
     "angles": 10,
     "ap": 0,
     "importance": 3,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "e06bd30525f2",
+   "date": "2026-12-20",
+   "pubDate": "2026-12-21",
+   "time": "00:25",
+   "title": "Karnataka Legislature’s special session set to adopt resolution against delimitation",
+   "summary": "The government is also expected to reiterate its support for women’s reservation while articulating its concerns about the delimitation exercise and its possible impact on southern States.",
+   "facts": [
+    {
+     "angle": "Summit / exercise",
+     "text": "The government is also expected to reiterate its support for women’s reservation while articulating its concerns about the delimitation exercise and its possible impact on southern States."
+    }
+   ],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-legislatures-special-session-set-to-adopt-resolution-against-delimitation/article71838729.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    },
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Resolution",
+    "States"
+   ],
+   "score": 51,
+   "band": "medium",
+   "why": {
+    "syllabus": 26,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
     "reuse": 15
    }
   },
@@ -2626,6 +2810,57 @@
    "why": {
     "syllabus": 20,
     "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "84338c6adefc",
+   "date": "2026-12-20",
+   "pubDate": "2026-12-21",
+   "time": "00:14",
+   "title": "Agriculture success in India but challenges remain",
+   "summary": "Technology and regional cooperation, and support by institutions can help build resilient agricultural futures",
+   "facts": [],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/opinion/op-ed/agriculture-success-in-india-but-challenges-remain/article71838757.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Agriculture"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
     "ap": 0,
     "importance": 0,
     "reuse": 15
@@ -3859,180 +4094,6 @@
     "ap": 0,
     "importance": 6,
     "reuse": 2
-   },
-   "digest": true
-  },
-  {
-   "id": "9f650e80b535",
-   "date": "2026-12-20",
-   "pubDate": "2026-12-20",
-   "title": "Rare Ethiopian Water Mouse May Have Reappeared After 100 Years",
-   "summary": "Researchers in Ethiopia captured three rodents in October 2026 that appear to be the rare Ethiopian water mouse, Nilopegamys plumbeus.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/rare-ethiopian-water-mouse-may-have-reappeared-after-100-years/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Science, Tech & Environment",
-   "subjects": [
-    "Science, Tech & Environment"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Years",
-    "Found in"
-   ],
-   "score": 14,
-   "band": "low",
-   "why": {
-    "syllabus": 4,
-    "angles": 10,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "8bcd72bd7b06",
-   "date": "2026-12-20",
-   "pubDate": "2026-12-20",
-   "title": "India Calls for Urgent UN Security Council Reform",
-   "summary": "India called for urgent reform of the United Nations Security Council at a UN80 Initiative briefing on December 18, 2026. First Secretary Shivani Gupta said a more repres",
-   "facts": [
-    {
-     "angle": "Firsts / records",
-     "text": "First Secretary Shivani Gupta said a more repres"
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/india-calls-for-urgent-un-security-council-reform/",
-   "bucket": "international",
-   "scope": "international",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR"
-   ],
-   "units": [
-    {
-     "code": "G1-B6",
-     "exam": "G1",
-     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "UN"
-   ],
-   "score": 13,
-   "band": "low",
-   "why": {
-    "syllabus": 6,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 2
-   },
-   "digest": true
-  },
-  {
-   "id": "61c8a48ef59b",
-   "date": "2026-12-20",
-   "pubDate": "2026-12-20",
-   "title": "PSPCL proposes no power tariff increase in Punjab for 2027–28",
-   "summary": "Punjab State Power Corporation Limited (PSPCL) has proposed continuing the existing electricity tariff structure for 2027&ndash;28 in its Annual Revenue Requirement petit",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/pspcl-proposes-no-power-tariff-increase-in-punjab-for-2027-28/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Science, Tech & Environment",
-   "subjects": [
-    "Science, Tech & Environment"
-   ],
-   "units": [
-    {
-     "code": "G2-M2B-U2",
-     "exam": "G2",
-     "label": "Energy Management - Installed Capacities and Demand, National Energy Policy, National Policy on Biofuels, Bharat Stage Norms, Non-Renewable and Renewable Energy, New Initiatives in the Renewable Sector"
-    }
-   ],
-   "topics": [],
-   "angles": [],
-   "score": 12,
-   "band": "low",
-   "why": {
-    "syllabus": 6,
-    "angles": 0,
-    "ap": 0,
-    "importance": 4,
-    "reuse": 2
-   },
-   "digest": true
-  },
-  {
-   "id": "14ec7bd5d571",
-   "date": "2026-12-20",
-   "pubDate": "2026-12-20",
-   "title": "US Sanctions Two Indian Firms Over Iranian Petrochemical Trade",
-   "summary": "The United States Department of State sanctioned two Indian companies and three of their executives on 18 December 2026 over trade in Iranian petrochemical products.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/us-sanctions-two-indian-firms-over-iranian-petrochemical-trade/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "trade",
-    "States"
-   ],
-   "score": 10,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 10,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
    },
    "digest": true
   }
