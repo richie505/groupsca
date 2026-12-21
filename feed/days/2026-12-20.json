@@ -1,12 +1,12 @@
 {
  "version": 1,
  "date": "2026-12-20",
- "updated": "2026-12-20T20:57:27.234Z",
+ "updated": "2026-12-21T06:45:34.107Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 885,
+   "found": 892,
    "error": null
   },
   {
@@ -24,7 +24,7 @@
   {
    "id": "air",
    "name": "AIR News",
-   "found": 57,
+   "found": 53,
    "error": null
   },
   {
@@ -36,14 +36,14 @@
   {
    "id": "ie-india",
    "name": "Indian Express — India",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "ie-explained",
    "name": "Indian Express — Explained",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "toi-india",
@@ -54,7 +54,7 @@
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 48,
+   "found": 45,
    "error": null
   },
   {
@@ -96,8 +96,8 @@
   {
    "id": "ie-economy",
    "name": "Indian Express — Economy",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "mint-news",
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 4,
+   "found": 7,
    "error": null
   },
   {
@@ -168,26 +168,26 @@
   {
    "id": "hans-ap",
    "name": "The Hans India — Andhra Pradesh",
-   "found": 58,
+   "found": 57,
    "error": null
   },
   {
    "id": "sakshi",
    "name": "Sakshi",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 10,
+   "error": null
   },
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 102,
+   "found": 141,
    "error": null
   },
   {
    "id": "ie-hyderabad",
    "name": "Indian Express — Hyderabad",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "hindu-telangana",
@@ -204,8 +204,8 @@
   {
    "id": "affairscloud",
    "name": "AffairsCloud",
-   "found": 15,
-   "error": null
+   "found": 0,
+   "error": "timed out"
   }
  ],
  "items": [
@@ -579,6 +579,119 @@
     "angles": 5,
     "ap": 20,
     "importance": 3,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "25126f493402",
+   "date": "2026-12-20",
+   "pubDate": "2026-12-21",
+   "time": "05:41",
+   "title": "Political reservations for tribals demanded",
+   "summary": "Roundtable calls for district-wise quota in Assembly and Lok Sabha",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/political-reservations-for-tribals-demanded-1153973",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [],
+   "score": 65,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "718fa02829e6",
+   "date": "2026-12-20",
+   "pubDate": "2026-12-21",
+   "time": "05:37",
+   "title": "Quantum Laep Day Today: Amaravati set for giant tech leap",
+   "summary": "CM to unveil homegrown quantum chip today",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/quantum-laep-day-today-amaravati-set-for-giant-tech-leap-1153970",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G2-M2B-U1",
+     "exam": "G2",
+     "label": "Technology Missions, Policies and Applications - National S&T Policy"
+    },
+    {
+     "code": "G1-C5",
+     "exam": "G1",
+     "label": "Andhra Pradesh Economy after Bifurcation (2014) and the A.P. Reorganisation Act, 2014 - Economic Issues, Central Assistance, Special Status and the Controversy"
+    }
+   ],
+   "topics": [
+    "Amaravati Capital Region"
+   ],
+   "angles": [],
+   "score": 65,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
     "reuse": 15
    }
   },
@@ -1376,6 +1489,59 @@
    }
   },
   {
+   "id": "0d619764cf7a",
+   "date": "2026-12-20",
+   "pubDate": "2026-12-20",
+   "time": "22:05",
+   "title": "New US Farm Act revives Texmati ghost, threatens India’s Basmati exports",
+   "summary": "Washington’s strategies are to deny GI status for the Indian aromatic rice through the law and binding its trading partners from New Delhi claiming exclusivity of the aromatic rice",
+   "facts": [],
+   "source": "BusinessLine — Economy",
+   "sourceId": "bl-economy",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindubusinessline.com/economy/agri-business/new-us-farm-act-revives-texmati-ghost-threatens-indias-basmati-exports/article71838140.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Export",
+    "Exports"
+   ],
+   "score": 55,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
    "id": "2cf0f96eefd4",
    "date": "2026-12-20",
    "pubDate": "2026-12-20",
@@ -1714,6 +1880,56 @@
    }
   },
   {
+   "id": "d717d7d58bb3",
+   "date": "2026-12-20",
+   "pubDate": "2026-12-21",
+   "time": "04:25",
+   "title": "పాలనలో తెలుగు భాషకు ప్రాధాన్యం అవసరం",
+   "summary": "",
+   "facts": [],
+   "source": "Eenadu — Andhra Pradesh",
+   "sourceId": "eenadu-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/general/1799/126232108",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "History & Culture",
+   "subjects": [
+    "History & Culture",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-M1A-U2",
+     "exam": "G2",
+     "label": "Major and Minor Dynasties of Andhradesa between the 11th and 16th Centuries A.D. - Socio-Religious and Economic Conditions, Growth of Telugu Language and Literature, Art and Architecture"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 54,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 10
+   },
+   "lang": "te"
+  },
+  {
    "id": "826933aad506",
    "date": "2026-12-20",
    "pubDate": "2026-12-20",
@@ -2016,6 +2232,63 @@
    }
   },
   {
+   "id": "00071699196d",
+   "date": "2026-12-20",
+   "pubDate": "2026-12-20",
+   "time": "09:16",
+   "title": "India News Highlights, 20 December 2026: Piyush Goyal: ‘These three unprecedented and historic agreements…together open up 45 to 50 percent of global GDP’",
+   "summary": "",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "India News Highlights, 20 December 2026: Piyush Goyal: ‘These three unprecedented and historic agreements…together open up 45 to 50 percent of global GDP’"
+    }
+   ],
+   "source": "Indian Express — India",
+   "sourceId": "ie-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-20-december-2026-mangaluru-csmt-express-derailment-ratnagiri-rahul-gandhi-narendra-modi-parliament-winter-session-all-party-meet-11013347/",
+   "bucket": "dynamic",
+   "scope": "dynamic",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C2",
+     "exam": "G1",
+     "label": "National Income and its Concepts; India's National Accounts; Demographic Issues; Poverty and Inequalities; Occupational Structure and Unemployment; Employment and Poverty Eradication Schemes; Rural and Urban Development"
+    },
+    {
+     "code": "G2-M2A-U1",
+     "exam": "G2",
+     "label": "Structure of the Indian Economy, Economic Planning and Policy - National Income, Occupational Pattern, Growth vs Development, Planning Strategy, New Economic Reforms 1991, Decentralization of Financial Resources, NITI Aayog"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Agreement",
+    "GDP"
+   ],
+   "score": 51,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 2,
+    "reuse": 15
+   }
+  },
+  {
    "id": "e06bd30525f2",
    "date": "2026-12-20",
    "pubDate": "2026-12-21",
@@ -2192,6 +2465,52 @@
     "ap": 0,
     "importance": 0,
     "reuse": 15
+   }
+  },
+  {
+   "id": "57caace2ab07",
+   "date": "2026-12-20",
+   "pubDate": "2026-12-21",
+   "time": "05:42",
+   "title": "Mega PTM in 908 schools in Polavaram",
+   "summary": "Recalling the encouraging response to Mega Parent-Teacher Meet 4.0 held on July 24 in the presence of the Chief Minister and Education Minister, he said elaborate arrangements had been made by the Education Department for the fifth edition.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/mega-ptm-in-908-schools-in-polavaram-1153975",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-C5",
+     "exam": "G1",
+     "label": "Andhra Pradesh Economy after Bifurcation (2014) and the A.P. Reorganisation Act, 2014 - Economic Issues, Central Assistance, Special Status and the Controversy"
+    }
+   ],
+   "topics": [
+    "Polavaram Irrigation Project"
+   ],
+   "angles": [],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
    }
   },
   {
@@ -2593,6 +2912,52 @@
     "importance": 3,
     "reuse": 15
    }
+  },
+  {
+   "id": "2a7f106c0b58",
+   "date": "2026-12-20",
+   "pubDate": "2026-12-21",
+   "time": "04:10",
+   "title": "శ్రీవారి సేవలో హైకోర్టు న్యాయమూర్తులు",
+   "summary": "",
+   "facts": [],
+   "source": "Eenadu — Andhra Pradesh",
+   "sourceId": "eenadu-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/general/1799/126232193",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "High court"
+   ],
+   "score": 46,
+   "band": "medium",
+   "why": {
+    "syllabus": 12,
+    "angles": 5,
+    "ap": 20,
+    "importance": 4,
+    "reuse": 5
+   },
+   "lang": "te"
   },
   {
    "id": "2eaf1416c84c",
@@ -3356,6 +3721,52 @@
    }
   },
   {
+   "id": "c4ecb63e4739",
+   "date": "2026-12-20",
+   "pubDate": "2026-12-21",
+   "time": "04:23",
+   "title": "మైదాన ప్రాంత గిరిజనులకు రాజకీయ రిజర్వేషన్లు కల్పించాలి",
+   "summary": "",
+   "facts": [],
+   "source": "Eenadu — Andhra Pradesh",
+   "sourceId": "eenadu-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/general/1799/126232129",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Reservation"
+   ],
+   "score": 42,
+   "band": "medium",
+   "why": {
+    "syllabus": 12,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   },
+   "lang": "te"
+  },
+  {
    "id": "ba1d93614bc4",
    "date": "2026-12-20",
    "pubDate": "2026-12-20",
@@ -3999,100 +4410,6 @@
     "angles": 5,
     "ap": 0,
     "importance": 4,
-    "reuse": 2
-   },
-   "digest": true
-  },
-  {
-   "id": "de9927e754af",
-   "date": "2026-12-20",
-   "pubDate": "2026-12-20",
-   "title": "Chhattisgarh ranks second in national foodgrain management ranking for November 2026",
-   "summary": "Chhattisgarh ranked second among 36 states and Union Territories in the Union Department of Food and Public Distribution&rsquo;s foodgrain management ranking for November",
-   "facts": [
-    {
-     "angle": "Index / rank",
-     "text": "Chhattisgarh ranked second among 36 states and Union Territories in the Union Department of Food and Public Distribution&rsquo;s foodgrain management ranking for November"
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/chhattisgarh-ranks-second-in-national-foodgrain-management-ranking-for-november-2026/",
-   "bucket": "dynamic",
-   "scope": "dynamic",
-   "ap": false,
-   "exams": [
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [
-    "Rank",
-    "States",
-    "Ranking"
-   ],
-   "score": 15,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 15,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "782af2931aab",
-   "date": "2026-12-20",
-   "pubDate": "2026-12-20",
-   "title": "Odisha Cabinet approves five proposals from four departments, including virtual classrooms",
-   "summary": "The Odisha Cabinet approved five proposals from four departments at its 51st meeting. The proposals covered the Housing and Urban Development Department, School and Mass",
-   "facts": [
-    {
-     "angle": "Cabinet decision",
-     "text": "The Odisha Cabinet approved five proposals from four departments at its 51st meeting."
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/odisha-cabinet-approves-five-proposals-from-four-departments-including-virtual-classrooms/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy"
-   ],
-   "units": [
-    {
-     "code": "G1-C2",
-     "exam": "G1",
-     "label": "National Income and its Concepts; India's National Accounts; Demographic Issues; Poverty and Inequalities; Occupational Structure and Unemployment; Employment and Poverty Eradication Schemes; Rural and Urban Development"
-    }
-   ],
-   "topics": [],
-   "angles": [],
-   "score": 14,
-   "band": "low",
-   "why": {
-    "syllabus": 6,
-    "angles": 0,
-    "ap": 0,
-    "importance": 6,
     "reuse": 2
    },
    "digest": true
