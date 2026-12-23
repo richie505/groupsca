@@ -1,12 +1,12 @@
 {
  "version": 1,
  "date": "2026-12-22",
- "updated": "2026-12-23T06:51:01.014Z",
+ "updated": "2026-12-23T15:01:41.304Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 1107,
+   "found": 1231,
    "error": null
   },
   {
@@ -24,7 +24,7 @@
   {
    "id": "air",
    "name": "AIR News",
-   "found": 43,
+   "found": 46,
    "error": null
   },
   {
@@ -54,7 +54,7 @@
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 44,
+   "found": 43,
    "error": null
   },
   {
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 9,
+   "found": 10,
    "error": null
   },
   {
@@ -180,7 +180,7 @@
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 154,
+   "found": 162,
    "error": null
   },
   {
@@ -204,8 +204,8 @@
   {
    "id": "affairscloud",
    "name": "AffairsCloud",
-   "found": 0,
-   "error": "timed out"
+   "found": 14,
+   "error": null
   }
  ],
  "items": [
@@ -1671,6 +1671,76 @@
     "ap": 0,
     "importance": 3,
     "reuse": 15
+   }
+  },
+  {
+   "id": "651c72e297bf",
+   "date": "2026-12-22",
+   "pubDate": "2026-12-23",
+   "time": "05:47",
+   "title": "Pollution knows no borders: Telangana bears South India’s highest cross-border burden",
+   "summary": "Telangana receives PM2.5 pollution from neighbours, led by Andhra Pradesh and Karnataka among external contributors. CSTEP reports Telangana has the South’s lowest local share in its annual interstate pollution analysis. Domestic fuel burning, industries and energy production drive transported emissions affecting districts bordering Andhra Pradesh.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Telangana receives PM2.5 pollution from neighbours, led by Andhra Pradesh and Karnataka among external contributors."
+    },
+    {
+     "angle": "Firsts / records",
+     "text": "CSTEP reports Telangana has the South’s lowest local share in its annual interstate pollution analysis."
+    }
+   ],
+   "source": "Times of India — Top stories",
+   "sourceId": "toi-top",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/city/hyderabad/pollution-knows-no-borders-t-bears-south-indias-highest-cross-border-burden/articleshow/136961669.cms",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography",
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-D2",
+     "exam": "G1",
+     "label": "Physical Geography of the World, India and Andhra Pradesh - Physical Divisions, Earthquakes, Landslides, Drainage, Climate and Monsoon, Vegetation, Parks and Sanctuaries, Soils, Rocks and Minerals"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    },
+    {
+     "code": "G1-D4",
+     "exam": "G1",
+     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Industries",
+    "Borders",
+    "Pollution",
+    "Reports"
+   ],
+   "score": 63,
+   "band": "high",
+   "why": {
+    "syllabus": 18,
+    "angles": 20,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
    }
   },
   {
