@@ -1,7 +1,7 @@
 {
  "version": 1,
  "date": "2026-12-24",
- "updated": "2026-12-24T19:22:54.794Z",
+ "updated": "2026-12-24T22:23:14.586Z",
  "sources": [
   {
    "id": "pib",
@@ -54,7 +54,7 @@
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 48,
+   "found": 47,
    "error": null
   },
   {
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 10,
+   "found": 9,
    "error": null
   },
   {
@@ -138,8 +138,8 @@
   {
    "id": "mongabay-india",
    "name": "Mongabay India",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 20,
+   "error": null
   },
   {
    "id": "hindu-editorial",
@@ -180,7 +180,7 @@
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 111,
+   "found": 133,
    "error": null
   },
   {
@@ -623,6 +623,76 @@
     "angles": 15,
     "ap": 0,
     "importance": 15,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "c8f0b647be59",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-25",
+   "time": "01:21",
+   "title": "Cabinet nod for Rs 1.03L-cr data centre investments",
+   "summary": "Two 1,800-MW hyperscale campuses approved in Anakapalli Chintalapudi irrigation project cost revised to Rs 8,051 cr 50 lakh people to receive AI education & skills under new policy",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Two 1,800-MW hyperscale campuses approved in Anakapalli Chintalapudi irrigation project cost revised to Rs 8,051 cr 50 lakh people to receive AI education & skills under new policy"
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/amaravati/cabinet-nod-for-rs-103l-cr-data-centre-investments-1155471",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Science, Tech & Environment",
+    "Geography",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G1-F19",
+     "exam": "G1",
+     "label": "Information and Communication Technology - Nature and Scope, ICT in Daily Life, ICT and Industry, ICT and Governance, Netiquettes, Cyber Security"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Irrigation",
+    "Irrigation Project"
+   ],
+   "score": 75,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 20,
+    "importance": 6,
     "reuse": 15
    }
   },
@@ -1459,6 +1529,62 @@
     "ap": 20,
     "importance": 5,
     "reuse": 5
+   }
+  },
+  {
+   "id": "75a3777a5f3f",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-25",
+   "time": "01:27",
+   "title": "Hyd-VJA highway to become Rs 10,287-cr economic lifeline",
+   "summary": "Union Cabinet clears six-lane, access-controlled corridor 226.3-km project to connect 15 eco hubs & strengthen port-led trade 2 greenfield bypasses, 8 major bridges & free-flow tolling planned",
+   "facts": [
+    {
+     "angle": "Cabinet decision",
+     "text": "Union Cabinet clears six-lane, access-controlled corridor 226.3-km project to connect 15 eco hubs & strengthen port-led trade 2 greenfield bypasses, 8 major bridges & free-flow tolling planned"
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/amaravati/hyd-vja-highway-to-become-rs-10287-cr-economic-lifeline-1155475",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    },
+    {
+     "code": "G1-D4",
+     "exam": "G1",
+     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "trade"
+   ],
+   "score": 70,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 20,
+    "importance": 6,
+    "reuse": 15
    }
   },
   {
@@ -2615,6 +2741,57 @@
     "angles": 15,
     "ap": 0,
     "importance": 4,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "d244810f5739",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-25",
+   "time": "02:30",
+   "title": "Preamble reflects in teachings of Jesus",
+   "summary": "Eluru Diocese Bishop Jayarao Polimera shared a Christmas and New Year message for Telugu people, linking Christ’s teachings to dignity, compassion, and Constitutional values.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/eluru/preamble-reflects-in-teachings-of-jesus-1155521",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B1",
+     "exam": "G1",
+     "label": "Indian Constitution - Evolution, Features, Preamble, Fundamental Rights, Fundamental Duties, DPSP, Amendments, Significant Provisions and Basic Structure"
+    },
+    {
+     "code": "G2-M1B-U6",
+     "exam": "G2",
+     "label": "Nature of the Indian Constitution, Constitutional Development, Salient Features, Preamble, Fundamental Rights, DPSP and their Relationship, Fundamental Duties, Amendment, Basic Structure"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Preamble"
+   ],
+   "score": 64,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
     "reuse": 15
    }
   },
@@ -3991,6 +4168,56 @@
    }
   },
   {
+   "id": "98b158804fe2",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-25",
+   "time": "01:30",
+   "title": "CM Naidu sounds power alert amid data centre, AI investments",
+   "summary": "Distributes appointment letters to new AEEs",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/amaravati/cm-naidu-sounds-power-alert-amid-data-centre-ai-investments-1155477",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-F19",
+     "exam": "G1",
+     "label": "Information and Communication Technology - Nature and Scope, ICT in Daily Life, ICT and Industry, ICT and Governance, Netiquettes, Cyber Security"
+    },
+    {
+     "code": "G2-M2A-U5",
+     "exam": "G2",
+     "label": "Agriculture and Allied, Industrial and Services Sectors of Andhra Pradesh - Production Trends, Cropping Pattern, Rural Credit, Agricultural Marketing, Schemes, Industry Policy and Incentives, MSMEs, Industrial Corridors, IT and Electronics"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 59,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
    "id": "c172a8a84d9a",
    "date": "2026-12-24",
    "pubDate": "2026-12-25",
@@ -4373,6 +4600,61 @@
     "angles": 15,
     "ap": 0,
     "importance": 3,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "e3633500c9c9",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-25",
+   "time": "02:16",
+   "title": "Purandeswari seeks disaster relief for horticulture farmers",
+   "summary": "Says thousands of farming families in the Godavari dist depend on perennial horticultural crops such as coconut, mango, cocoa and oil palm Existing Central disaster relief guidelines provide input subsidies for crop losses but do not adequately address the cost of restoring completely damaged orchards",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/rajahmundry/purandeswari-seeks-disaster-relief-for-horticulture-farmers-1155517",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    },
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U5",
+     "exam": "G2",
+     "label": "Agriculture and Allied, Industrial and Services Sectors of Andhra Pradesh - Production Trends, Cropping Pattern, Rural Credit, Agricultural Marketing, Schemes, Industry Policy and Incentives, MSMEs, Industrial Corridors, IT and Electronics"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 59,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
     "reuse": 15
    }
   },
@@ -5548,6 +5830,65 @@
    }
   },
   {
+   "id": "488ae1c7e334",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-25",
+   "time": "03:13",
+   "title": "74 NH projects undertaken in AP over last 5 years",
+   "summary": "Nitin Gadkari told Parliament that NHAI has 59 highway projects worth Rs 45,611 crore under construction in Andhra Pradesh, ranking second nationally.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Nitin Gadkari told Parliament that NHAI has 59 highway projects worth Rs 45,611 crore under construction in Andhra Pradesh, ranking second nationally."
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/nellore/74-nh-projects-undertaken-in-ap-over-last-5-years-1155554",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Years",
+    "Construction",
+    "Ranking"
+   ],
+   "score": 54,
+   "band": "medium",
+   "why": {
+    "syllabus": 12,
+    "angles": 15,
+    "ap": 20,
+    "importance": 2,
+    "reuse": 5
+   }
+  },
+  {
    "id": "0f5cde1e23bf",
    "date": "2026-12-24",
    "pubDate": "2026-12-24",
@@ -5884,6 +6225,67 @@
    }
   },
   {
+   "id": "f127d31a0781",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-25",
+   "time": "02:48",
+   "title": "GVMC secures APSECA 2026 Gold Award",
+   "summary": "GVMC won the gold award at APSECA 2026 for energy conservation measures, including street lighting savings and floating solar power at Mudasarlova.",
+   "facts": [
+    {
+     "angle": "Award",
+     "text": "GVMC won the gold award at APSECA 2026 for energy conservation measures, including street lighting savings and floating solar power at Mudasarlova."
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/visakhapatnam/gvmc-secures-apseca-2026-gold-award-1155537",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Current Affairs",
+   "subjects": [
+    "Current Affairs"
+   ],
+   "units": [
+    {
+     "code": "G1-F21",
+     "exam": "G1",
+     "label": "Energy Requirement and Efficiency - India's Energy Needs and Deficit, Energy Resources and Dependence, Energy Policy, Government Policies and Programmes, Solar, Wind and Nuclear Energy"
+    },
+    {
+     "code": "G2-M2B-U2",
+     "exam": "G2",
+     "label": "Energy Management - Installed Capacities and Demand, National Energy Policy, National Policy on Biofuels, Bharat Stage Norms, Non-Renewable and Renewable Energy, New Initiatives in the Renewable Sector"
+    },
+    {
+     "code": "G2-M2B-U3",
+     "exam": "G2",
+     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Award"
+   ],
+   "score": 48,
+   "band": "medium",
+   "why": {
+    "syllabus": 18,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   }
+  },
+  {
    "id": "576bbeb84d8c",
    "date": "2026-12-24",
    "pubDate": "2026-12-24",
@@ -5928,6 +6330,54 @@
    ],
    "angles": [
     "Reservoir"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 14,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "605bf31c8e82",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-25",
+   "time": "03:40",
+   "title": "ROBs, RUBs, flyover sought to ease Guntakal railway bottlenecks",
+   "summary": "Anantapur MP Ambika Lakshminarayana met MoS Railways V Somanna in New Delhi Daily Guntakal–Bengaluru (7 am/3 pm) and Bengaluru–Anantapur–Vijayawada Vande Bharat",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/robs-rubs-flyover-sought-to-ease-guntakal-railway-bottlenecks-1155573",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G1-D4",
+     "exam": "G1",
+     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
+    }
+   ],
+   "topics": [
+    "Railways and multimodal transport"
+   ],
+   "angles": [
+    "Railways"
    ],
    "score": 44,
    "band": "medium",
@@ -6032,6 +6482,47 @@
    }
   },
   {
+   "id": "400b05875e39",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-25",
+   "time": "01:50",
+   "title": "GIET School of Pharmacy wins national honours",
+   "summary": "Godavari Global University’s (GIET) School of Pharmacy in Rajamahendravaram won national recognition in three categories at the iVolunteer Awards 2026 in Pune, honoring four NSS volunteers for environmental, health, and literacy initiatives.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/rajahmundry/giet-school-of-pharmacy-wins-national-honours-1155498",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [],
+   "topics": [],
+   "angles": [
+    "University",
+    "Award",
+    "Health"
+   ],
+   "score": 39,
+   "band": "low",
+   "why": {
+    "syllabus": 4,
+    "angles": 15,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 0
+   }
+  },
+  {
    "id": "fc4035bdb690",
    "date": "2026-12-24",
    "pubDate": "2026-12-24",
@@ -6061,6 +6552,92 @@
      "code": "G1-D4",
      "exam": "G1",
      "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 37,
+   "band": "low",
+   "why": {
+    "syllabus": 12,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "75699fda9533",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-25",
+   "time": "01:48",
+   "title": "Government steps in to protect onion farmers, consumers",
+   "summary": "Onion procurement begins at Kurnool market Produce to be sold through Rythu Bazaars on no-profit, no-loss basis",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/amaravati/government-steps-in-to-protect-onion-farmers-consumers-1155496",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 37,
+   "band": "low",
+   "why": {
+    "syllabus": 12,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "c8c60db66c2a",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-25",
+   "time": "03:50",
+   "title": "KMC student Sahid Khan shines at CSIR-CCMB research training",
+   "summary": "Kurnool Medical College MBBS student Sahid Khan was the sole selectee from Andhra Pradesh for CSIR-CCMB’s medical research training programme.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/kurnool/kmc-student-sahid-khan-shines-at-csir-ccmb-research-training-1155577",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-F18",
+     "exam": "G1",
+     "label": "Science and Technology - Nature and Scope, Relevance to Daily Life, National S&T Policy"
     }
    ],
    "topics": [],
@@ -6119,6 +6696,47 @@
     "angles": 5,
     "ap": 20,
     "importance": 9,
+    "reuse": 0
+   }
+  },
+  {
+   "id": "7a905ff0c654",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-25",
+   "time": "02:54",
+   "title": "MIMS students selected for South Zone and All India Inter-University Sports Competitions",
+   "summary": "MIMS students Suhasini, Pragya Amrutha, and Jaya Sai Sri were selected for Dr NTR University squads in inter-university volleyball and ball badminton championships.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/visakhapatnam/mims-students-selected-for-south-zone-and-all-india-inter-university-sports-competitions-1155543",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Current Affairs",
+   "subjects": [
+    "Current Affairs"
+   ],
+   "units": [],
+   "topics": [],
+   "angles": [
+    "University",
+    "Badminton",
+    "Championship"
+   ],
+   "score": 35,
+   "band": "low",
+   "why": {
+    "syllabus": 0,
+    "angles": 15,
+    "ap": 20,
+    "importance": 0,
     "reuse": 0
    }
   },
