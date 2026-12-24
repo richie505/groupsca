@@ -1,12 +1,12 @@
 {
  "version": 1,
  "date": "2026-12-24",
- "updated": "2026-12-24T14:59:42.706Z",
+ "updated": "2026-12-24T19:22:54.794Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 1354,
+   "found": 1358,
    "error": null
   },
   {
@@ -24,7 +24,7 @@
   {
    "id": "air",
    "name": "AIR News",
-   "found": 45,
+   "found": 38,
    "error": null
   },
   {
@@ -54,7 +54,7 @@
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 46,
+   "found": 48,
    "error": null
   },
   {
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 11,
+   "found": 10,
    "error": null
   },
   {
@@ -138,8 +138,8 @@
   {
    "id": "mongabay-india",
    "name": "Mongabay India",
-   "found": 20,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "hindu-editorial",
@@ -180,7 +180,7 @@
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 166,
+   "found": 111,
    "error": null
   },
   {
@@ -377,6 +377,91 @@
     "ap": 12,
     "importance": 11,
     "reuse": 15
+   }
+  },
+  {
+   "id": "49b16bdad3cb",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-24",
+   "time": "17:04",
+   "title": "Protection of Tribal Land Rights in Andhra Pradesh",
+   "summary": "24 DEC 2026 5:04PM by PIB Delhi Union Minister of State for Tribal Affairs, Shri Durgadas Uikey, informed the Lok Sabha today that the land and its management falls under the exclusive legislative and administrative jurisdiction of States as provided under the Constitution of India (Seventh Schedule- List II (State List)- Entry No. 18).",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "24 DEC 2026 5:04PM by PIB Delhi Union Minister of State for Tribal Affairs, Shri Durgadas Uikey, informed the Lok Sabha today that the land and its management falls under the exclusive legislative and administrative jurisdiction of States as provided under the Constitution of India (Seventh Sched…"
+    },
+    {
+     "angle": "Figures",
+     "text": "(2) Financial assistance provided to States/UT from MoTA: Under Dharti Aaba Janjatiya Gram Utkarsh Abhiyan (DA-JGUA) : Financial assistance of Rs. 15 lakh per CFR Management Plan and Rs. 1 Lakh for Technical support is being provided, to preparation and execution of activities covered under CFR M…"
+    },
+    {
+     "angle": "Figures",
+     "text": "As of now, the Ministry has approved CFRR Management Plans for 620 Villages covering more than 60,000 hectares of forest land."
+    },
+    {
+     "angle": "Figures",
+     "text": "Under the proviso to Article 275(1) of the Constitution of India : The Ministry of Tribal Affairs (MoTA) has approved an amount of ₹4,390.12 lakh for the implementation of Community Forest Management Plans in Gadchiroli and Yavatmal Districts of Maharashtra."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Tribal Affairs",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354754&reg=3&lang=1",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy",
+    "Geography",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M2A-U5",
+     "exam": "G2",
+     "label": "Agriculture and Allied, Industrial and Services Sectors of Andhra Pradesh - Production Trends, Cropping Pattern, Rural Credit, Agricultural Marketing, Schemes, Industry Policy and Incentives, MSMEs, Industrial Corridors, IT and Electronics"
+    },
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Acts",
+    "Union Minister",
+    "Constitution",
+    "Acquisition",
+    "States"
+   ],
+   "score": 80,
+   "band": "critical",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 20,
+    "importance": 11,
+    "reuse": 5
    }
   },
   {
@@ -961,6 +1046,80 @@
    }
   },
   {
+   "id": "e32f4d4dd59d",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-24",
+   "time": "23:24",
+   "title": "Cabinet clears Railways Act changes to pave way for bullet train operations",
+   "summary": "Cabinet approved Railways Act amendments enabling India's bullet train and supporting future high-speed rail corridors. Amendments empower Commissioner of Railway Safety to certify high-speed trains and tracks beyond current limits. Mumbai-Ahmedabad services are expected to begin in late 2027 after high-speed safety certification is completed.",
+   "facts": [
+    {
+     "angle": "Cabinet decision",
+     "text": "Cabinet approved Railways Act amendments enabling India's bullet train and supporting future high-speed rail corridors."
+    },
+    {
+     "angle": "Figures",
+     "text": "Amendments encourage private participation through partnerships and land pooling around stations and high-speed rail corridors."
+    }
+   ],
+   "source": "Times of India — India",
+   "sourceId": "toi-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [
+    "Times of India — Top stories"
+   ],
+   "url": "https://timesofindia.indiatimes.com/india/cabinet-clears-railways-act-changes-to-pave-way-for-bullet-train-operations/articleshow/137024381.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography",
+    "Economy",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-D4",
+     "exam": "G1",
+     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    },
+    {
+     "code": "G2-M2A-U5",
+     "exam": "G2",
+     "label": "Agriculture and Allied, Industrial and Services Sectors of Andhra Pradesh - Production Trends, Cropping Pattern, Rural Credit, Agricultural Marketing, Schemes, Industry Policy and Incentives, MSMEs, Industrial Corridors, IT and Electronics"
+    }
+   ],
+   "topics": [
+    "AP Capital Region Development Authority (APCRDA)"
+   ],
+   "angles": [
+    "Railways",
+    "Amendments",
+    "Services",
+    "Amendment"
+   ],
+   "score": 73,
+   "band": "high",
+   "why": {
+    "syllabus": 26,
+    "angles": 20,
+    "ap": 0,
+    "importance": 12,
+    "reuse": 15
+   }
+  },
+  {
    "id": "4df3c23ebaf6",
    "date": "2026-12-24",
    "pubDate": "2026-12-24",
@@ -1089,6 +1248,84 @@
     "angles": 20,
     "ap": 0,
     "importance": 13,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "e1c65bd9aee4",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-24",
+   "time": "14:28",
+   "title": "MoSJE Highlights Compensation to Families of Deceased Sanitation Workers and Safety Measures under NAMASTE Scheme",
+   "summary": "Providing year-wise details, the Union Minister of State informed that during 2023–24, a total of 76 deaths were reported, with full compensation paid in 68 cases. During 2024–25, 56 deaths were reported, with full compensation paid in 42 cases, while during 2025–26, 47 deaths were reported, with full compensation paid in 31 cases.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Highlighting the State-wise status of compensation disbursement, Shri Athawale informed that full compensation was paid in all reported cases in Gujarat, Madhya Pradesh, Rajasthan and Tamil Nadu during the three financial years."
+    },
+    {
+     "angle": "Scheme / launch",
+     "text": "Highlighting the measures undertaken to ensure the occupational safety and dignity of sanitation workers, the Union Minister of State informed that the National Action for Mechanised Sanitation Ecosystem (NAMASTE) Scheme was launched in July 2023 to ensure the safety and dignity of Sewer and Sept…"
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Social Justice & Empowerment",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354538&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Science, Tech & Environment",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G2-M2B-U3",
+     "exam": "G2",
+     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
+    }
+   ],
+   "topics": [
+    "NAMASTE and sanitation workers",
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Tank",
+    "Tanks",
+    "Social Justice",
+    "Occupational Safety"
+   ],
+   "score": 72,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 20,
+    "ap": 0,
+    "importance": 7,
     "reuse": 15
    }
   },
@@ -1350,6 +1587,76 @@
     "angles": 5,
     "ap": 20,
     "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "5645420c74fc",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-24",
+   "time": "21:32",
+   "title": "India-US interim trade agreement will provide greater tariff certainty for exports to the US, some tariff advantage: RBI Study",
+   "summary": "They noted that the agreement has placed India at a relative advantage in terms of the 17 per cent headline tariff rate vis-à-vis competing economies such as Indonesia, Malaysia,Vietnam, Bangladesh, Cambodia, Thailand, China and Singapore",
+   "facts": [
+    {
+     "angle": "Agreement / MoU",
+     "text": "They noted that the agreement has placed India at a relative advantage in terms of the 17 per cent headline tariff rate vis-à-vis competing economies such as Indonesia, Malaysia,Vietnam, Bangladesh, Cambodia, Thailand, China and Singapore"
+    }
+   ],
+   "source": "BusinessLine — Economy",
+   "sourceId": "bl-economy",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindubusinessline.com/economy/india-us-interim-trade-agreement-will-provide-greater-tariff-certainty-for-exports-to-the-us-some-tariff-advantage-rbi-study/article71853928.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G1-C4",
+     "exam": "G1",
+     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
+    },
+    {
+     "code": "G2-M2A-U2",
+     "exam": "G2",
+     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "trade",
+    "Agreement",
+    "Export",
+    "RBI",
+    "Exports"
+   ],
+   "score": 69,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 10,
     "reuse": 15
    }
   },
@@ -1743,6 +2050,66 @@
    }
   },
   {
+   "id": "6ef3703e3cb4",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-24",
+   "time": "20:40",
+   "title": "Andhra Pradesh Cabinet clears ₹19,100-crore government guarantee for PFC loans to DISCOMs",
+   "summary": "Two hyperscale data centre campuses, with a combined capacity of 1,800 MW, at Rambilli and Tootipala in Anakapalli district among the major industrial proposals cleared",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Two hyperscale data centre campuses, with a combined capacity of 1,800 MW, at Rambilli and Tootipala in Anakapalli district among the major industrial proposals cleared"
+    }
+   ],
+   "source": "The Hindu — Andhra Pradesh",
+   "sourceId": "hindu-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cabinet-clears-19100-crore-government-guarantee-for-pfc-loans-to-discoms/article71853012.ece",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-F19",
+     "exam": "G1",
+     "label": "Information and Communication Technology - Nature and Scope, ICT in Daily Life, ICT and Industry, ICT and Governance, Netiquettes, Cyber Security"
+    },
+    {
+     "code": "G2-M2A-U5",
+     "exam": "G2",
+     "label": "Agriculture and Allied, Industrial and Services Sectors of Andhra Pradesh - Production Trends, Cropping Pattern, Rural Credit, Agricultural Marketing, Schemes, Industry Policy and Incentives, MSMEs, Industrial Corridors, IT and Electronics"
+    },
+    {
+     "code": "G2-M2B-U2",
+     "exam": "G2",
+     "label": "Energy Management - Installed Capacities and Demand, National Energy Policy, National Policy on Biofuels, Bharat Stage Norms, Non-Renewable and Renewable Energy, New Initiatives in the Renewable Sector"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 65,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 0,
+    "ap": 20,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
    "id": "aaebc3357483",
    "date": "2026-12-24",
    "pubDate": "2026-12-24",
@@ -1873,6 +2240,238 @@
     "ap": 0,
     "importance": 0,
     "reuse": 15
+   }
+  },
+  {
+   "id": "89b877d3b5fc",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-24",
+   "time": "16:55",
+   "title": "Development Schemes for ST Dominated Areas",
+   "summary": "24 DEC 2026 4:55PM by PIB Delhi Union Minister of State for Tribal Affairs, Shri Durgadas Uikey, informed the Lok Sabha today that the Government is implementing various schemes and initiatives including development action plan for the socio-economic development of Scheduled Tribes (STs) and tribal-dominated areas across the country: i.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "24 DEC 2026 4:55PM by PIB Delhi Union Minister of State for Tribal Affairs, Shri Durgadas Uikey, informed the Lok Sabha today that the Government is implementing various schemes and initiatives including development action plan for the socio-economic development of Scheduled Tribes (STs) and trib…"
+    },
+    {
+     "angle": "Figures",
+     "text": "Besides the Ministry of Tribal Affairs, 41 other Central Ministries/Departments are mandated to earmark a specified percentage of their scheme budgets annually for tribal development."
+    },
+    {
+     "angle": "Figures",
+     "text": "The Abhiyan is being implemented for a period of five years, from 2024-25 to 2028-29, with a total budgetary outlay of Rs 79,156 crore."
+    },
+    {
+     "angle": "Figures",
+     "text": "The Abhiyan covers 63,843 villages across 2,911 blocks and 549 districts in 26 States and 4 Union Territories, benefiting more than 5 crore tribal people."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Tribal Affairs",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354734&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Polity, Society & IR",
+    "Science, Tech & Environment",
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    },
+    {
+     "code": "G1-C1",
+     "exam": "G1",
+     "label": "Basic Characteristics of the Indian Economy; Planning since Independence; NITI Aayog; Growth and Distributive Justice; HDI; Environmental Degradation; Sustainable Development"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Known as",
+    "Union Minister",
+    "Economic development",
+    "Tribes",
+    "Scheduled Tribe",
+    "Schemes"
+   ],
+   "score": 64,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 15,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "616672a2e8fe",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-24",
+   "time": "17:03",
+   "title": "Dues under ST Scholarship Schemes",
+   "summary": "No. (i) is Centrally Sponsored Scheme and implemented through respective States/UTs of the Country. Based on the proposals submitted by States/UTs and after examining requisite documents & necessary compliance, the Ministry of Tribal Aﬀairs releases central share of funds to States/UTs.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "No.(ii) is a Central Sector Scheme implemented directly by the Ministry of Tribal Aﬀairs."
+    },
+    {
+     "angle": "Figures",
+     "text": "Consequently, the Ministry has disbursed approximately ₹175.00 crore in the current financial year."
+    },
+    {
+     "angle": "Figures",
+     "text": "(c) It has been the constant endeavor of the Ministry to clear outstanding dues and ensure timely and regular disbursement of scholarship amounts to institutions and beneficiaries through periodic meetings with the stakeholders, timely conveying the non-compliance, if any, to the students/institu…"
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Tribal Affairs",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354750&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Union Minister",
+    "States",
+    "Schemes",
+    "ST"
+   ],
+   "score": 64,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 5,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "5f3cc78ee7b8",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-24",
+   "time": "16:59",
+   "title": "INCLUSION OF TRIBES IN ST LIST",
+   "summary": "These laws were enacted as crime was considered a ‘hereditary profession’ and the enactment of the law and its entry into the working of police training as well as in the public arena slapped the brand of being ‘born criminals’ on the entire population of these communities.",
+   "facts": [
+    {
+     "angle": "Law / Bill",
+     "text": "After Independence, this Act was repealed in 1952, and the communities were ‘de-notified’, hence the name.\" The Report further states that a list of such communities was compiled by the Ayyangar Committee, and that the Commission adopted this list, along with those sent by the States, for the pur…"
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Tribal Affairs",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354740&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Union Minister",
+    "Tribes",
+    "Social Justice",
+    "ST"
+   ],
+   "score": 64,
+   "band": "high",
+   "why": {
+    "syllabus": 26,
+    "angles": 20,
+    "ap": 0,
+    "importance": 13,
+    "reuse": 5
    }
   },
   {
@@ -2262,6 +2861,74 @@
    }
   },
   {
+   "id": "1a6766f7fc18",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-24",
+   "time": "17:43",
+   "title": "MoSJE Clarifies State Governments’ Responsibility for Implementation of Reservation Provisions in State Government Recruitments",
+   "summary": "Union Minister of State for Social Justice and Empowerment, Shri Ramdas Athawale, in a written reply to a question by MP Shri Dharmendra Yadav in the Lok Sabha, regarding reservation provisions for Scheduled Castes and Scheduled Tribes, provided clarification on the jurisdiction and responsibilities of State Governments in implementing reservation provisions in government recruitments.",
+   "facts": [],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Social Justice & Empowerment",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354818&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U8",
+     "exam": "G2",
+     "label": "Distribution of Legislative and Executive Powers; Union-State Legislative, Administrative and Financial Relations; Constitutional Bodies; Human Rights Commission; RTI; Lokpal and Lok Ayukta"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice",
+    "APPSC and State recruitment",
+    "High Courts and judicial infrastructure"
+   ],
+   "angles": [
+    "Constitution",
+    "States",
+    "Social Justice"
+   ],
+   "score": 63,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 15,
+    "ap": 0,
+    "importance": 3,
+    "reuse": 15
+   }
+  },
+  {
    "id": "3809ff4a6960",
    "date": "2026-12-24",
    "pubDate": "2026-12-24",
@@ -2425,6 +3092,90 @@
     "ap": 0,
     "importance": 9,
     "reuse": 15
+   }
+  },
+  {
+   "id": "10b11384b4d4",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-24",
+   "time": "17:13",
+   "title": "FUNCTIONING OF EMRSs",
+   "summary": "EMRS are established in tribal dominated blocks having more than 50% ST population and at least 20,000 tribal persons, as per Census 2011. As on date, 728 EMRSs have been approved out of which 539 are functional across the country. In the State of Tamil Nadu, 8 Eklavya Model Residential Schools (EMRSs) have been sanctioned and all are functional.",
+   "facts": [
+    {
+     "angle": "Firsts / records",
+     "text": "However, the number of posts filled in an EMRS depends upon number of sections, number of students and highest class functional."
+    },
+    {
+     "angle": "Agreement / MoU",
+     "text": "Further, State of Tamil Nadu has not yet signed MoU with NESTS and hence only state government is posting staff (teaching and non-teaching) in EMRSs of Tamil Nadu."
+    },
+    {
+     "angle": "Figures",
+     "text": "All new EMRSs having an area of 15 acres, with student capacity of 480 from Classes VI to XII are well equipped with modern design."
+    },
+    {
+     "angle": "Figures",
+     "text": "The reduction in allocation from ₹7,088.60 crore (BE) to ₹4,900 crore (RE) during 2025–26 is primarily due to the phased nature of EMRS construction and the pace of actual expenditure."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Tribal Affairs",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354769&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Geography",
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-C2",
+     "exam": "G1",
+     "label": "National Income and its Concepts; India's National Accounts; Demographic Issues; Poverty and Inequalities; Occupational Structure and Unemployment; Employment and Poverty Eradication Schemes; Rural and Urban Development"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G1-D3",
+     "exam": "G1",
+     "label": "Social Geography of the World, India and Andhra Pradesh - Distribution, Density, Growth, Sex Ratio, Literacy, Occupational Structure, SC/ST Population, Rural-Urban Components, Racial/Tribal/Religious/Linguistic Groups, Urbanisation, Migration and Metropolitan Regions"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Union Minister",
+    "PERSONS",
+    "Census",
+    "ST"
+   ],
+   "score": 62,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 13,
+    "reuse": 5
    }
   },
   {
@@ -3099,6 +3850,92 @@
    }
   },
   {
+   "id": "3e334ff3f6f0",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-24",
+   "time": "17:10",
+   "title": "Progress of Ongoing Tribal Development Schemes",
+   "summary": "The scheme-wise position is given below. (i) Dharti Aaba Janjatiya Gram Utkarsh Abhiyan (DA-JGUA) DAJGUA is being implemented through convergence of interventions of 17 Central Ministries/Departments and State Governments.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "At the national level, the Abhiyan covers 63,843 villages across 2,911 blocks and 549 districts in 26 States and 4 Union Territories, covering approximately 5.4 crore tribal population and 1.1 crore households."
+    },
+    {
+     "angle": "Figures",
+     "text": "Further, 12 roads measuring 15.38 km and 4 bridges for 13 settlements were approved by the Empowered Committee on 26.11.2026."
+    },
+    {
+     "angle": "Figures",
+     "text": "Extension / PM-KISAN / Soil Health 24,450 / 11,911 / 260,893 / 137 147 / 102.1 / 15,973.26 / 137 80 beneficiaries (₹138 lakh) / 0 50 beneficiaries (₹69 lakh) / 0 Work under process for remaining 30 PMMSY beneficiaries; no NLM sanction 0 0 W."
+    },
+    {
+     "angle": "Figures",
+     "text": "Champaran (₹2.36 Cr); Kaimur (₹1.18 Cr) Proposed: 60 (W."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Tribal Affairs",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354766&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Geography",
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Grant",
+    "Union Minister",
+    "Constitution",
+    "Services",
+    "Scheduled Tribe",
+    "Schemes"
+   ],
+   "score": 60,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 11,
+    "reuse": 5
+   }
+  },
+  {
    "id": "06c775d90fff",
    "date": "2026-12-24",
    "pubDate": "2026-12-24",
@@ -3154,6 +3991,65 @@
    }
   },
   {
+   "id": "c172a8a84d9a",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-25",
+   "time": "00:46",
+   "title": "Delimitation and the risk of erasing a political voice",
+   "summary": "By tying Scheduled Caste and Scheduled Tribe seats to 2011 Census figures until after 2051, the new delimitation law risks leaving marginalised communities underrepresented",
+   "facts": [],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/opinion/lead/delimitation-and-the-risk-of-erasing-a-political-voice/article71853601.ece",
+   "bucket": "dynamic",
+   "scope": "dynamic",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G2-M1B-U9",
+     "exam": "G2",
+     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Caste",
+    "Census",
+    "Scheduled Tribe",
+    "Scheduled Caste"
+   ],
+   "score": 59,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
    "id": "55501e46b166",
    "date": "2026-12-24",
    "pubDate": "2026-12-24",
@@ -3195,6 +4091,59 @@
    "angles": [
     "GST",
     "Amendment"
+   ],
+   "score": 59,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 10,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "efa15271d4e1",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-24",
+   "time": "23:26",
+   "title": "Haryana Cong. MPs introduce Bill seeking legal guarantee for MSP",
+   "summary": "",
+   "facts": [],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/haryana/haryana-cong-mps-introduce-bill-seeking-legal-guarantee-for-msp/article71854327.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill",
+    "MSP"
    ],
    "score": 59,
    "band": "medium",
@@ -3558,6 +4507,160 @@
     "ap": 0,
     "importance": 5,
     "reuse": 15
+   }
+  },
+  {
+   "id": "2b6b15149c8d",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-24",
+   "time": "17:00",
+   "title": "Improvement in social Indicators for Tribals",
+   "summary": "24 DEC 2026 5:00PM by PIB Delhi Union Minister of State for Tribal Affairs, Shri Durgadas Uikey, informed the Lok Sabha today that the Government is aware of the challenges faced by Scheduled Tribes (STs) in respect of various socio-economic and human development indicators, including health, education, nutrition and access to basic amenities.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "24 DEC 2026 5:00PM by PIB Delhi Union Minister of State for Tribal Affairs, Shri Durgadas Uikey, informed the Lok Sabha today that the Government is aware of the challenges faced by Scheduled Tribes (STs) in respect of various socio-economic and human development indicators, including health, edu…"
+    },
+    {
+     "angle": "Figures",
+     "text": "The Ministry of Tribal Affairs, in coordination with the concerned Central Ministries/Departments and State Governments, is implementing various schemes and programmes for the socio-economic development and welfare of Scheduled Tribes."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Tribal Affairs",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354745&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy",
+    "Geography",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G1-C1",
+     "exam": "G1",
+     "label": "Basic Characteristics of the Indian Economy; Planning since Independence; NITI Aayog; Growth and Distributive Justice; HDI; Environmental Degradation; Sustainable Development"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Union Minister",
+    "Economic development",
+    "Human development",
+    "Tribes",
+    "Scheduled Tribe",
+    "Schemes"
+   ],
+   "score": 58,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 9,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "78658ebc9a88",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-24",
+   "time": "17:02",
+   "title": "Settlement of Claims under FRA, 2006",
+   "summary": "As per the information reported by the State Government of Madhya Pradesh, the status of FRA implementation in Narmadapuram and Narsinghpur districts since inception of FRA as on 31.10.2026 and during the last 3 years – year wise from FY 2023-2024, is at Annexure .",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "The State Government has further informed that no claims were rejected in either of these districts during the last three years."
+    },
+    {
+     "angle": "Figures",
+     "text": "The Ministry also issues directions to State Governments/UT Administrations from time to time to ensure that all rejections of claims are supported by valid and reasoned orders, duly communicated to the claimants along with information regarding their right to appeal and to ensure that no eligibl…"
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Tribal Affairs",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354748&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    },
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Administration",
+    "Settlement",
+    "Union Minister",
+    "Tribes",
+    "States",
+    "Scheduled Tribe"
+   ],
+   "score": 58,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 9,
+    "reuse": 5
    }
   },
   {
@@ -3946,6 +5049,72 @@
     "angles": 10,
     "ap": 0,
     "importance": 7,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "d43a0616d91e",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-24",
+   "time": "21:42",
+   "title": "India’s net FDI rises to $9.6 billion in April-October; FPI inflows gather pace",
+   "summary": "India’s CAD widens to US$ 19.2 billion (2.0 per cent of GDP) in Q2:2026-27 as compared to US$ 18.8 billion (2.1 per cent of GDP) in Q2:2025-26.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "India’s CAD widens to US$ 19.2 billion (2.0 per cent of GDP) in Q2:2026-27 as compared to US$ 18.8 billion (2.1 per cent of GDP) in Q2:2025-26."
+    }
+   ],
+   "source": "The Hindu — Economy",
+   "sourceId": "hindu-economy",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [
+    "The Hindu — Business"
+   ],
+   "url": "https://www.thehindu.com/business/Economy/indias-net-fdi-rises-to-96-billion-in-april-october-fpi-inflows-gather-pace/article71853904.ece",
+   "bucket": "dynamic",
+   "scope": "dynamic",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-C2",
+     "exam": "G1",
+     "label": "National Income and its Concepts; India's National Accounts; Demographic Issues; Poverty and Inequalities; Occupational Structure and Unemployment; Employment and Poverty Eradication Schemes; Rural and Urban Development"
+    },
+    {
+     "code": "G2-M2A-U1",
+     "exam": "G2",
+     "label": "Structure of the Indian Economy, Economic Planning and Policy - National Income, Occupational Pattern, Growth vs Development, Planning Strategy, New Economic Reforms 1991, Decentralization of Financial Resources, NITI Aayog"
+    },
+    {
+     "code": "G2-M2A-U2",
+     "exam": "G2",
+     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "GDP",
+    "FDI",
+    "CAD"
+   ],
+   "score": 56,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 15,
+    "ap": 0,
+    "importance": 2,
     "reuse": 15
    }
   },
@@ -4461,6 +5630,61 @@
    }
   },
   {
+   "id": "e15d1147a7ee",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-24",
+   "time": "22:20",
+   "title": "Food inflation broadens as price pressures spread across states: RBI",
+   "summary": "Headline CPI inflation remains above the upper tolerance level of 6% for the second consecutive month.",
+   "facts": [],
+   "source": "The Hindu — Economy",
+   "sourceId": "hindu-economy",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [
+    "The Hindu — Business"
+   ],
+   "url": "https://www.thehindu.com/business/Economy/food-inflation-broadens-as-price-pressures-spread-across-states-rbi/article71854070.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U2",
+     "exam": "G2",
+     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
+    },
+    {
+     "code": "G1-C4",
+     "exam": "G1",
+     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Remains",
+    "RBI",
+    "States"
+   ],
+   "score": 54,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 15,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
    "id": "11d2a47c1cc4",
    "date": "2026-12-24",
    "pubDate": "2026-12-24",
@@ -4660,947 +5884,6 @@
    }
   },
   {
-   "id": "3bd85a21ca56",
-   "date": "2026-12-24",
-   "pubDate": "2026-12-24",
-   "time": "12:34",
-   "title": "TECHNOLOGY UPGRADATION UNDER RAMP PROGRAMME",
-   "summary": "24 DEC 2026 12:34PM by PIB Delhi The Raising and Accelerating MSME Performance (RAMP) Programme is a World Bank-supported Central Sector Scheme with an approved outlay of ₹6,062.45 crore (USD 808 million) for FY 2022–23 to FY 2026–27. It aims to enhance MSME competitiveness through improved access to technology, finance, markets, innovation and digitalisation.",
-   "facts": [
-    {
-     "angle": "Scheme / launch",
-     "text": "24 DEC 2026 12:34PM by PIB Delhi The Raising and Accelerating MSME Performance (RAMP) Programme is a World Bank-supported Central Sector Scheme with an approved outlay of ₹6,062.45 crore (USD 808 million) for FY 2022–23 to FY 2026–27."
-    },
-    {
-     "angle": "Scheme / launch",
-     "text": "The Ministry of MSME has launched a first-of-its-kind Online Dispute Resolution (ODR) Portal to facilitate speedy, accessible and cost-effective resolution of delayed payment disputes faced by Micro and Small Enterprises (MSEs) under the RAMP Programme."
-    }
-   ],
-   "source": "PIB",
-   "sourceId": "pib",
-   "official": true,
-   "ministry": "Ministry of Micro,Small & Medium Enterprises",
-   "alsoIn": [],
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354431&reg=3&lang=1",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR",
-    "Economy",
-    "Science, Tech & Environment"
-   ],
-   "units": [
-    {
-     "code": "G2-M2A-U3",
-     "exam": "G2",
-     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
-    },
-    {
-     "code": "G1-C3",
-     "exam": "G1",
-     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
-    },
-    {
-     "code": "G1-B6",
-     "exam": "G1",
-     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
-    },
-    {
-     "code": "G1-F19",
-     "exam": "G1",
-     "label": "Information and Communication Technology - Nature and Scope, ICT in Daily Life, ICT and Industry, ICT and Governance, Netiquettes, Cyber Security"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "States",
-    "Artificial Intelligence"
-   ],
-   "score": 54,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 10,
-    "ap": 0,
-    "importance": 15,
-    "reuse": 5
-   }
-  },
-  {
-   "id": "66b8391462e8",
-   "date": "2026-12-24",
-   "pubDate": "2026-12-24",
-   "time": "16:46",
-   "title": "TDB-DST announces 23 Projects under Second Cohort of RDI Scheme, Committing ₹1,214.33 Crore in Support",
-   "summary": "The announcement was made at a press conference held at Aryabhatta Hall, Technology Bhawan, New Delhi, in the presence of Prof. Umesh V. Waghmare, Chairperson, TDB and Secretary, Department of Science and Technology, and Sh. Rajesh Kumar Pathak, Secretary, Technology Development Board, along with senior officials of DST and TDB and representatives of the media.",
-   "facts": [
-    {
-     "angle": "Summit / exercise",
-     "text": "The announcement was made at a press conference held at Aryabhatta Hall, Technology Bhawan, New Delhi, in the presence of Prof. Umesh V."
-    },
-    {
-     "angle": "Figures",
-     "text": "Waghmare, Chairperson, Technology Development Board and Secretary, Department of Science and Technology, said, “The announcement of the Second Cohort of 23 projects under the RDI Scheme reflects India's growing ambition to develop and own critical technologies across strategic and emerging sectors."
-    },
-    {
-     "angle": "Figures",
-     "text": "With ₹1,214.33 crore in committed RDI support against a cumulative project cost of ₹5,699.68 crore, this initiative will help strengthen indigenous technological capabilities, support high-impact research and advance India's journey towards technological self-reliance.” Sh."
-    },
-    {
-     "angle": "Firsts / records",
-     "text": "In just 11 months since the announcement of the first call, TDB has evaluated around 160 projects and approved 45 projects."
-    }
-   ],
-   "source": "PIB",
-   "sourceId": "pib",
-   "official": true,
-   "ministry": "Ministry of Science & Technology",
-   "alsoIn": [
-    "The Hindu — Business"
-   ],
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354715&reg=3&lang=1",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Science, Tech & Environment",
-   "subjects": [
-    "Science, Tech & Environment",
-    "Economy",
-    "Geography"
-   ],
-   "units": [
-    {
-     "code": "G2-M2B-U1",
-     "exam": "G2",
-     "label": "Technology Missions, Policies and Applications - National S&T Policy"
-    },
-    {
-     "code": "G2-M2B-U3",
-     "exam": "G2",
-     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
-    },
-    {
-     "code": "G2-M2A-U3",
-     "exam": "G2",
-     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
-    },
-    {
-     "code": "G1-F19",
-     "exam": "G1",
-     "label": "Information and Communication Technology - Nature and Scope, ICT in Daily Life, ICT and Industry, ICT and Governance, Netiquettes, Cyber Security"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Agreement",
-    "Indigenous",
-    "Department of Science and Technology"
-   ],
-   "score": 53,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 15,
-    "ap": 0,
-    "importance": 9,
-    "reuse": 5
-   }
-  },
-  {
-   "id": "51424eee6d03",
-   "date": "2026-12-24",
-   "pubDate": "2026-12-24",
-   "time": "08:27",
-   "title": "NDA Parliamentary Party meeting to be held at Parliament House complex in New Delhi today",
-   "summary": "A meeting of the ruling National Democratic Alliance (NDA) Parliamentary Party will be held at the Parliament House complex in New Delhi this morning. Union Ministers and Members of Parliament of the Bharatiya Janata Party and NDA allies from both the Lok Sabha and Rajya Sabha will attend the meeting.",
-   "facts": [],
-   "source": "AIR News — National",
-   "sourceId": "air-national",
-   "official": true,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://newsonair.gov.in/nda-parliamentary-party-meeting-to-be-held-at-parliament-house-complex-in-new-delhi-today/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR"
-   ],
-   "units": [
-    {
-     "code": "G1-B2",
-     "exam": "G1",
-     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
-    },
-    {
-     "code": "G2-M1B-U7",
-     "exam": "G2",
-     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Members",
-    "Union Minister"
-   ],
-   "score": 52,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 10,
-    "ap": 0,
-    "importance": 3,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "887e0f416ebc",
-   "date": "2026-12-24",
-   "pubDate": "2026-12-24",
-   "time": "15:39",
-   "title": "PARLIAMENT QUESTION: Battery Waste Treatment",
-   "summary": "24 DEC 2026 3:39PM by PIB Delhi The Ministry of Environment, Forest and Climate Change (MoEF&CC) has published the Battery Waste Management Rules, 2022 on 24th August, 2022 for environmentally sound management of waste batteries.",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "The rules are based on the concept of Extended Producer Responsibility (EPR) where the producers, including importers, of batteries have been given annual targets for collection and recycling or refurbishment of waste batteries against the batteries placed in the market."
-    },
-    {
-     "angle": "Figures",
-     "text": "A centralized online EPR portal has been developed for registration of producers and recyclers/ refurbishers, exchange of EPR certificates between producers and recyclers/ refurbishers and filing returns by producers and recyclers/refurbishers."
-    },
-    {
-     "angle": "Figures",
-     "text": "Waste Battery includes used or end-of-life batteries, pre-consumer off-spec batteries and batteries whose appropriate-use date has expired and batteries discarded by users."
-    },
-    {
-     "angle": "Figures",
-     "text": "The projected requirement for setting up additional authorised battery recycling and treatment facilities by 2030 would be need-based, depending upon the quantity and composition of waste batteries generated, applicable EPR targets, recycling capacity, technological advancements and growth of the…"
-    }
-   ],
-   "source": "PIB",
-   "sourceId": "pib",
-   "official": true,
-   "ministry": "Ministry of Environment, Forest and Climate Change",
-   "alsoIn": [],
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354613&reg=3&lang=1",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR",
-    "Science, Tech & Environment",
-    "Economy",
-    "Geography"
-   ],
-   "units": [
-    {
-     "code": "G2-M2B-U4",
-     "exam": "G2",
-     "label": "Waste Management and Pollution Control - Solid Waste Classification and Disposal, Types of Environmental Pollution, Pollution Control and Regulation, Transgenics and their Regulation, Eco-Friendly Technologies, Bioremediation"
-    },
-    {
-     "code": "G1-D1",
-     "exam": "G1",
-     "label": "General Geography - Earth in the Solar System, Motions, Time, Seasons, Interior of the Earth, Landforms, Atmosphere, Climate, Oceans, Hydrological Disasters, Marine and Continental Resources"
-    },
-    {
-     "code": "G2-M2B-U5",
-     "exam": "G2",
-     "label": "Environment and Health - Global Warming, Climate Change, Acid Rain, Ozone Depletion, Ocean Acidification; International Initiatives and India's Role; Sustainable Development; Disease Burden, Epidemics and Pandemics; Healthcare Delivery and Public Health Initiatives"
-    },
-    {
-     "code": "G1-B2",
-     "exam": "G1",
-     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Climate Change",
-    "Waste Management"
-   ],
-   "score": 52,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 10,
-    "ap": 0,
-    "importance": 3,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "869f9124fabf",
-   "date": "2026-12-24",
-   "pubDate": "2026-12-24",
-   "time": "17:01",
-   "title": "'My way or highway' won't work: PM Modi's sharp message on Rahul Gandhi branding allies as 'gaddars'",
-   "summary": "PM Modi criticized Rahul Gandhi for calling alliance partners traitors after they supported the delimitation-linked women's reservation bills. He said political differences were natural and warned that branding longtime allies could weaken cooperation within the opposition bloc. Modi also urged opposition parties to support development and women's welfare rather than obstruct government initiatives.",
-   "facts": [],
-   "source": "Times of India — India",
-   "sourceId": "toi-india",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [
-    "Times of India — Top stories"
-   ],
-   "url": "https://timesofindia.indiatimes.com/india/my-way-or-highway-wont-work-pm-modis-sharp-message-on-rahul-gandhi-branding-allies-as-gaddars/articleshow/137013198.cms",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Geography",
-   "subjects": [
-    "Geography",
-    "Polity, Society & IR",
-    "History & Culture"
-   ],
-   "units": [
-    {
-     "code": "G1-B5",
-     "exam": "G1",
-     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
-    },
-    {
-     "code": "G1-D4",
-     "exam": "G1",
-     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
-    },
-    {
-     "code": "G2-S2",
-     "exam": "G2",
-     "label": "Screening S2. Geography"
-    },
-    {
-     "code": "G2-S3",
-     "exam": "G2",
-     "label": "Screening S3. Indian Society"
-    }
-   ],
-   "topics": [
-    "Reservation and social justice"
-   ],
-   "angles": [
-    "Bill",
-    "Bills"
-   ],
-   "score": 51,
-   "band": "medium",
-   "why": {
-    "syllabus": 26,
-    "angles": 10,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "d1c6f0543fc2",
-   "date": "2026-12-24",
-   "pubDate": "2026-12-24",
-   "title": "Lucknow Municipal Corporation approves ₹5,408.30-crore budget for 2027–28",
-   "summary": "The Lucknow Municipal Corporation executive committee approved a budget of ₹5,408.30 crore for 2027&ndash;28. The budget estimates expenditure of ₹3,828.96 crore.",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "The Lucknow Municipal Corporation executive committee approved a budget of ₹5,408.30 crore for 2027&ndash;28."
-    },
-    {
-     "angle": "Figures",
-     "text": "The budget estimates expenditure of ₹3,828.96 crore."
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/lucknow-municipal-corporation-approves-%e2%82%b95408-30-crore-budget-for-2027-28/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR",
-    "Economy"
-   ],
-   "units": [
-    {
-     "code": "G1-B3",
-     "exam": "G1",
-     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
-    },
-    {
-     "code": "G2-M1B-U10",
-     "exam": "G2",
-     "label": "Centralization vs Decentralization; Community Development Programme; Balwant Rai Mehta and Ashok Mehta Committees; 73rd and 74th Constitutional Amendment Acts and their Implementation"
-    }
-   ],
-   "topics": [
-    "AP Panchayati Raj and local bodies"
-   ],
-   "angles": [],
-   "score": 51,
-   "band": "medium",
-   "why": {
-    "syllabus": 30,
-    "angles": 0,
-    "ap": 0,
-    "importance": 6,
-    "reuse": 15
-   },
-   "digest": true
-  },
-  {
-   "id": "b94dd328568c",
-   "date": "2026-12-24",
-   "pubDate": "2026-12-24",
-   "time": "10:54",
-   "title": "Hijab row cases from Karnataka and Prayagraj in the Supreme Court | Explained",
-   "summary": "Two-judge Supreme Court Bench ahs directed the Allahabad case to be heard alongside the pending Karnataka case; this has once again cast light on the various judgements of the Supreme Court around the Essential Religious Practice doctrine",
-   "facts": [
-    {
-     "angle": "Judgment",
-     "text": "Two-judge Supreme Court Bench ahs directed the Allahabad case to be heard alongside the pending Karnataka case; this has once again cast light on the various judgements of the Supreme Court around the Essential Religious Practice doctrine"
-    }
-   ],
-   "source": "The Hindu — National",
-   "sourceId": "hindu-national",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.thehindu.com/news/national/hijab-row-cases-from-karnataka-and-prayagraj-in-the-supreme-court-explained/article71851531.ece",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR"
-   ],
-   "units": [
-    {
-     "code": "G2-M1B-U7",
-     "exam": "G2",
-     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
-    }
-   ],
-   "topics": [
-    "Supreme Court and judicial review"
-   ],
-   "angles": [
-    "Doctrine",
-    "Supreme court",
-    "Judgements"
-   ],
-   "score": 50,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 15,
-    "ap": 0,
-    "importance": 6,
-    "reuse": 5
-   }
-  },
-  {
-   "id": "3f8a0c1ccc9f",
-   "date": "2026-12-24",
-   "pubDate": "2026-12-24",
-   "time": "12:21",
-   "title": "Winter Session of Parliament Day 4 LIVE updates: FM Sitharaman introduces Banking Corporate Governance Reforms Bill",
-   "summary": "Opposition protests in Lok Sabha over Rahul Gandhi being stopped in Bengal",
-   "facts": [],
-   "source": "The Hindu — National",
-   "sourceId": "hindu-national",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [
-    "Indian Express — India"
-   ],
-   "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR",
-    "History & Culture",
-    "Economy"
-   ],
-   "units": [
-    {
-     "code": "G1-B2",
-     "exam": "G1",
-     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
-    },
-    {
-     "code": "G2-M1B-U7",
-     "exam": "G2",
-     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Bill"
-   ],
-   "score": 50,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 5,
-    "ap": 0,
-    "importance": 6,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "21a443fcee3b",
-   "date": "2026-12-24",
-   "pubDate": "2026-12-24",
-   "time": "17:38",
-   "title": "‘Ad spend zero, sales zero’: Raghav Chadha flags Zomato, Swiggy fees in Rajya Sabha as quick-commerce bills climb",
-   "summary": "His remarks come as restaurants report rising platform expenses, and quick-commerce apps like Blinkit, Zepto, and Swiggy Instamart roll back fee waivers and trim discounts.",
-   "facts": [],
-   "source": "Mint — News",
-   "sourceId": "mint-news",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.livemint.com/news/india/ad-spend-zero-sales-zero-raghav-chadha-flags-zomato-swiggy-fees-in-rajya-sabha-as-quick-commerce-bills-climb-11798111557996.html",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR",
-    "Economy"
-   ],
-   "units": [
-    {
-     "code": "G1-B2",
-     "exam": "G1",
-     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
-    },
-    {
-     "code": "G2-M1B-U7",
-     "exam": "G2",
-     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Bill",
-    "Bills"
-   ],
-   "score": 49,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 10,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "d6d90b3a44d4",
-   "date": "2026-12-24",
-   "pubDate": "2026-12-24",
-   "time": "18:32",
-   "title": "French major VINCI Highways enters India with acquisition of Safeway’s 681-km road network",
-   "summary": "The acquisition places VINCI Highways among the ten largest highway concession operators in India by network length, according to a release",
-   "facts": [
-    {
-     "angle": "Firsts / records",
-     "text": "The acquisition places VINCI Highways among the ten largest highway concession operators in India by network length, according to a release"
-    }
-   ],
-   "source": "BusinessLine — Economy",
-   "sourceId": "bl-economy",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.thehindubusinessline.com/economy/logistics/french-major-vinci-highways-enters-india-with-acquisition-of-safeways-681-km-road-network/article71852676.ece",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Geography",
-   "subjects": [
-    "Geography"
-   ],
-   "units": [
-    {
-     "code": "G1-D4",
-     "exam": "G1",
-     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
-    },
-    {
-     "code": "G2-S2",
-     "exam": "G2",
-     "label": "Screening S2. Geography"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Acquisition",
-    "Highways"
-   ],
-   "score": 49,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 10,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "474970c90387",
-   "date": "2026-12-24",
-   "pubDate": "2026-12-24",
-   "time": "19:12",
-   "title": "Organised cultivation, quality standards key to boosting pomegranate exports: Vice-Chancellor",
-   "summary": "",
-   "facts": [],
-   "source": "The Hindu — National",
-   "sourceId": "hindu-national",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.thehindu.com/news/national/karnataka/organised-cultivation-quality-standards-key-to-boosting-pomegranate-exports-vice-chancellor/article71852216.ece",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy"
-   ],
-   "units": [
-    {
-     "code": "G1-C3",
-     "exam": "G1",
-     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
-    },
-    {
-     "code": "G2-M2A-U3",
-     "exam": "G2",
-     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Export",
-    "Exports"
-   ],
-   "score": 49,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 10,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "0c7ce73ecce5",
-   "date": "2026-12-24",
-   "pubDate": "2026-12-24",
-   "title": "Panacea Biotec Wins $37.68 Million UNICEF Vaccine Order",
-   "summary": "Panacea Biotec has received a UNICEF Letter of Award for a long-term arrangement to supply its Easyfive-TT pentavalent vaccine from 2028 to 2030.",
-   "facts": [
-    {
-     "angle": "Award",
-     "text": "Panacea Biotec has received a UNICEF Letter of Award for a long-term arrangement to supply its Easyfive-TT pentavalent vaccine from 2028 to 2030."
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/panacea-biotec-wins-37-68-million-unicef-vaccine-order/",
-   "bucket": "international",
-   "scope": "international",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Science, Tech & Environment",
-   "subjects": [
-    "Science, Tech & Environment"
-   ],
-   "units": [
-    {
-     "code": "G1-F22",
-     "exam": "G1",
-     "label": "Environmental Science - Issues and Concerns, Legal Aspects and Treaties, Biodiversity, Climate Change, Forest and Wildlife, Pollution, Disaster Management, Biotechnology and Nanotechnology, Genetic Engineering, Health and Environment"
-    },
-    {
-     "code": "G2-M2B-U5",
-     "exam": "G2",
-     "label": "Environment and Health - Global Warming, Climate Change, Acid Rain, Ozone Depletion, Ocean Acidification; International Initiatives and India's Role; Sustainable Development; Disease Burden, Epidemics and Pandemics; Healthcare Delivery and Public Health Initiatives"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Award",
-    "Vaccine"
-   ],
-   "score": 49,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 10,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 15
-   },
-   "digest": true
-  },
-  {
-   "id": "3fbe35f12454",
-   "date": "2026-12-24",
-   "pubDate": "2026-12-24",
-   "time": "14:41",
-   "title": "PARLIAMENT QUESTION: EXPANSION OF ATOMIC RESEARCH AND NUCLEAR TECHNOLOGY INFRASTRUCTURE IN HYDERABAD",
-   "summary": "24 DEC 2026 2:41PM by PIB Delhi Atomic Minerals Directorate for Exploration and Research (AMD), a constituent unit of Department of Atomic Energy (DAE), is carrying out integrated and multi-disciplinary exploration to identify and augment atomic and critical mineral resources in potential geological domains to support nuclear power programme of the country.",
-   "facts": [
-    {
-     "angle": "Firsts / records",
-     "text": "In addition, first of its kind CRM of Enriched Boron Carbide has also been produced for the Quality Control of safety rods in Fast Breeder Reactors."
-    },
-    {
-     "angle": "Figures",
-     "text": "As part of the manufacturing activities, Electronics Corporation of India (ECIL), is a PSU under DAE is participating in International Mega Science projects like FAIR, ITER, and Fermi lab wherein Ultra-Stable power convertors, High Voltage power supplies and Solid-state RF power amplifiers were d…"
-    },
-    {
-     "angle": "Figures",
-     "text": "A total investment of Rs. 29.05 crore is envisaged by BARC upto year 2031."
-    }
-   ],
-   "source": "PIB",
-   "sourceId": "pib",
-   "official": true,
-   "ministry": "Department of Atomic Energy",
-   "alsoIn": [],
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354547&reg=3&lang=1",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR",
-    "Science, Tech & Environment",
-    "Economy",
-    "Geography"
-   ],
-   "units": [
-    {
-     "code": "G1-D2",
-     "exam": "G1",
-     "label": "Physical Geography of the World, India and Andhra Pradesh - Physical Divisions, Earthquakes, Landslides, Drainage, Climate and Monsoon, Vegetation, Parks and Sanctuaries, Soils, Rocks and Minerals"
-    },
-    {
-     "code": "G2-M2B-U1",
-     "exam": "G2",
-     "label": "Technology Missions, Policies and Applications - National S&T Policy"
-    },
-    {
-     "code": "G1-F21",
-     "exam": "G1",
-     "label": "Energy Requirement and Efficiency - India's Energy Needs and Deficit, Energy Resources and Dependence, Energy Policy, Government Policies and Programmes, Solar, Wind and Nuclear Energy"
-    },
-    {
-     "code": "G1-B2",
-     "exam": "G1",
-     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Mineral Resources"
-   ],
-   "score": 49,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 5,
-    "ap": 0,
-    "importance": 5,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "0e84d7ff8ecd",
-   "date": "2026-12-24",
-   "pubDate": "2026-12-24",
-   "time": "08:38",
-   "title": "Parliament winter session LIVE: Both Houses to reconvene at 11am; govt to introduce banking reforms bill",
-   "summary": "Parliament Winter Session LIVE updates: The Lok Sabha has set aside four and a half hours, from 11am to 3.30pm, for government business, followed by two and a half hours for private members until 6pm.",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "Parliament Winter Session LIVE updates: The Lok Sabha has set aside four and a half hours, from 11am to 3.30pm, for government business, followed by two and a half hours for private members until 6pm."
-    }
-   ],
-   "source": "Hindustan Times — India",
-   "sourceId": "ht-india",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.hindustantimes.com/india-news/parliament-winter-session-live-updates-lok-sabha-rajya-sabha-banking-reform-bills-gst-bjp-congress-sitharaman-rahul-modi-101798080524794.html",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR",
-    "Economy"
-   ],
-   "units": [
-    {
-     "code": "G1-B2",
-     "exam": "G1",
-     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
-    },
-    {
-     "code": "G2-M1B-U7",
-     "exam": "G2",
-     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
-    },
-    {
-     "code": "G1-C4",
-     "exam": "G1",
-     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Bill",
-    "Members"
-   ],
-   "score": 49,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 10,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "7cf77747e239",
-   "date": "2026-12-24",
-   "pubDate": "2026-12-24",
-   "time": "12:03",
-   "title": "Rajya Sabha MP Mansoor Ali Khan flags rising pendency before National Commission for Minorities",
-   "summary": "Union Minister for Minority Affairs Kiren Rijiju stated that of the 565 complaints received nationally, 187 remained pending as of November 30, 2026. The number of pending complaints had increased from 137 to 187 in just over three months.",
-   "facts": [],
-   "source": "The Hindu — National",
-   "sourceId": "hindu-national",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.thehindu.com/news/cities/bangalore/rajya-sabha-mp-mansoor-ali-khan-flags-rising-pendency-before-national-commission-for-minorities/article71849239.ece",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR"
-   ],
-   "units": [
-    {
-     "code": "G1-B2",
-     "exam": "G1",
-     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
-    },
-    {
-     "code": "G2-M1B-U7",
-     "exam": "G2",
-     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Union Minister",
-    "National Commission for Minorities"
-   ],
-   "score": 49,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 10,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 15
-   }
-  },
-  {
    "id": "576bbeb84d8c",
    "date": "2026-12-24",
    "pubDate": "2026-12-24",
@@ -5650,6 +5933,51 @@
    "band": "medium",
    "why": {
     "syllabus": 14,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "7676e77ecd6b",
+   "date": "2026-12-24",
+   "pubDate": "2026-12-24",
+   "time": "22:05",
+   "title": "India’s southern region heads for trouble as storage in reservoirs drops to 37%",
+   "summary": "Level in India’s 178 major reservoirs declines to 54% of the capacity; situation grim in Telangana, Andhra",
+   "facts": [],
+   "source": "BusinessLine — Economy",
+   "sourceId": "bl-economy",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-southern-region-heads-for-trouble-as-storage-in-reservoirs-drops-to-37/article71853463.ece",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Reservoir"
+   ],
+   "score": 42,
+   "band": "medium",
+   "why": {
+    "syllabus": 12,
     "angles": 5,
     "ap": 20,
     "importance": 0,
