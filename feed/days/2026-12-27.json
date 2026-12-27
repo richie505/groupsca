@@ -1,12 +1,12 @@
 {
  "version": 1,
  "date": "2026-12-27",
- "updated": "2026-12-27T14:44:00.570Z",
+ "updated": "2026-12-27T18:21:30.522Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 1423,
+   "found": 1424,
    "error": null
   },
   {
@@ -24,7 +24,7 @@
   {
    "id": "air",
    "name": "AIR News",
-   "found": 49,
+   "found": 51,
    "error": null
   },
   {
@@ -54,7 +54,7 @@
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 47,
+   "found": 48,
    "error": null
   },
   {
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 10,
+   "found": 9,
    "error": null
   },
   {
@@ -168,7 +168,7 @@
   {
    "id": "hans-ap",
    "name": "The Hans India — Andhra Pradesh",
-   "found": 55,
+   "found": 54,
    "error": null
   },
   {
@@ -180,7 +180,7 @@
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 166,
+   "found": 167,
    "error": null
   },
   {
@@ -204,8 +204,8 @@
   {
    "id": "affairscloud",
    "name": "AffairsCloud",
-   "found": 14,
-   "error": null
+   "found": 0,
+   "error": "timed out"
   }
  ],
  "items": [
@@ -344,6 +344,61 @@
     "importance": 5,
     "reuse": 15
    }
+  },
+  {
+   "id": "1b80f0cac20f",
+   "date": "2026-12-27",
+   "pubDate": "2026-12-27",
+   "title": "US Farm Act 2026 and Its Implications for India’s Basmati Rice Exports",
+   "summary": "The Farm, Food, and National Security Act of 2026 of the United States lists Basmati as a priority term. The law directs US agricultural officials to support trade negoti",
+   "facts": [],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/us-farm-act-2026-and-indias-basmati-rice-exports/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "trade",
+    "Export",
+    "Exports",
+    "States"
+   ],
+   "score": 65,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   },
+   "digest": true
   },
   {
    "id": "d5802d5b18c4",
@@ -700,6 +755,67 @@
    }
   },
   {
+   "id": "4ff97272c510",
+   "date": "2026-12-27",
+   "pubDate": "2026-12-27",
+   "time": "20:59",
+   "title": "Indian farmers, artisans to gain wider access to global markets through recent trade pacts: PM on Mann Ki Baat",
+   "summary": "Prime Minister Narendra Modi today asserted that the Free Trade Agreements signed with several nations this year have opened up new opportunities for the country’s farmers and artisans. Sharing his thoughts in the Mann Ki Baat programme on Akashvani this morning, Mr Modi said that, amidst many global challenges, the Indian economy has performed remarkably […]",
+   "facts": [
+    {
+     "angle": "Agreement / MoU",
+     "text": "Prime Minister Narendra Modi today asserted that the Free Trade Agreements signed with several nations this year have opened up new opportunities for the country’s farmers and artisans."
+    }
+   ],
+   "source": "AIR News — National",
+   "sourceId": "air-national",
+   "official": true,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://newsonair.gov.in/pm-modi-to-address-141st-episode-of-mann-ki-baat-tomorrow/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    },
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    }
+   ],
+   "topics": [
+    "India-EU relations and the FTA"
+   ],
+   "angles": [
+    "trade",
+    "Agreement",
+    "Pact"
+   ],
+   "score": 53,
+   "band": "medium",
+   "why": {
+    "syllabus": 20,
+    "angles": 15,
+    "ap": 0,
+    "importance": 3,
+    "reuse": 15
+   }
+  },
+  {
    "id": "696c276522c2",
    "date": "2026-12-27",
    "pubDate": "2026-12-27",
@@ -945,6 +1061,197 @@
     "angles": 5,
     "ap": 0,
     "importance": 15,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "9490cc81c5d3",
+   "date": "2026-12-27",
+   "pubDate": "2026-12-27",
+   "time": "20:18",
+   "title": "Indian Railways' new Bill proposes ₹2,000 fine for blanket theft after 1.27 cr linen items go missing: What it proposes",
+   "summary": "Proposed amendments to the Railways Act would create a regulatory framework for high-speed rail and strengthen penalties for theft, property damage and stone-pelting. The Bill also addresses onboard safety risks, repeat offences and disruption of train services.",
+   "facts": [],
+   "source": "Mint — News",
+   "sourceId": "mint-news",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.livemint.com/news/india/indian-railways-new-bill-proposes-2-000-fine-for-blanket-theft-after-1-27-cr-linen-items-go-missing-what-it-proposes-11798377567885.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-D4",
+     "exam": "G1",
+     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
+    }
+   ],
+   "topics": [
+    "Railways and multimodal transport"
+   ],
+   "angles": [
+    "Bill",
+    "Railways",
+    "Amendments",
+    "Services",
+    "Amendment"
+   ],
+   "score": 51,
+   "band": "medium",
+   "why": {
+    "syllabus": 20,
+    "angles": 20,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "0a573a5baa5f",
+   "date": "2026-12-27",
+   "pubDate": "2026-12-27",
+   "time": "21:59",
+   "title": "Karur exports ₹6,000 crore worth home textile products annually: report",
+   "summary": "",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Karur exports ₹6,000 crore worth home textile products annually: report"
+    }
+   ],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/cities/Coimbatore/karur-exports-6000-crore-worth-home-textile-products-annually-report/article71862750.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Export",
+    "Exports"
+   ],
+   "score": 51,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 2,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "0917dd6ad76d",
+   "date": "2026-12-27",
+   "pubDate": "2026-12-27",
+   "time": "17:17",
+   "title": "Rising grocery bills and shrinking output: The economic cost of a warming planet",
+   "summary": "Climate change is raising India's costs through heat, farming disruptions, infrastructure damage, and household expenses. India lost 193 billion potential labour hours annually from 2016 to 2025, mainly in agriculture. Heat-related earnings losses reached $174 billion in 2025, or 4.2 per cent of India's GDP. Extreme weather killed 78,000 people, while monsoon damage costs India Rs 30,000-50,000 crore annually.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "India lost 193 billion potential labour hours annually from 2016 to 2025, mainly in agriculture."
+    },
+    {
+     "angle": "Figures",
+     "text": "Heat-related earnings losses reached $174 billion in 2025, or 4.2 per cent of India's GDP."
+    },
+    {
+     "angle": "Figures",
+     "text": "Extreme weather killed 78,000 people, while monsoon damage costs India Rs 30,000-50,000 crore annually."
+    }
+   ],
+   "source": "Times of India — Top stories",
+   "sourceId": "toi-top",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/business/india-business/rising-grocery-bills-and-shrinking-output-the-economic-cost-of-a-warming-planet/articleshow/137081015.cms",
+   "bucket": "dynamic",
+   "scope": "dynamic",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Geography",
+    "Science, Tech & Environment",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G1-D1",
+     "exam": "G1",
+     "label": "General Geography - Earth in the Solar System, Motions, Time, Seasons, Interior of the Earth, Landforms, Atmosphere, Climate, Oceans, Hydrological Disasters, Marine and Continental Resources"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    },
+    {
+     "code": "G2-M2B-U5",
+     "exam": "G2",
+     "label": "Environment and Health - Global Warming, Climate Change, Acid Rain, Ozone Depletion, Ocean Acidification; International Initiatives and India's Role; Sustainable Development; Disease Burden, Epidemics and Pandemics; Healthcare Delivery and Public Health Initiatives"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill",
+    "Bills",
+    "GDP",
+    "Agriculture",
+    "Climate Change"
+   ],
+   "score": 51,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 20,
+    "ap": 0,
+    "importance": 2,
     "reuse": 5
    }
   },
@@ -1206,6 +1513,129 @@
     "ap": 20,
     "importance": 0,
     "reuse": 5
+   }
+  },
+  {
+   "id": "039a4d61d570",
+   "date": "2026-12-27",
+   "pubDate": "2026-12-27",
+   "time": "23:20",
+   "title": "From diversifying fuel imports to offshore exploration - How West Asia crisis reshaped India’s energy security in 2026",
+   "summary": "West Asia's 2026 crisis pushed India to diversify fuel imports, expand domestic oil and gas exploration and accelerate cleaner fuels. India also stepped up strategic petroleum reserves to strengthen energy security against future global supply disruptions.",
+   "facts": [],
+   "source": "Mint — News",
+   "sourceId": "mint-news",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.livemint.com/news/world/from-diversifying-fuel-imports-to-offshore-exploration-how-west-asia-crisis-reshaped-india-s-energy-security-in-2026-11798392451191.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G1-F21",
+     "exam": "G1",
+     "label": "Energy Requirement and Efficiency - India's Energy Needs and Deficit, Energy Resources and Dependence, Energy Policy, Government Policies and Programmes, Solar, Wind and Nuclear Energy"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    },
+    {
+     "code": "G2-M2B-U2",
+     "exam": "G2",
+     "label": "Energy Management - Installed Capacities and Demand, National Energy Policy, National Policy on Biofuels, Bharat Stage Norms, Non-Renewable and Renewable Energy, New Initiatives in the Renewable Sector"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Import",
+    "Imports"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "6faf0dbf4df4",
+   "date": "2026-12-27",
+   "pubDate": "2026-12-27",
+   "time": "22:42",
+   "title": "Identify those responsible for coal mine blast: Meghalaya CM",
+   "summary": "The authorities are yet to ascertain how many people were working in the mine before a blast claimed at least 12 lives; panel constituted by the High Court of Meghalaya to investigate illegal coal trade asks how the bodies were transported to Assam without being detected",
+   "facts": [
+    {
+     "angle": "Report / committee",
+     "text": "The authorities are yet to ascertain how many people were working in the mine before a blast claimed at least 12 lives; panel constituted by the High Court of Meghalaya to investigate illegal coal trade asks how the bodies were transported to Assam without being detected"
+    }
+   ],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/meghalaya/meghalaya-cm-directs-officials-to-identify-those-behind-coal-mine-blast-police-form-sit/article71861527.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M2B-U2",
+     "exam": "G2",
+     "label": "Energy Management - Installed Capacities and Demand, National Energy Policy, National Policy on Biofuels, Bharat Stage Norms, Non-Renewable and Renewable Energy, New Initiatives in the Renewable Sector"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [
+    "High Courts and judicial infrastructure"
+   ],
+   "angles": [
+    "trade",
+    "High Court"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 20,
+    "angles": 10,
+    "ap": 0,
+    "importance": 4,
+    "reuse": 15
    }
   },
   {
@@ -1719,6 +2149,57 @@
     "ap": 20,
     "importance": 0,
     "reuse": 5
+   }
+  },
+  {
+   "id": "7cf2dc7a947b",
+   "date": "2026-12-27",
+   "pubDate": "2026-12-27",
+   "time": "20:42",
+   "title": "Highway shut, flights cancelled, tourists stranded as heavy snowfall blankets Jammu and Kashmir; Videos",
+   "summary": "In Anantnag, the Jammu-Srinagar National Highway remained closed for vehicular movement due to heavy snowfall and inclement weather.",
+   "facts": [],
+   "source": "Hindustan Times — India",
+   "sourceId": "ht-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.hindustantimes.com/india-news/highway-shut-flights-cancelled-tourists-stranded-as-heavy-snowfall-blankets-jammu-and-kashmir-videos-101798380275610.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G1-D4",
+     "exam": "G1",
+     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [
+    "National Highways and land use"
+   ],
+   "angles": [],
+   "score": 41,
+   "band": "medium",
+   "why": {
+    "syllabus": 26,
+    "angles": 0,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
    }
   },
   {
