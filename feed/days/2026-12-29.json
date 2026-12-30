@@ -1,12 +1,12 @@
 {
  "version": 1,
  "date": "2026-12-29",
- "updated": "2026-12-30T07:33:35.781Z",
+ "updated": "2026-12-30T15:24:13.442Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 1610,
+   "found": 1732,
    "error": null
   },
   {
@@ -24,7 +24,7 @@
   {
    "id": "air",
    "name": "AIR News",
-   "found": 56,
+   "found": 57,
    "error": null
   },
   {
@@ -36,14 +36,14 @@
   {
    "id": "ie-india",
    "name": "Indian Express — India",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "ie-explained",
    "name": "Indian Express — Explained",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "toi-india",
@@ -54,7 +54,7 @@
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 46,
+   "found": 48,
    "error": null
   },
   {
@@ -96,8 +96,8 @@
   {
    "id": "ie-economy",
    "name": "Indian Express — Economy",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "mint-news",
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 7,
+   "found": 9,
    "error": null
   },
   {
@@ -174,20 +174,20 @@
   {
    "id": "sakshi",
    "name": "Sakshi",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 10,
+   "error": null
   },
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 143,
+   "found": 146,
    "error": null
   },
   {
    "id": "ie-hyderabad",
    "name": "Indian Express — Hyderabad",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "hindu-telangana",
@@ -2640,6 +2640,70 @@
     "ap": 0,
     "importance": 9,
     "reuse": 5
+   }
+  },
+  {
+   "id": "e6295c8351ac",
+   "date": "2026-12-29",
+   "pubDate": "2026-12-30",
+   "time": "05:15",
+   "title": "Parliament passes Railways (Amendment) Bill, Minister Ashwini Vaishnaw rejects privatisation concern",
+   "summary": "",
+   "facts": [],
+   "source": "Indian Express — India",
+   "sourceId": "ie-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://indianexpress.com/article/india/railways-amendment-bill-2026-lok-sabha-passed-ashwini-vaishnaw-11026276/",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G1-B4",
+     "exam": "G1",
+     "label": "Impact of Liberalization, Privatization and Globalization on Governance; Statutory, Regulatory and Quasi-Judicial Bodies"
+    },
+    {
+     "code": "G1-D4",
+     "exam": "G1",
+     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill",
+    "Railways",
+    "Amendment"
+   ],
+   "score": 60,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 15,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
    }
   },
   {
@@ -5456,81 +5520,6 @@
    "angles": [
     "Yojana",
     "Social security"
-   ],
-   "score": 52,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 10,
-    "ap": 0,
-    "importance": 3,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "519c8c69677f",
-   "date": "2026-12-29",
-   "pubDate": "2026-12-29",
-   "time": "20:35",
-   "title": "DRDO successfully flight-tests advanced version of Pinaka Long Range Guided Rocket",
-   "summary": "29 DEC 2026 8:35PM by PIB Delhi Defence Research & Development Organisation (DRDO) successfully flight-tested an advanced version of Pinaka Long Range Guided Rocket (LRGR) from the Integrated Test Range (ITR), Chandipur in Odisha on December 29, 2026 for its desired maximum range, meeting the Indian Army's Provisional Staff Qualitative Requirements (PSQR).",
-   "facts": [
-    {
-     "angle": "Space / defence",
-     "text": "29 DEC 2026 8:35PM by PIB Delhi Defence Research & Development Organisation (DRDO) successfully flight-tested an advanced version of Pinaka Long Range Guided Rocket (LRGR) from the Integrated Test Range (ITR), Chandipur in Odisha on December 29, 2026 for its desired maximum range, meeting the Ind…"
-    },
-    {
-     "angle": "Space / defence",
-     "text": "This advanced variant incorporates some of the niche guidance and control technologies developed by DRDO."
-    },
-    {
-     "angle": "Space / defence",
-     "text": "Raksha Mantri Shri Rajnath Singh complimented DRDO, Indian Army and the industry on the successful demonstration of the Pinaka long range guided rocket."
-    },
-    {
-     "angle": "Space / defence",
-     "text": "Defence Secretary and Secretary (Department of Defence R&D) Shri Rajesh Kumar Singh and Chairman, DRDO Dr Jagannath Nayak also congratulated all the teams for achieving the mission objectives."
-    }
-   ],
-   "source": "PIB",
-   "sourceId": "pib",
-   "official": true,
-   "ministry": "Ministry of Defence",
-   "alsoIn": [],
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356769&reg=3&lang=1",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Science, Tech & Environment",
-   "subjects": [
-    "Science, Tech & Environment",
-    "Economy"
-   ],
-   "units": [
-    {
-     "code": "G1-F20",
-     "exam": "G1",
-     "label": "Technology in Space and Defence - Indian Space Programme, ISRO, Satellite Programmes, IRNSS, IRS, Defence and Academic Satellites, DRDO"
-    },
-    {
-     "code": "G2-M2B-U1",
-     "exam": "G2",
-     "label": "Technology Missions, Policies and Applications - National S&T Policy"
-    },
-    {
-     "code": "G1-F18",
-     "exam": "G1",
-     "label": "Science and Technology - Nature and Scope, Relevance to Daily Life, National S&T Policy"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "DRDO",
-    "Rocket"
    ],
    "score": 52,
    "band": "medium",
