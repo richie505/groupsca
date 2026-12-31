@@ -1,12 +1,12 @@
 {
  "version": 1,
  "date": "2026-12-30",
- "updated": "2026-12-30T23:08:35.055Z",
+ "updated": "2026-12-31T07:37:54.771Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 1737,
+   "found": 1741,
    "error": null
   },
   {
@@ -24,7 +24,7 @@
   {
    "id": "air",
    "name": "AIR News",
-   "found": 53,
+   "found": 47,
    "error": null
   },
   {
@@ -36,14 +36,14 @@
   {
    "id": "ie-india",
    "name": "Indian Express — India",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "ie-explained",
    "name": "Indian Express — Explained",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "toi-india",
@@ -54,7 +54,7 @@
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 48,
+   "found": 44,
    "error": null
   },
   {
@@ -96,8 +96,8 @@
   {
    "id": "ie-economy",
    "name": "Indian Express — Economy",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "mint-news",
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 8,
+   "found": 10,
    "error": null
   },
   {
@@ -168,26 +168,26 @@
   {
    "id": "hans-ap",
    "name": "The Hans India — Andhra Pradesh",
-   "found": 52,
+   "found": 60,
    "error": null
   },
   {
    "id": "sakshi",
    "name": "Sakshi",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 10,
+   "error": null
   },
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 127,
+   "found": 151,
    "error": null
   },
   {
    "id": "ie-hyderabad",
    "name": "Indian Express — Hyderabad",
-   "found": 0,
-   "error": "HTTP 403"
+   "found": 200,
+   "error": null
   },
   {
    "id": "hindu-telangana",
@@ -2000,6 +2000,88 @@
    }
   },
   {
+   "id": "f2f37ec12ea0",
+   "date": "2026-12-30",
+   "pubDate": "2026-12-30",
+   "time": "13:33",
+   "title": "Global Gender Gap Index Flawed, Excludes Grassroots Representation in Panchayati Raj and Informal Work; PLFS 2025 Shows Female LFPR Rose from 33.9% to 40.0%",
+   "summary": "As per their Report, India has been ranked 131 out of 145 economies on the Global Gender Gap Index (GGGI). GGGI claims to track progress toward gender parity across countries on four dimensions: Economic Participation and Opportunity, Educational Attainment, Health and Survival, and Political Empowerment.",
+   "facts": [
+    {
+     "angle": "Index / rank",
+     "text": "As per their Report, India has been ranked 131 out of 145 economies on the Global Gender Gap Index (GGGI)."
+    },
+    {
+     "angle": "Figures",
+     "text": "The Occupational Safety, Health and Working Conditions (OSH & WC) Code, 2020 regulates health, safety and working conditions for all workers including women workers."
+    },
+    {
+     "angle": "Figures",
+     "text": "The Code on Social Security, 2020 extends social security to all employees and workers including women workers both in the organized and unorganized sectors."
+    },
+    {
+     "angle": "Figures",
+     "text": "The code provides for 26 weeks of paid maternity leave, along with 12 weeks for adoptive and commissioning mothers."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Women and Child Development",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356923&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G1-C2",
+     "exam": "G1",
+     "label": "National Income and its Concepts; India's National Accounts; Demographic Issues; Poverty and Inequalities; Occupational Structure and Unemployment; Employment and Poverty Eradication Schemes; Rural and Urban Development"
+    },
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    },
+    {
+     "code": "G2-M1B-U10",
+     "exam": "G2",
+     "label": "Centralization vs Decentralization; Community Development Programme; Balwant Rai Mehta and Ashok Mehta Committees; 73rd and 74th Constitutional Amendment Acts and their Implementation"
+    }
+   ],
+   "topics": [
+    "Labour codes and industrial relations",
+    "AP Panchayati Raj and local bodies"
+   ],
+   "angles": [
+    "Index"
+   ],
+   "score": 65,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 5,
+    "ap": 0,
+    "importance": 15,
+    "reuse": 15
+   }
+  },
+  {
    "id": "497dfda5ce63",
    "date": "2026-12-30",
    "pubDate": "2026-12-30",
@@ -3269,6 +3351,58 @@
     "importance": 9,
     "reuse": 5
    }
+  },
+  {
+   "id": "821f817c70f6",
+   "date": "2026-12-30",
+   "pubDate": "2026-12-31",
+   "time": "05:29",
+   "title": "‘అరకు కాఫీ’తో గిరిజనుల ఆర్థికాభ్యున్నతి",
+   "summary": "",
+   "facts": [],
+   "source": "Eenadu — Andhra Pradesh",
+   "sourceId": "eenadu-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/cultivation-of-araku-coffee-is-strengthening-the-tribal-communities-economically/1799/126239250",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "GI tag"
+   ],
+   "score": 59,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 10
+   },
+   "lang": "te"
   },
   {
    "id": "7421a11b6e86",
@@ -5486,72 +5620,6 @@
    }
   },
   {
-   "id": "747ebe26b356",
-   "date": "2026-12-30",
-   "pubDate": "2026-12-30",
-   "time": "18:47",
-   "title": "Parliament Question: Disbursement of Educational Loan under PM Vidyalaxmi Scheme",
-   "summary": "30 DEC 2026 6:47PM by PIB Delhi Since the launch of Pradhan Mantri Vidya Laxmi (PM Vidyalaxmi) Scheme on 6 November 2024 till 9 December 2026, a total of 1,56,322 education loans for an amount of ₹ 21,416.34 crore have been sanctioned. Out of these, 13.7% of education loans by number and 32.9% by loan amount have been sanctioned for loans of above ₹25 lakh and up to ₹50 lakh.",
-   "facts": [
-    {
-     "angle": "Scheme / launch",
-     "text": "30 DEC 2026 6:47PM by PIB Delhi Since the launch of Pradhan Mantri Vidya Laxmi (PM Vidyalaxmi) Scheme on 6 November 2024 till 9 December 2026, a total of 1,56,322 education loans for an amount of ₹ 21,416.34 crore have been sanctioned."
-    },
-    {
-     "angle": "Figures",
-     "text": "Out of these, 13.7% of education loans by number and 32.9% by loan amount have been sanctioned for loans of above ₹25 lakh and up to ₹50 lakh."
-    },
-    {
-     "angle": "Figures",
-     "text": "Out of the total 13,134 education loan applications received by these private sector banks, 1,368 applications for an amount ₹131.55 crores have been sanctioned, of which 1,267 applications for an amount of ₹ 40.32 crore have been disbursed."
-    }
-   ],
-   "source": "PIB",
-   "sourceId": "pib",
-   "official": true,
-   "ministry": "Ministry of Education",
-   "alsoIn": [],
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357290&reg=3&lang=1",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR",
-    "Economy"
-   ],
-   "units": [
-    {
-     "code": "G1-B2",
-     "exam": "G1",
-     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
-    },
-    {
-     "code": "G2-M1B-U7",
-     "exam": "G2",
-     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Banks",
-    "Applications"
-   ],
-   "score": 54,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 10,
-    "ap": 0,
-    "importance": 5,
-    "reuse": 15
-   }
-  },
-  {
    "id": "d61744f701cc",
    "date": "2026-12-30",
    "pubDate": "2026-12-31",
@@ -5813,6 +5881,70 @@
     "angles": 0,
     "ap": 20,
     "importance": 2,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "939d2cefd9ac",
+   "date": "2026-12-30",
+   "pubDate": "2026-12-31",
+   "time": "04:40",
+   "title": "NMC bags National Water Management award",
+   "summary": "Nellore Municipal Corporation (NMC) Mayor Roop Kumar Yadav and Commissioner YO Nandan hailed the civic body's top-tier National Water Award from President Droupadi Murmu, crediting Minister Narayana's plans for twice-daily drinking water supply, wastewater recycling, and energy-saving management.",
+   "facts": [
+    {
+     "angle": "Award",
+     "text": "Nellore Municipal Corporation (NMC) Mayor Roop Kumar Yadav and Commissioner YO Nandan hailed the civic body's top-tier National Water Award from President Droupadi Murmu, crediting Minister Narayana's plans for twice-daily drinking water supply, wastewater recycling, and energy-saving management."
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/nellore/nmc-bags-national-water-management-award-1157761",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    },
+    {
+     "code": "G2-M1B-U10",
+     "exam": "G2",
+     "label": "Centralization vs Decentralization; Community Development Programme; Balwant Rai Mehta and Ashok Mehta Committees; 73rd and 74th Constitutional Amendment Acts and their Implementation"
+    },
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    }
+   ],
+   "topics": [
+    "AP Panchayati Raj and local bodies"
+   ],
+   "angles": [
+    "Award"
+   ],
+   "score": 50,
+   "band": "medium",
+   "why": {
+    "syllabus": 20,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
     "reuse": 5
    }
   },
@@ -6210,6 +6342,59 @@
    "lang": "te"
   },
   {
+   "id": "dd60212b9816",
+   "date": "2026-12-30",
+   "pubDate": "2026-12-31",
+   "time": "05:34",
+   "title": "ZP chief Polamreddy Srinivasulu Reddy unveils 2027 diary",
+   "summary": "Nellore Zilla Parishad Chairman Polamreddy Srinivasulu Reddy unveiled the 2027 New Year diary and calendar of the Andhra Pradesh Panchayat Raj Ministerial Employees Association's Nellore unit, praising their vital role in grassroots administration.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/nellore/zp-chief-polamreddy-srinivasulu-reddy-unveils-2027-diary-1157815",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    },
+    {
+     "code": "G2-M1B-U10",
+     "exam": "G2",
+     "label": "Centralization vs Decentralization; Community Development Programme; Balwant Rai Mehta and Ashok Mehta Committees; 73rd and 74th Constitutional Amendment Acts and their Implementation"
+    }
+   ],
+   "topics": [
+    "AP Panchayati Raj and local bodies"
+   ],
+   "angles": [
+    "Administration"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 14,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   }
+  },
+  {
    "id": "e134e4c84515",
    "date": "2026-12-30",
    "pubDate": "2026-12-31",
@@ -6304,6 +6489,98 @@
     "ap": 20,
     "importance": 0,
     "reuse": 5
+   }
+  },
+  {
+   "id": "5699e5b8876a",
+   "date": "2026-12-30",
+   "pubDate": "2026-12-31",
+   "time": "05:16",
+   "title": "విశాఖపట్నం ఎకనమిక్‌ రీజియన్‌లో 41% ప్రాజెక్టుల పనులు ప్రారంభం",
+   "summary": "",
+   "facts": [],
+   "source": "Eenadu — Andhra Pradesh",
+   "sourceId": "eenadu-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/general/1799/126239261",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Launched"
+   ],
+   "score": 42,
+   "band": "medium",
+   "why": {
+    "syllabus": 12,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   },
+   "lang": "te"
+  },
+  {
+   "id": "601afd8848aa",
+   "date": "2026-12-30",
+   "pubDate": "2026-12-31",
+   "time": "05:42",
+   "title": "2026 proves a rewarding year for VMC",
+   "summary": "Vijayawada secured 3rd rank nationally in the Super Swachh League, 2nd in the Swachh Vayu Survekshan, and the State Swachh City Award for 2026–27, while rolling out Rs 259 crore in AMRUT water projects and green infrastructure, VMC Commissioner HM Dhyanachandra announced.",
+   "facts": [
+    {
+     "angle": "Index / rank",
+     "text": "Vijayawada secured 3rd rank nationally in the Super Swachh League, 2nd in the Swachh Vayu Survekshan, and the State Swachh City Award for 2026–27, while rolling out Rs 259 crore in AMRUT water projects and green infrastructure, VMC Commissioner HM Dhyanachandra announced."
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/vijayawada/2026-proves-a-rewarding-year-for-vmc-1157825",
+   "bucket": "ap",
+   "scope": "dynamic",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [],
+   "topics": [],
+   "angles": [
+    "Award",
+    "League",
+    "Rank"
+   ],
+   "score": 41,
+   "band": "medium",
+   "why": {
+    "syllabus": 4,
+    "angles": 15,
+    "ap": 20,
+    "importance": 2,
+    "reuse": 0
    }
   },
   {
@@ -6477,6 +6754,139 @@
     "ap": 20,
     "importance": 0,
     "reuse": 5
+   }
+  },
+  {
+   "id": "1ca492ad27e9",
+   "date": "2026-12-30",
+   "pubDate": "2026-12-31",
+   "time": "05:30",
+   "title": "RASS-KVK honours 10 women farmers in Tirupati",
+   "summary": "Around 10 women farmers adopted by RASS-KVK were honoured at ANGRAU RARS in Tirupati for the International Year of the Woman Farmer 2026, highlighting Chittoor's K Mamatha for earning Rs 4–5 lakh annually through integrated farming.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Around 10 women farmers adopted by RASS-KVK were honoured at ANGRAU RARS in Tirupati for the International Year of the Woman Farmer 2026, highlighting Chittoor's K Mamatha for earning Rs 4–5 lakh annually through integrated farming."
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/tirupathi/rass-kvk-honours-10-women-farmers-in-tirupati-1157810",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 37,
+   "band": "low",
+   "why": {
+    "syllabus": 12,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "fd1288127383",
+   "date": "2026-12-30",
+   "pubDate": "2026-12-31",
+   "time": "05:11",
+   "title": "Tomato farmers hit hard as price crashes to Rs 3 per kg",
+   "summary": "Pattikonda tomato growers face heavy losses Prices crash below cultivation costs Farmers seek urgent govt intervention",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/kurnool/tomato-farmers-hit-hard-as-price-crashes-to-rs-3-per-kg-1157783",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 37,
+   "band": "low",
+   "why": {
+    "syllabus": 12,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "2f7a41bd7e87",
+   "date": "2026-12-30",
+   "pubDate": "2026-12-31",
+   "time": "04:56",
+   "title": "Table Tennis Championship witnesses keen contests",
+   "summary": "The State and Inter-District Table Tennis Championship is underway at the Sri Thyagaraja Narayanadasa Seva Samiti Auditorium in Rajamahendravaram, featuring intense league and team matches in the Under-11, Under-13, and Under-15 categories organised by the East Godavari Table Tennis Association.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/rajahmundry/table-tennis-championship-witnesses-keen-contests-1157773",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Current Affairs",
+   "subjects": [
+    "Current Affairs"
+   ],
+   "units": [],
+   "topics": [],
+   "angles": [
+    "League",
+    "Tennis",
+    "Championship"
+   ],
+   "score": 35,
+   "band": "low",
+   "why": {
+    "syllabus": 0,
+    "angles": 15,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 0
    }
   }
  ]
