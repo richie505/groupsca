@@ -1,12 +1,12 @@
 {
  "version": 1,
  "date": "2026-12-30",
- "updated": "2026-12-31T07:37:54.771Z",
+ "updated": "2026-12-31T15:33:59.083Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 1741,
+   "found": 1792,
    "error": null
   },
   {
@@ -24,7 +24,7 @@
   {
    "id": "air",
    "name": "AIR News",
-   "found": 47,
+   "found": 54,
    "error": null
   },
   {
@@ -36,14 +36,14 @@
   {
    "id": "ie-india",
    "name": "Indian Express — India",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "ie-explained",
    "name": "Indian Express — Explained",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "toi-india",
@@ -54,7 +54,7 @@
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 44,
+   "found": 46,
    "error": null
   },
   {
@@ -96,8 +96,8 @@
   {
    "id": "ie-economy",
    "name": "Indian Express — Economy",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "mint-news",
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 10,
+   "found": 11,
    "error": null
   },
   {
@@ -168,26 +168,26 @@
   {
    "id": "hans-ap",
    "name": "The Hans India — Andhra Pradesh",
-   "found": 60,
+   "found": 58,
    "error": null
   },
   {
    "id": "sakshi",
    "name": "Sakshi",
-   "found": 10,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 151,
+   "found": 157,
    "error": null
   },
   {
    "id": "ie-hyderabad",
    "name": "Indian Express — Hyderabad",
-   "found": 200,
-   "error": null
+   "found": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "hindu-telangana",
@@ -1928,6 +1928,92 @@
     "angles": 20,
     "ap": 0,
     "importance": 7,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "086508f6c2a7",
+   "date": "2026-12-30",
+   "pubDate": "2026-12-30",
+   "time": "15:04",
+   "title": "Year-End Review for 2026 - Department of School Education & Literacy, Union Ministry of Education",
+   "summary": "Key achievements of the Department are summarised below: 1. Samagra Shiksha Overall Achievements for 2026-27 as on 30.11.2026 ( Source: PRABANDH ): I. Free uniforms were distributed to 3.61 crore students & free textbooks to 7.03 crore students. Remedial teaching benefited 40 lakh students. 49.4 lakh children were covered under Section 12 (1)(c) of the RTE Act.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Free uniforms were distributed to 3.61 crore students & free textbooks to 7.03 crore students."
+    },
+    {
+     "angle": "Figures",
+     "text": "Remedial teaching benefited 40 lakh students."
+    },
+    {
+     "angle": "Figures",
+     "text": "49.4 lakh children were covered under Section 12 (1)(c) of the RTE Act."
+    },
+    {
+     "angle": "Figures",
+     "text": "Special training was provided to 1.9 lakh out-of-school children (excluding migrants)."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Education",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356984&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Geography",
+    "Science, Tech & Environment",
+    "History & Culture",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    },
+    {
+     "code": "G2-M2B-U4",
+     "exam": "G2",
+     "label": "Waste Management and Pollution Control - Solid Waste Classification and Disposal, Types of Environmental Pollution, Pollution Control and Regulation, Transgenics and their Regulation, Eco-Friendly Technologies, Bioremediation"
+    },
+    {
+     "code": "G1-D4",
+     "exam": "G1",
+     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [
+    "AP school education, RTE and KGBV",
+    "CBSE and national school policy"
+   ],
+   "angles": [
+    "Award",
+    "States"
+   ],
+   "score": 66,
+   "band": "high",
+   "why": {
+    "syllabus": 26,
+    "angles": 10,
+    "ap": 0,
+    "importance": 15,
     "reuse": 15
    }
   },
@@ -5507,59 +5593,6 @@
     "ap": 0,
     "importance": 15,
     "reuse": 5
-   }
-  },
-  {
-   "id": "302552693bf4",
-   "date": "2026-12-30",
-   "pubDate": "2026-12-30",
-   "time": "12:41",
-   "title": "Lok Sabha’s shortest Winter Session logs 141% productivity, 7 Bills passed",
-   "summary": "",
-   "facts": [],
-   "source": "Indian Express — India",
-   "sourceId": "ie-india",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://indianexpress.com/article/india/lok-sabha-winter-session-2026-productivity-bills-passed-11026703/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR"
-   ],
-   "units": [
-    {
-     "code": "G1-B2",
-     "exam": "G1",
-     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
-    },
-    {
-     "code": "G2-M1B-U7",
-     "exam": "G2",
-     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "Bill",
-    "Bills",
-    "Shortest"
-   ],
-   "score": 54,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 15,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 15
    }
   },
   {
