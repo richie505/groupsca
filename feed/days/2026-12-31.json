@@ -1,30 +1,30 @@
 {
  "version": 1,
  "date": "2026-12-31",
- "updated": "2026-12-31T15:33:59.083Z",
+ "updated": "2026-12-31T20:24:06.589Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 1792,
-   "error": null
+   "found": 0,
+   "error": "no items parsed"
   },
   {
    "id": "pib-vijayawada",
    "name": "PIB Vijayawada",
-   "found": 5,
-   "error": null
+   "found": 0,
+   "error": "no items parsed"
   },
   {
    "id": "pib-hyderabad",
    "name": "PIB Hyderabad",
-   "found": 237,
-   "error": null
+   "found": 0,
+   "error": "no items parsed"
   },
   {
    "id": "air",
    "name": "AIR News",
-   "found": 54,
+   "found": 46,
    "error": null
   },
   {
@@ -54,7 +54,7 @@
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 46,
+   "found": 47,
    "error": null
   },
   {
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 11,
+   "found": 10,
    "error": null
   },
   {
@@ -168,7 +168,7 @@
   {
    "id": "hans-ap",
    "name": "The Hans India — Andhra Pradesh",
-   "found": 58,
+   "found": 57,
    "error": null
   },
   {
@@ -180,7 +180,7 @@
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 157,
+   "found": 106,
    "error": null
   },
   {
@@ -899,6 +899,61 @@
     "angles": 10,
     "ap": 0,
     "importance": 15,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "8b4ee2453e9a",
+   "date": "2026-12-31",
+   "pubDate": "2027-01-01",
+   "time": "01:08",
+   "title": "AP nods Rs 1.03 Lakh-cr AirTrunk data centre projects",
+   "summary": "550 acres, Rs 6,000-crore SGST reimbursements cleared AirTrunk must retain 51 per cent stake in both project SPVs",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "550 acres, Rs 6,000-crore SGST reimbursements cleared AirTrunk must retain 51 per cent stake in both project SPVs"
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/amaravati/ap-nods-rs-103-lakh-cr-airtrunk-data-centre-projects-1158049",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-F19",
+     "exam": "G1",
+     "label": "Information and Communication Technology - Nature and Scope, ICT in Daily Life, ICT and Industry, ICT and Governance, Netiquettes, Cyber Security"
+    },
+    {
+     "code": "G2-M2A-U5",
+     "exam": "G2",
+     "label": "Agriculture and Allied, Industrial and Services Sectors of Andhra Pradesh - Production Trends, Cropping Pattern, Rural Credit, Agricultural Marketing, Schemes, Industry Policy and Incentives, MSMEs, Industrial Corridors, IT and Electronics"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 63,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 0,
+    "ap": 20,
+    "importance": 4,
     "reuse": 15
    }
   },
@@ -2221,6 +2276,59 @@
    "digest": true
   },
   {
+   "id": "5e469004da87",
+   "date": "2026-12-31",
+   "pubDate": "2026-12-31",
+   "time": "21:47",
+   "title": "Govt extends duty-free cotton imports till June 30",
+   "summary": "The extension is expected to lower input costs across the textile and apparel industries",
+   "facts": [],
+   "source": "BusinessLine — Economy",
+   "sourceId": "bl-economy",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindubusinessline.com/markets/commodities/govt-extends-duty-free-cotton-imports-till-june-30/article71877584.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Import",
+    "Imports",
+    "Industries"
+   ],
+   "score": 54,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 15,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
    "id": "500cfa779169",
    "date": "2026-12-31",
    "pubDate": "2026-12-31",
@@ -2315,6 +2423,59 @@
     "Export",
     "Exports",
     "Drug controller general"
+   ],
+   "score": 54,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 15,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "814bbb334c1e",
+   "date": "2026-12-31",
+   "pubDate": "2026-12-31",
+   "time": "20:29",
+   "title": "PM Modi Dials Ladakh Lt Governor As Avalanche Death Count Rises To 7",
+   "summary": "With both highways to Ladakh shut, the administration is flying in essential supplies from Chandigarh.",
+   "facts": [],
+   "source": "NDTV — India",
+   "sourceId": "ndtv-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.ndtv.com/india-news/pm-modi-dials-ladakh-lt-governor-as-avalanche-death-count-rises-to-7-12535812#publisher=newsstand",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Administration",
+    "Governor",
+    "Highways"
    ],
    "score": 54,
    "band": "medium",
@@ -3403,6 +3564,64 @@
    }
   },
   {
+   "id": "7207b8af3f37",
+   "date": "2026-12-31",
+   "pubDate": "2026-12-31",
+   "time": "22:06",
+   "title": "Robust demand lifts Indian coffee exports to a new high in 2026",
+   "summary": "Shipment volumes up 20% at record 4.58 lakh tonnes, value up 7% at $2.18 billion",
+   "facts": [
+    {
+     "angle": "Firsts / records",
+     "text": "Shipment volumes up 20% at record 4.58 lakh tonnes, value up 7% at $2.18 billion"
+    }
+   ],
+   "source": "BusinessLine — Economy",
+   "sourceId": "bl-economy",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindubusinessline.com/economy/agri-business/robust-demand-lifts-indian-coffee-exports-to-a-new-high-in-2026/article71876817.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Export",
+    "Exports"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
    "id": "e9ef1ed933d7",
    "date": "2026-12-31",
    "pubDate": "2026-12-31",
@@ -4267,22 +4486,79 @@
    }
   },
   {
-   "id": "7eda77d78da1",
+   "id": "405c3b689e58",
    "date": "2026-12-31",
    "pubDate": "2026-12-31",
-   "time": "10:24",
-   "title": "Khadi sales cross ₹32,500 crore in 5 years, support 500,000 artisans: MSME ministry",
-   "summary": "The ministry is focusing on improving design, marketability and digital access to strengthen Khadi’s competitiveness",
-   "facts": [],
-   "source": "Hindustan Times — India",
-   "sourceId": "ht-india",
+   "time": "21:27",
+   "title": "Justice Tapabrata Chakraborty appointed as Chief Justice of Telangana High Court",
+   "summary": "",
+   "facts": [
+    {
+     "angle": "Appointed",
+     "text": "Justice Tapabrata Chakraborty appointed as Chief Justice of Telangana High Court"
+    }
+   ],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
    "official": false,
    "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.hindustantimes.com/india-news/khadi-sales-cross-32-500-crore-in-5-years-support-500-000-artisans-msme-ministry-101798692854731.html",
+   "alsoIn": [
+    "The Hindu — Telangana"
+   ],
+   "url": "https://www.thehindu.com/news/national/telangana/justice-tapabrata-chakraborty-appointed-as-chief-justice-of-telangana-high-court/article71877281.ece",
    "bucket": "national",
    "scope": "national",
    "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [
+    "High Courts and judicial infrastructure"
+   ],
+   "angles": [
+    "Chief Justice",
+    "High Court",
+    "Appointed"
+   ],
+   "score": 46,
+   "band": "medium",
+   "why": {
+    "syllabus": 20,
+    "angles": 15,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "a91cc5db23b2",
+   "date": "2026-12-31",
+   "pubDate": "2027-01-01",
+   "time": "00:57",
+   "title": "APSCHE announces CET schedule for 2027-28",
+   "summary": "APEAPCET (Engg) to be held from April 9 to 13 Agriculture and Pharmacy tests on April 21 and 22 MBA, MCA, Law, B Ed, PG exams in May",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/vijayawada/apsche-announces-cet-schedule-for-2027-28-1158042",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
    "exams": [
     "G1",
     "G2"
@@ -4305,226 +4581,63 @@
    ],
    "topics": [],
    "angles": [
-    "Years"
+    "Agriculture"
    ],
-   "score": 46,
+   "score": 42,
    "band": "medium",
    "why": {
-    "syllabus": 24,
+    "syllabus": 12,
     "angles": 5,
-    "ap": 0,
-    "importance": 2,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "695951afa65e",
-   "date": "2026-12-31",
-   "pubDate": "2026-12-31",
-   "time": "09:29",
-   "title": "Rabi onion acreage dips 3% amid drought, moisture stress in key producing States",
-   "summary": "The acreage lag comes on the heels of tight supply this year as production declined by over 6 per cent in 2025-26 crop year",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "The acreage lag comes on the heels of tight supply this year as production declined by over 6 per cent in 2025-26 crop year"
-    }
-   ],
-   "source": "BusinessLine — Economy",
-   "sourceId": "bl-economy",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.thehindubusinessline.com/economy/agri-business/rabi-onion-acreage-dips-3-amid-drought-moisture-stress-in-key-producing-states/article71869080.ece",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy",
-    "Geography"
-   ],
-   "units": [
-    {
-     "code": "G1-C3",
-     "exam": "G1",
-     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
-    },
-    {
-     "code": "G2-M2A-U3",
-     "exam": "G2",
-     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
-    },
-    {
-     "code": "G1-D2",
-     "exam": "G1",
-     "label": "Physical Geography of the World, India and Andhra Pradesh - Physical Divisions, Earthquakes, Landslides, Drainage, Climate and Monsoon, Vegetation, Parks and Sanctuaries, Soils, Rocks and Minerals"
-    },
-    {
-     "code": "G2-S2",
-     "exam": "G2",
-     "label": "Screening S2. Geography"
-    }
-   ],
-   "topics": [],
-   "angles": [
-    "States"
-   ],
-   "score": 46,
-   "band": "medium",
-   "why": {
-    "syllabus": 24,
-    "angles": 5,
-    "ap": 0,
-    "importance": 2,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "0faadad5d7bc",
-   "date": "2026-12-31",
-   "pubDate": "2026-12-31",
-   "time": "19:17",
-   "title": "CAQMs 146th Enforcement Task Force Meeting Reviews Enforcement Actions and Compliance Status Across NCR",
-   "summary": "During the 15-day reporting period, a total of 204 inspections were reported, comprising 75 inspections at Construction & Demolition (C&D) sites, 74 in the Industrial Sector and 55 related to Diesel Generator (DG) sets. Based on the sector-wise, proposed action summary, 71 violations were reported provisionally, comprising 37 across C&D, 14 across the Industrial Sector and 20 units involving 23 DG sets.",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "The ETF was also apprised of inspections of 39 redeveloped road stretches covering 41.555 km in Karnal on 22.12.2026."
-    },
-    {
-     "angle": "Figures",
-     "text": "End-to-end paving in accordance with the CAQM framework was observed along 36.955 km, while 4.6 km across five stretches under the Municipal Corporation of Karnal lacked end-to-end paving."
-    },
-    {
-     "angle": "Figures",
-     "text": "As per the violations reported by the concerned sectors, various enforcement actions have been proposed."
-    },
-    {
-     "angle": "Figures",
-     "text": "The status of EC letters, advisories, referrals to CPCB, SCN-related actions, prosecution and proposed changes in decisions was also taken note of by the Task Force."
-    }
-   ],
-   "source": "PIB",
-   "sourceId": "pib",
-   "official": true,
-   "ministry": "Ministry of Environment, Forest and Climate Change",
-   "alsoIn": [],
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357858&reg=3&lang=1",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Polity, Society & IR",
-   "subjects": [
-    "Polity, Society & IR",
-    "Economy",
-    "Science, Tech & Environment"
-   ],
-   "units": [
-    {
-     "code": "G2-M2B-U4",
-     "exam": "G2",
-     "label": "Waste Management and Pollution Control - Solid Waste Classification and Disposal, Types of Environmental Pollution, Pollution Control and Regulation, Transgenics and their Regulation, Eco-Friendly Technologies, Bioremediation"
-    },
-    {
-     "code": "G1-F22",
-     "exam": "G1",
-     "label": "Environmental Science - Issues and Concerns, Legal Aspects and Treaties, Biodiversity, Climate Change, Forest and Wildlife, Pollution, Disaster Management, Biotechnology and Nanotechnology, Genetic Engineering, Health and Environment"
-    },
-    {
-     "code": "G1-C5",
-     "exam": "G1",
-     "label": "Andhra Pradesh Economy after Bifurcation (2014) and the A.P. Reorganisation Act, 2014 - Economic Issues, Central Assistance, Special Status and the Controversy"
-    },
-    {
-     "code": "G2-M2A-U5",
-     "exam": "G2",
-     "label": "Agriculture and Allied, Industrial and Services Sectors of Andhra Pradesh - Production Trends, Cropping Pattern, Rural Credit, Agricultural Marketing, Schemes, Industry Policy and Incentives, MSMEs, Industrial Corridors, IT and Electronics"
-    }
-   ],
-   "topics": [
-    "Air pollution and urban environmental health",
-    "Amaravati Capital Region",
-    "AP Panchayati Raj and local bodies"
-   ],
-   "angles": [
-    "Construction",
-    "Air Quality"
-   ],
-   "score": 44,
-   "band": "medium",
-   "why": {
-    "syllabus": 26,
-    "angles": 10,
-    "ap": 0,
-    "importance": 3,
+    "ap": 20,
+    "importance": 0,
     "reuse": 5
    }
   },
   {
-   "id": "67382caacc8d",
+   "id": "3e30f0b8ee99",
    "date": "2026-12-31",
    "pubDate": "2026-12-31",
-   "time": "08:39",
-   "title": "Centre tells Rajya Sabha it has no national data on Mission Vatsalya aid for child sexual offence victims",
-   "summary": "The response was given to a question raised by PMK MP Dr Anbumani Ramadoss, who had sought State-wise figures for the last five years.",
-   "facts": [
-    {
-     "angle": "Figures",
-     "text": "The response was given to a question raised by PMK MP Dr Anbumani Ramadoss, who had sought State-wise figures for the last five years."
-    }
-   ],
-   "source": "Hindustan Times — India",
-   "sourceId": "ht-india",
+   "time": "21:00",
+   "title": "ఏపీలో నాలుగు గ్రామ పంచాయతీలకు జాతీయ పురస్కారాలు",
+   "summary": "",
+   "facts": [],
+   "source": "Eenadu — Andhra Pradesh",
+   "sourceId": "eenadu-ap",
    "official": false,
    "ministry": "",
    "alsoIn": [],
-   "url": "https://www.hindustantimes.com/india-news/centre-tells-rajya-sabha-it-has-no-national-data-on-mission-vatsalya-aid-for-child-sexual-offence-victims-101798685864724.html",
-   "bucket": "national",
+   "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/national-awards-for-four-gram-panchayats-in-ap/1701/126239546",
+   "bucket": "ap",
    "scope": "national",
-   "ap": false,
+   "ap": true,
    "exams": [
-    "G1",
     "G2"
    ],
    "subject": "Polity, Society & IR",
    "subjects": [
-    "Polity, Society & IR",
-    "Science, Tech & Environment"
+    "Polity, Society & IR"
    ],
    "units": [
     {
-     "code": "G1-B2",
-     "exam": "G1",
-     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
-    },
-    {
-     "code": "G2-M1B-U7",
+     "code": "G2-M1B-U10",
      "exam": "G2",
-     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+     "label": "Centralization vs Decentralization; Community Development Programme; Balwant Rai Mehta and Ashok Mehta Committees; 73rd and 74th Constitutional Amendment Acts and their Implementation"
     }
    ],
    "topics": [],
    "angles": [
-    "Years"
+    "Awards"
    ],
-   "score": 44,
+   "score": 42,
    "band": "medium",
    "why": {
-    "syllabus": 24,
+    "syllabus": 12,
     "angles": 5,
-    "ap": 0,
+    "ap": 20,
     "importance": 0,
-    "reuse": 15
-   }
+    "reuse": 5
+   },
+   "lang": "te"
   },
   {
    "id": "fa1694ca295e",
