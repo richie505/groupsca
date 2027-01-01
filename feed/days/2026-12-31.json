@@ -1,13 +1,13 @@
 {
  "version": 1,
  "date": "2026-12-31",
- "updated": "2026-12-31T22:59:33.848Z",
+ "updated": "2027-01-01T07:49:50.129Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 0,
-   "error": "no items parsed"
+   "found": 4,
+   "error": null
   },
   {
    "id": "pib-vijayawada",
@@ -54,7 +54,7 @@
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 44,
+   "found": 45,
    "error": null
   },
   {
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 10,
+   "found": 9,
    "error": null
   },
   {
@@ -168,7 +168,7 @@
   {
    "id": "hans-ap",
    "name": "The Hans India — Andhra Pradesh",
-   "found": 58,
+   "found": 60,
    "error": null
   },
   {
@@ -180,7 +180,7 @@
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 106,
+   "found": 159,
    "error": null
   },
   {
@@ -2037,6 +2037,64 @@
    "why": {
     "syllabus": 30,
     "angles": 5,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "13b5d3205ebc",
+   "date": "2026-12-31",
+   "pubDate": "2026-12-31",
+   "time": "09:29",
+   "title": "Farmers shift to best suited crops amid water scarcity",
+   "summary": "Amid 31 per cent rainfall deficit across the country, the government is confident of minimal impact on Rabi crops betting on higher yield in the main winter crops growing states",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Amid 31 per cent rainfall deficit across the country, the government is confident of minimal impact on Rabi crops betting on higher yield in the main winter crops growing states"
+    }
+   ],
+   "source": "BusinessLine — Economy",
+   "sourceId": "bl-economy",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-shift-to-best-suited-crops-amid-water-scarcity/article71865297.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    },
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Rainfall",
+    "States"
+   ],
+   "score": 55,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
     "ap": 0,
     "importance": 6,
     "reuse": 15
@@ -4490,6 +4548,58 @@
    }
   },
   {
+   "id": "bc348f34aa82",
+   "date": "2026-12-31",
+   "pubDate": "2027-01-01",
+   "time": "05:22",
+   "title": "RINL teams excel at National Convention",
+   "summary": "Visakhapatnam Steel Plant’s RINL won 10 Par Excellence and 4 Excellent awards at QCFI’s 40th NCQC-2026 in Bhubaneswar across LQC and 5S teams.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/visakhapatnam/rinl-teams-excel-at-national-convention-1158227",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C5",
+     "exam": "G1",
+     "label": "Andhra Pradesh Economy after Bifurcation (2014) and the A.P. Reorganisation Act, 2014 - Economic Issues, Central Assistance, Special Status and the Controversy"
+    },
+    {
+     "code": "G2-M2A-U5",
+     "exam": "G2",
+     "label": "Agriculture and Allied, Industrial and Services Sectors of Andhra Pradesh - Production Trends, Cropping Pattern, Rural Credit, Agricultural Marketing, Schemes, Industry Policy and Incentives, MSMEs, Industrial Corridors, IT and Electronics"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Award",
+    "Convention"
+   ],
+   "score": 47,
+   "band": "medium",
+   "why": {
+    "syllabus": 12,
+    "angles": 10,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   }
+  },
+  {
    "id": "9d12d9776710",
    "date": "2026-12-31",
    "pubDate": "2026-12-31",
@@ -4542,70 +4652,6 @@
     "angles": 5,
     "ap": 0,
     "importance": 2,
-    "reuse": 15
-   }
-  },
-  {
-   "id": "85d275b3059d",
-   "date": "2026-12-31",
-   "pubDate": "2026-12-31",
-   "time": "11:50",
-   "title": "Delimitation, inflation, paper leaks: Kharge tears into Centre in year-end recap",
-   "summary": "Kharge's sharpest criticism was directed at Wednesday's notification constituting the delimitation commission, with retired Supreme Court judge Justice Satish Chandra Sharma as its chairperson and CEC Gyanesh Kumar as an ex-officio member.",
-   "facts": [],
-   "source": "Times of India — India",
-   "sourceId": "toi-india",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://timesofindia.indiatimes.com/india/delimitation-inflation-paper-leaks-kharge-tears-into-centre-in-year-end-recap/articleshow/137189692.cms",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Economy",
-   "subjects": [
-    "Economy",
-    "Polity, Society & IR"
-   ],
-   "units": [
-    {
-     "code": "G2-M1B-U9",
-     "exam": "G2",
-     "label": "Centre-State Relations and the Need for Reforms - Rajamannar, Sarkaria and Punchhi; Unitary and Federal Features; Political Parties and the Party System; Elections and Electoral Reforms; Anti-Defection Law"
-    },
-    {
-     "code": "G1-C4",
-     "exam": "G1",
-     "label": "Financial Institutions, RBI and Monetary Policy, Banking Reforms, NPAs, Financial Markets, SEBI, Indian Tax System, GST, Centre-State Financial Relations, Public Debt and Expenditure, Fiscal Policy and Budget"
-    },
-    {
-     "code": "G2-M1B-U7",
-     "exam": "G2",
-     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
-    },
-    {
-     "code": "G2-M2A-U2",
-     "exam": "G2",
-     "label": "Money, Banking, Public Finance and Foreign Trade - Money Supply, RBI and Monetary Policy, Banking Reforms, Inflation, Fiscal Policy and FRBM, Tax Structure, GST, Union Budget, BoP and FDI"
-    }
-   ],
-   "topics": [
-    "Supreme Court and judicial review"
-   ],
-   "angles": [
-    "Supreme court"
-   ],
-   "score": 46,
-   "band": "medium",
-   "why": {
-    "syllabus": 26,
-    "angles": 5,
-    "ap": 0,
-    "importance": 0,
     "reuse": 15
    }
   },
@@ -4805,6 +4851,55 @@
    }
   },
   {
+   "id": "4ef5e2d0046a",
+   "date": "2026-12-31",
+   "pubDate": "2027-01-01",
+   "time": "04:50",
+   "title": "Vijayawada: Drinking water plant inaugurated",
+   "summary": "Vijayawada MP Kesineni Sivanath inaugurates a Rs 7.3 crore Jal Jeevan Mission water plant in Gollapudi and outlines Rs 150 crore rail, road, and tourism plans.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Vijayawada MP Kesineni Sivanath inaugurates a Rs 7.3 crore Jal Jeevan Mission water plant in Gollapudi and outlines Rs 150 crore rail, road, and tourism plans."
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/vijayawada/vijayawada-drinking-water-plant-inaugurated-1158209",
+   "bucket": "ap",
+   "scope": "dynamic",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 39,
+   "band": "low",
+   "why": {
+    "syllabus": 12,
+    "angles": 0,
+    "ap": 20,
+    "importance": 2,
+    "reuse": 5
+   }
+  },
+  {
    "id": "0a15c329a3ee",
    "date": "2026-12-31",
    "pubDate": "2026-12-31",
@@ -4896,6 +4991,52 @@
     "ap": 20,
     "importance": 0,
     "reuse": 5
+   }
+  },
+  {
+   "id": "d157c4ecdac9",
+   "date": "2026-12-31",
+   "pubDate": "2027-01-01",
+   "time": "05:00",
+   "title": "Ongole: Rs 35.3 cr incentives approved for industries",
+   "summary": "Prakasam’s District Industries and Export Promotion Committee approved Rs 35.30 crore in incentives for 299 proposals and reviewed Cyclone Murasu damage to 38 units.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Prakasam’s District Industries and Export Promotion Committee approved Rs 35.30 crore in incentives for 299 proposals and reviewed Cyclone Murasu damage to 38 units."
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/ongole/ongole-rs-353-cr-incentives-approved-for-industries-1158214",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Geography"
+   ],
+   "units": [],
+   "topics": [],
+   "angles": [
+    "Export",
+    "Industries"
+   ],
+   "score": 36,
+   "band": "low",
+   "why": {
+    "syllabus": 4,
+    "angles": 10,
+    "ap": 20,
+    "importance": 2,
+    "reuse": 0
    }
   },
   {
