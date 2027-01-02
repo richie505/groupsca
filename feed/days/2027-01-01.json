@@ -1,12 +1,12 @@
 {
  "version": 1,
  "date": "2027-01-01",
- "updated": "2027-01-01T23:03:31.704Z",
+ "updated": "2027-01-02T07:26:56.214Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 36,
+   "found": 45,
    "error": null
   },
   {
@@ -24,7 +24,7 @@
   {
    "id": "air",
    "name": "AIR News",
-   "found": 54,
+   "found": 49,
    "error": null
   },
   {
@@ -54,7 +54,7 @@
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 47,
+   "found": 46,
    "error": null
   },
   {
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 7,
+   "found": 9,
    "error": null
   },
   {
@@ -168,7 +168,7 @@
   {
    "id": "hans-ap",
    "name": "The Hans India — Andhra Pradesh",
-   "found": 60,
+   "found": 55,
    "error": null
   },
   {
@@ -180,7 +180,7 @@
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 128,
+   "found": 154,
    "error": null
   },
   {
@@ -204,8 +204,8 @@
   {
    "id": "affairscloud",
    "name": "AffairsCloud",
-   "found": 13,
-   "error": null
+   "found": 0,
+   "error": "timed out"
   }
  ],
  "items": [
@@ -361,6 +361,58 @@
    }
   },
   {
+   "id": "fcd443cbaf3e",
+   "date": "2027-01-01",
+   "pubDate": "2027-01-02",
+   "time": "05:05",
+   "title": "Ensure uninterrupted water supply in Tirupati, Tirumala",
+   "summary": "During meeting, Kannababu reviewed availability of drinking water at Kalyani Dam, which supplies water to Tirumala and Tirupati.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/tirupathi/ensure-uninterrupted-water-supply-in-tirupati-tirumala-1158465",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "History & Culture",
+   "subjects": [
+    "History & Culture",
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    },
+    {
+     "code": "G2-M1A-U2",
+     "exam": "G2",
+     "label": "Major and Minor Dynasties of Andhradesa between the 11th and 16th Centuries A.D. - Socio-Religious and Economic Conditions, Growth of Telugu Language and Literature, Art and Architecture"
+    }
+   ],
+   "topics": [
+    "Tirumala Tirupati Devasthanams (TTD)"
+   ],
+   "angles": [],
+   "score": 65,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
    "id": "ccea16eb45b9",
    "date": "2027-01-01",
    "pubDate": "2027-01-01",
@@ -439,6 +491,63 @@
     "angles": 20,
     "ap": 0,
     "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "236defefdb30",
+   "date": "2027-01-01",
+   "pubDate": "2027-01-02",
+   "time": "04:57",
+   "title": "Tirumala to go green with solar, wind energy",
+   "summary": "The TTD Specified Authority has approved the establishment of a dedicated Net Zero and Carbon Neutral Cell at Tirumala to coordinate the proposed measures and oversee their implementation",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/tirupathi/tirumala-to-go-green-with-solar-wind-energy-1158457",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "History & Culture",
+   "subjects": [
+    "History & Culture",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G2-M1A-U2",
+     "exam": "G2",
+     "label": "Major and Minor Dynasties of Andhradesa between the 11th and 16th Centuries A.D. - Socio-Religious and Economic Conditions, Growth of Telugu Language and Literature, Art and Architecture"
+    },
+    {
+     "code": "G1-F22",
+     "exam": "G1",
+     "label": "Environmental Science - Issues and Concerns, Legal Aspects and Treaties, Biodiversity, Climate Change, Forest and Wildlife, Pollution, Disaster Management, Biotechnology and Nanotechnology, Genetic Engineering, Health and Environment"
+    },
+    {
+     "code": "G2-M2B-U5",
+     "exam": "G2",
+     "label": "Environment and Health - Global Warming, Climate Change, Acid Rain, Ozone Depletion, Ocean Acidification; International Initiatives and India's Role; Sustainable Development; Disease Burden, Epidemics and Pandemics; Healthcare Delivery and Public Health Initiatives"
+    }
+   ],
+   "topics": [
+    "Tirumala Tirupati Devasthanams (TTD)"
+   ],
+   "angles": [],
+   "score": 65,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
     "reuse": 15
    }
   },
@@ -3920,6 +4029,58 @@
    }
   },
   {
+   "id": "1ecac2a275a6",
+   "date": "2027-01-01",
+   "pubDate": "2027-01-02",
+   "time": "05:12",
+   "title": "‘Amuktamalyada Week’ begins in Tirupati",
+   "summary": "The EO said that explaining the values of Dharma and the moral messages in Puranas and epics in a simple manner would help reach a wider section of society and appreciated TTD for organising a special week-long programme on ‘Amuktamalyada’, celebrated literary work of Sri Krishnadevaraya.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/tirupathi/amuktamalyada-week-begins-in-tirupati-1158477",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "History & Culture",
+   "subjects": [
+    "History & Culture"
+   ],
+   "units": [
+    {
+     "code": "G1-A3",
+     "exam": "G1",
+     "label": "Delhi Sultanate, Vijayanagara Empire, Mughal Empire, Bhakti Movement and Sufism - Administration, Economy, Society, Religion, Literature, Arts and Architecture"
+    },
+    {
+     "code": "G2-M1A-U2",
+     "exam": "G2",
+     "label": "Major and Minor Dynasties of Andhradesa between the 11th and 16th Centuries A.D. - Socio-Religious and Economic Conditions, Growth of Telugu Language and Literature, Art and Architecture"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Literary work",
+    "Section"
+   ],
+   "score": 47,
+   "band": "medium",
+   "why": {
+    "syllabus": 12,
+    "angles": 10,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   }
+  },
+  {
    "id": "652648232f90",
    "date": "2027-01-01",
    "pubDate": "2027-01-01",
@@ -4264,6 +4425,52 @@
    }
   },
   {
+   "id": "fb7af5f4b1c9",
+   "date": "2027-01-01",
+   "pubDate": "2027-01-02",
+   "time": "04:45",
+   "title": "శ్రీవారి సేవలో ఏపీ హైకోర్టు న్యాయమూర్తులు",
+   "summary": "",
+   "facts": [],
+   "source": "Eenadu — Andhra Pradesh",
+   "sourceId": "eenadu-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/general/1799/127000838",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "High court"
+   ],
+   "score": 46,
+   "band": "medium",
+   "why": {
+    "syllabus": 12,
+    "angles": 5,
+    "ap": 20,
+    "importance": 4,
+    "reuse": 5
+   },
+   "lang": "te"
+  },
+  {
    "id": "78674e709280",
    "date": "2027-01-01",
    "pubDate": "2027-01-01",
@@ -4530,6 +4737,138 @@
    }
   },
   {
+   "id": "f5003f0653f1",
+   "date": "2027-01-01",
+   "pubDate": "2027-01-02",
+   "time": "05:55",
+   "title": "NTRUHS unveils university anthem on New Year",
+   "summary": "India’s first health sciences university marks 40 years with anthem launch in Vijayawada•VC and Registrar release it to foster pride, unity among students, faculty and alumni",
+   "facts": [
+    {
+     "angle": "Firsts / records",
+     "text": "India’s first health sciences university marks 40 years with anthem launch in Vijayawada•VC and Registrar release it to foster pride, unity among students, faculty and alumni"
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/ntruhs-unveils-university-anthem-on-new-year-1158541",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [],
+   "topics": [],
+   "angles": [
+    "University",
+    "Years",
+    "Health"
+   ],
+   "score": 39,
+   "band": "low",
+   "why": {
+    "syllabus": 4,
+    "angles": 15,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 0
+   }
+  },
+  {
+   "id": "fdcc635622d2",
+   "date": "2027-01-01",
+   "pubDate": "2027-01-02",
+   "time": "05:20",
+   "title": "‘Udyana Sanjeevani’ to support farmers: Minister Satya Kumar",
+   "summary": "Under the scheme, the government will supply tanker water free of cost to eligible farmers owning less than five acres",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/udyana-sanjeevani-to-support-farmers-minister-satya-kumar-1158487",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 37,
+   "band": "low",
+   "why": {
+    "syllabus": 12,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "243a8d8e26cf",
+   "date": "2027-01-01",
+   "pubDate": "2027-01-02",
+   "time": "05:37",
+   "title": "Ojanvu unveils 336-qubit quantum computer",
+   "summary": "Room-temperature photonic system launched on public cloud",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/visakhapatnam/ojanvu-unveils-336-qubit-quantum-computer-1158511",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G2-M2B-U1",
+     "exam": "G2",
+     "label": "Technology Missions, Policies and Applications - National S&T Policy"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 37,
+   "band": "low",
+   "why": {
+    "syllabus": 12,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   }
+  },
+  {
    "id": "78155fe405f4",
    "date": "2027-01-01",
    "pubDate": "2027-01-01",
@@ -4567,6 +4906,45 @@
    "band": "low",
    "why": {
     "syllabus": 4,
+    "angles": 5,
+    "ap": 20,
+    "importance": 6,
+    "reuse": 0
+   }
+  },
+  {
+   "id": "718b7a25c095",
+   "date": "2027-01-01",
+   "pubDate": "2027-01-02",
+   "time": "05:25",
+   "title": "SKU Executive Council body appointed",
+   "summary": "",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/news/cities/anantapur/sku-executive-council-body-appointed-1158496",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Current Affairs",
+   "subjects": [
+    "Current Affairs"
+   ],
+   "units": [],
+   "topics": [],
+   "angles": [
+    "Appointed"
+   ],
+   "score": 31,
+   "band": "low",
+   "why": {
+    "syllabus": 0,
     "angles": 5,
     "ap": 20,
     "importance": 6,
