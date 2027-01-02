@@ -1,12 +1,12 @@
 {
  "version": 1,
  "date": "2027-01-02",
- "updated": "2027-01-02T07:26:56.214Z",
+ "updated": "2027-01-02T14:44:16.351Z",
  "sources": [
   {
    "id": "pib",
    "name": "PIB",
-   "found": 45,
+   "found": 62,
    "error": null
   },
   {
@@ -18,14 +18,14 @@
   {
    "id": "pib-hyderabad",
    "name": "PIB Hyderabad",
-   "found": 0,
-   "error": "no items parsed"
+   "found": 1,
+   "error": null
   },
   {
    "id": "air",
    "name": "AIR News",
-   "found": 49,
-   "error": null
+   "found": 0,
+   "error": "fetch failed"
   },
   {
    "id": "hindu-national",
@@ -54,7 +54,7 @@
   {
    "id": "toi-top",
    "name": "Times of India — Top stories",
-   "found": 46,
+   "found": 48,
    "error": null
   },
   {
@@ -114,7 +114,7 @@
   {
    "id": "bs-top",
    "name": "Business Standard",
-   "found": 9,
+   "found": 11,
    "error": null
   },
   {
@@ -168,7 +168,7 @@
   {
    "id": "hans-ap",
    "name": "The Hans India — Andhra Pradesh",
-   "found": 55,
+   "found": 56,
    "error": null
   },
   {
@@ -180,7 +180,7 @@
   {
    "id": "eenadu-ap",
    "name": "Eenadu — Andhra Pradesh",
-   "found": 154,
+   "found": 158,
    "error": null
   },
   {
@@ -209,6 +209,203 @@
   }
  ],
  "items": [
+  {
+   "id": "d6cfb3e4bd23",
+   "date": "2027-01-02",
+   "pubDate": "2027-01-02",
+   "time": "18:30",
+   "title": "New Year Gift for Kota: World-Class New Kota Railway Station Inaugurated",
+   "summary": "They also flagged off two new MEMU train services from Kota to Udaipur City and Ratlam. These services will provide better travel options to passengers across five districts along each route and further strengthen rail connectivity in Rajasthan.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Highlighting the facilities at the redeveloped New Kota Railway Station, Shri Ashwini Vaishnaw said that the station has been modernised at a cost of approximately ₹111 crore and equipped with contemporary passenger amenities."
+    },
+    {
+     "angle": "Figures",
+     "text": "He stated that the annual railway budget allocation for Rajasthan, which stood at approximately ₹682 crore before 2014, has increased to around ₹10,288 crore, nearly 15 times higher than the earlier allocation."
+    },
+    {
+     "angle": "Figures",
+     "text": "He further informed that railway projects worth approximately ₹77,000 crore are currently underway in the state."
+    },
+    {
+     "angle": "Figures",
+     "text": "Over the last five years, 54 new trains have been introduced in Rajasthan, while 100 per cent electrification of railway lines in the state has also been completed."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Ministry of Science & Technology",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358574&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Geography",
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-D4",
+     "exam": "G1",
+     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U10",
+     "exam": "G2",
+     "label": "Centralization vs Decentralization; Community Development Programme; Balwant Rai Mehta and Ashok Mehta Committees; 73rd and 74th Constitutional Amendment Acts and their Implementation"
+    }
+   ],
+   "topics": [
+    "Railways and multimodal transport",
+    "AP Panchayati Raj and local bodies"
+   ],
+   "angles": [
+    "Railways",
+    "Union Minister",
+    "Speaker",
+    "Services"
+   ],
+   "score": 72,
+   "band": "high",
+   "why": {
+    "syllabus": 26,
+    "angles": 20,
+    "ap": 0,
+    "importance": 11,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "2febc28c3c1f",
+   "date": "2027-01-02",
+   "pubDate": "2027-01-02",
+   "time": "14:58",
+   "title": "Andhra Pradesh govt launches HANUMAN wildlife initiative",
+   "summary": "Posting on X, Pawan Kalyan said the name stands for “Healing and Nurturing Units for Monitoring, Aid, and Nursing of Wildlife”.",
+   "facts": [],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/andhra-pradesh-govt-launches-hanuman-wildlife-initiative-1158723",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-F22",
+     "exam": "G1",
+     "label": "Environmental Science - Issues and Concerns, Legal Aspects and Treaties, Biodiversity, Climate Change, Forest and Wildlife, Pollution, Disaster Management, Biotechnology and Nanotechnology, Genetic Engineering, Health and Environment"
+    },
+    {
+     "code": "G2-M2B-U3",
+     "exam": "G2",
+     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
+    }
+   ],
+   "topics": [
+    "Wildlife and forest governance"
+   ],
+   "angles": [],
+   "score": 65,
+   "band": "high",
+   "why": {
+    "syllabus": 30,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "77217fcc8775",
+   "date": "2027-01-02",
+   "pubDate": "2027-01-02",
+   "time": "19:33",
+   "title": "Ahobilam temple adopts solar power, aims green-energy model",
+   "summary": "Union Minister Pralhad Joshi inaugurates a 27-kW solar power plant established with CSR funds from Greenko Group; Nandyal MP says Centre and State government were prioritising the renewable energy sector, actively promoting solar power adoption",
+   "facts": [],
+   "source": "The Hindu — Andhra Pradesh",
+   "sourceId": "hindu-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [
+    "The Hindu — National"
+   ],
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/ahobilam-temple-adopts-solar-power-aims-green-energy-model/article71883389.ece",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment",
+    "History & Culture"
+   ],
+   "units": [
+    {
+     "code": "G1-F21",
+     "exam": "G1",
+     "label": "Energy Requirement and Efficiency - India's Energy Needs and Deficit, Energy Resources and Dependence, Energy Policy, Government Policies and Programmes, Solar, Wind and Nuclear Energy"
+    },
+    {
+     "code": "G2-M2B-U2",
+     "exam": "G2",
+     "label": "Energy Management - Installed Capacities and Demand, National Energy Policy, National Policy on Biofuels, Bharat Stage Norms, Non-Renewable and Renewable Energy, New Initiatives in the Renewable Sector"
+    },
+    {
+     "code": "G2-M1A-U2",
+     "exam": "G2",
+     "label": "Major and Minor Dynasties of Andhradesa between the 11th and 16th Centuries A.D. - Socio-Religious and Economic Conditions, Growth of Telugu Language and Literature, Art and Architecture"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Union Minister"
+   ],
+   "score": 64,
+   "band": "high",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
   {
    "id": "656bae7b33bd",
    "date": "2027-01-02",
@@ -367,6 +564,90 @@
    }
   },
   {
+   "id": "0bfe8743e6d8",
+   "date": "2027-01-02",
+   "pubDate": "2027-01-02",
+   "time": "14:26",
+   "title": "Prime Minister distributes over 71,000 appointment letters to newly appointed youth at 21st Rozgar Mela",
+   "summary": "The Prime Minister also disbursed incentives worth around ₹3,900 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY). Addressing the gathering, the Prime Minister described the Rozgar Mela as an auspicious beginning to 2027, extended New Year greetings and congratulated the newly appointed youth. He highlighted that over 20,000 women were among the youth receiving appointment letters.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "The Prime Minister also disbursed incentives worth around ₹3,900 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY)."
+    },
+    {
+     "angle": "Appointed",
+     "text": "Addressing the gathering, the Prime Minister described the Rozgar Mela as an auspicious beginning to 2027, extended New Year greetings and congratulated the newly appointed youth."
+    },
+    {
+     "angle": "Figures",
+     "text": "He highlighted that over 20,000 women were among the youth receiving appointment letters."
+    },
+    {
+     "angle": "Figures",
+     "text": "Highlighting the significance of the present phase of the 21st century for both the country and its youth, the Prime Minister said that over the next 25–30 years, the youth would not only shape their own future but also shape the future of the nation."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Prime Minister's Office",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358473&reg=3&lang=1",
+   "bucket": "dynamic",
+   "scope": "dynamic",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U1",
+     "exam": "G2",
+     "label": "Structure of the Indian Economy, Economic Planning and Policy - National Income, Occupational Pattern, Growth vs Development, Planning Strategy, New Economic Reforms 1991, Decentralization of Financial Resources, NITI Aayog"
+    },
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    },
+    {
+     "code": "G2-M1B-U8",
+     "exam": "G2",
+     "label": "Distribution of Legislative and Executive Powers; Union-State Legislative, Administrative and Financial Relations; Constitutional Bodies; Human Rights Commission; RTI; Lokpal and Lok Ayukta"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [
+    "APPSC and State recruitment"
+   ],
+   "angles": [
+    "Years",
+    "Yojana",
+    "Appointed"
+   ],
+   "score": 59,
+   "band": "medium",
+   "why": {
+    "syllabus": 26,
+    "angles": 15,
+    "ap": 0,
+    "importance": 13,
+    "reuse": 5
+   }
+  },
+  {
    "id": "6c0950bab659",
    "date": "2027-01-02",
    "pubDate": "2027-01-02",
@@ -418,6 +699,55 @@
     "syllabus": 24,
     "angles": 20,
     "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "cffb41bee6fb",
+   "date": "2027-01-02",
+   "pubDate": "2027-01-02",
+   "time": "17:55",
+   "title": "Telangana NH-65: 3 lakh - 4 lakh vehicles likely on Hyderabad-Vijayawada highway during festive season",
+   "summary": "Traffic congestion likely at 17 black spots on NH-65. Roads and Buildings Minister directs officials to publicise route diversion plan.",
+   "facts": [],
+   "source": "The Hindu — Telangana",
+   "sourceId": "hindu-telangana",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/telangana/telangana-nh-65-3-lakh-4-lakh-vehicles-likely-on-hyderabad-vijayawada-highway-during-festive-period/article71883413.ece",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G1-D4",
+     "exam": "G1",
+     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 59,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 0,
+    "ap": 20,
     "importance": 0,
     "reuse": 15
    }
@@ -633,6 +963,323 @@
    }
   },
   {
+   "id": "aeb9b7407737",
+   "date": "2027-01-02",
+   "pubDate": "2027-01-02",
+   "time": "17:42",
+   "title": "India’s defence exports jump 63% to record ₹38,424 crore in FY2026; 80 countries covered: What drove the surge?",
+   "summary": "India’s defence exports surged 62.66% to a record ₹38,424 crore in FY26, reaching over 80 countries. Domestic production rose 15.6% to ₹1.78 lakh crore, with private firms contributing 45.16% of exports amid a record ₹7.85 lakh crore defence budget.",
+   "facts": [
+    {
+     "angle": "Firsts / records",
+     "text": "India’s defence exports surged 62.66% to a record ₹38,424 crore in FY26, reaching over 80 countries."
+    },
+    {
+     "angle": "Firsts / records",
+     "text": "Domestic production rose 15.6% to ₹1.78 lakh crore, with private firms contributing 45.16% of exports amid a record ₹7.85 lakh crore defence budget."
+    }
+   ],
+   "source": "Mint — Economy",
+   "sourceId": "mint-economy",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.livemint.com/economy/indias-defence-exports-jump-63-to-record-38-424-crore-in-fy2026-80-countries-covered-what-drove-the-surge-11798885671101.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Export",
+    "Exports"
+   ],
+   "score": 55,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "8f0bd1bc9a3e",
+   "date": "2027-01-02",
+   "pubDate": "2027-01-02",
+   "time": "13:19",
+   "title": "Ladakh’s snow leopard safaris: Can wildlife tourism protect the ghost of the mountains?",
+   "summary": "Ladakh’s new high-altitude wildlife safari initiative promises to bring visitors closer to the elusive snow leopard. But with tourism growing, the question is whether conservation and community livelihoods can keep pace",
+   "facts": [],
+   "source": "The Hindu — Science & Technology",
+   "sourceId": "hindu-scitech",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [
+    "The Hindu — Energy & Environment"
+   ],
+   "url": "https://www.thehindu.com/life-and-style/ladakhs-snow-leopard-safaris-can-wildlife-tourism-protect-the-ghost-of-the-mountains/article71784278.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Science, Tech & Environment",
+   "subjects": [
+    "Science, Tech & Environment",
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G2-M2B-U3",
+     "exam": "G2",
+     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
+    },
+    {
+     "code": "G1-F22",
+     "exam": "G1",
+     "label": "Environmental Science - Issues and Concerns, Legal Aspects and Treaties, Biodiversity, Climate Change, Forest and Wildlife, Pollution, Disaster Management, Biotechnology and Nanotechnology, Genetic Engineering, Health and Environment"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [
+    "Wildlife and forest governance"
+   ],
+   "angles": [
+    "Community",
+    "Mountains"
+   ],
+   "score": 55,
+   "band": "medium",
+   "why": {
+    "syllabus": 30,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "b310e51738b2",
+   "date": "2027-01-02",
+   "pubDate": "2027-01-02",
+   "time": "17:25",
+   "title": "Union Minister Shri G. Kishan Reddy Inaugurates 21st Rozgar Mela in Hyderabad",
+   "summary": "Appointment Letters Distributed to 179 Newly Recruited Candidates 02 JAN 2027 5:25PM by PIB Hyderabad Union Minister for Coal and Mines Shri G. Kishan Reddy has stated that the Government of India is implementing several initiatives in line with Prime Minister Shri Narendra Modi's vision of transforming the youth from job seekers into job creators.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Kishan Reddy has stated that the Government of India is implementing several initiatives in line with Prime Minister Shri Narendra Modi's vision of transforming the youth from job seekers into job creators."
+    },
+    {
+     "angle": "Appointed",
+     "text": "He attended the programme as the Chief Guest, organised under the aegis of the Department of Posts, and distributed appointment letters to 179 newly selected candidates appointed to various Ministries and Departments of the Union Government."
+    },
+    {
+     "angle": "Appointed",
+     "text": "He urged the newly appointed candidates to discharge their responsibilities with dedication and commitment."
+    },
+    {
+     "angle": "Figures",
+     "text": "He cited the decline in the country's unemployment rate to 3 per cent as an indication of the progress achieved."
+    }
+   ],
+   "source": "PIB Hyderabad",
+   "sourceId": "pib-hyderabad",
+   "official": true,
+   "ministry": "Ministry of Information & Broadcasting",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358600&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    },
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2B-U2",
+     "exam": "G2",
+     "label": "Energy Management - Installed Capacities and Demand, National Energy Policy, National Policy on Biofuels, Bharat Stage Norms, Non-Renewable and Renewable Energy, New Initiatives in the Renewable Sector"
+    },
+    {
+     "code": "G1-C2",
+     "exam": "G1",
+     "label": "National Income and its Concepts; India's National Accounts; Demographic Issues; Poverty and Inequalities; Occupational Structure and Unemployment; Employment and Poverty Eradication Schemes; Rural and Urban Development"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Union Minister",
+    "Post",
+    "mines"
+   ],
+   "score": 55,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 15,
+    "ap": 0,
+    "importance": 11,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "898dd1497b70",
+   "date": "2027-01-02",
+   "pubDate": "2027-01-02",
+   "time": "13:10",
+   "title": "₹6,500-crore push to turn Warangal into ‘Sponge City’",
+   "summary": "Drawing on the Kakatiyas’ centuries-old water conservation practices, Warangal is set for a makeover that seeks to make the city absorb rain, prevent flooding and recycle wastewater. Four major projects are being planned to rejuvenate tanks, restore the historic moat surrounding Warangal Fort, strengthen drainage and expand sewerage infrastructure, with the larger ambition of building a climate-resilient urban centre",
+   "facts": [],
+   "source": "The Hindu — Telangana",
+   "sourceId": "hindu-telangana",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/telangana/6500-crore-push-to-turn-warangal-into-sponge-city/article71880216.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "History & Culture",
+   "subjects": [
+    "History & Culture",
+    "Science, Tech & Environment",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-A2",
+     "exam": "G1",
+     "label": "Kanauj and their Contributions; South Indian Dynasties - Badami Chalukyas, Eastern Chalukyas, Rashtrakutas, Kalyani Chalukyas, Cholas, Hoysalas, Yadavas, Kakatiyas, Reddis"
+    },
+    {
+     "code": "G2-M1A-U2",
+     "exam": "G2",
+     "label": "Major and Minor Dynasties of Andhradesa between the 11th and 16th Centuries A.D. - Socio-Religious and Economic Conditions, Growth of Telugu Language and Literature, Art and Architecture"
+    },
+    {
+     "code": "G2-M2B-U3",
+     "exam": "G2",
+     "label": "Ecosystem and Biodiversity - Basic Concepts of Ecology, Components and Types of Ecosystems, Biodiversity and Hotspots, Loss and Conservation, CITES and Endangered Species, Biosphere Reserves, Indian Wildlife Conservation"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Tank",
+    "Fort",
+    "Tanks"
+   ],
+   "score": 54,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 15,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "c49852477935",
+   "date": "2027-01-02",
+   "pubDate": "2027-01-02",
+   "time": "19:04",
+   "title": "Karnataka Chief Minister seeks Governor’s assent to two Bills on State’s identity and symbols",
+   "summary": "The two Bills were passed unanimously by both Houses during a special session held in Bengaluru on December 22, 2026.",
+   "facts": [],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-seeks-governors-assent-to-two-bills-on-states-identity-and-symbols/article71883383.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill",
+    "Governor",
+    "Bills"
+   ],
+   "score": 54,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 15,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
    "id": "981465d72120",
    "date": "2027-01-02",
    "pubDate": "2027-01-02",
@@ -687,6 +1334,232 @@
     "reuse": 15
    },
    "digest": true
+  },
+  {
+   "id": "df5d14b4a1d5",
+   "date": "2027-01-02",
+   "pubDate": "2027-01-02",
+   "time": "19:36",
+   "title": "Who is Debasweta Banik? IAS officer who secured UPSC AIR 14 at 21, now Private Secretary to President Murmu",
+   "summary": "IAS officer Debasweta Banik, who secured UPSC Civil Services Examination AIR 14 at 21, has been re-designated as Private Secretary (Director level) to President Droupadi Murmu. The 2013-batch Himachal Pradesh cadre officer will hold the upgraded position until March 2028.",
+   "facts": [
+    {
+     "angle": "Index / rank",
+     "text": "The 2013-batch Himachal Pradesh cadre officer will hold the upgraded position until March 2028."
+    }
+   ],
+   "source": "Mint — News",
+   "sourceId": "mint-news",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.livemint.com/news/india/who-is-debasweta-banik-ias-officer-who-secured-upsc-air-14-at-21-now-private-secretary-to-president-murmu-11798895533979.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    },
+    {
+     "code": "G2-M1B-U8",
+     "exam": "G2",
+     "label": "Distribution of Legislative and Executive Powers; Union-State Legislative, Administrative and Financial Relations; Constitutional Bodies; Human Rights Commission; RTI; Lokpal and Lok Ayukta"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Services"
+   ],
+   "score": 50,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "45acdd2276f6",
+   "date": "2027-01-02",
+   "pubDate": "2027-01-02",
+   "time": "12:41",
+   "title": "162 Roads, two highways remain closed as snow disruptions persist in Himachal Pradesh",
+   "summary": "Disruptions to electricity and water supplies eased from Friday, with 79 transformers and seven water schemes affected, down from 94 and 22.",
+   "facts": [],
+   "source": "Hindustan Times — India",
+   "sourceId": "ht-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.hindustantimes.com/india-news/162-roads-two-highways-remain-closed-as-snow-disruptions-persist-in-himachal-pradesh-101798871378920.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-D4",
+     "exam": "G1",
+     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    },
+    {
+     "code": "G2-M2B-U2",
+     "exam": "G2",
+     "label": "Energy Management - Installed Capacities and Demand, National Energy Policy, National Policy on Biofuels, Bharat Stage Norms, Non-Renewable and Renewable Energy, New Initiatives in the Renewable Sector"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Highways",
+    "Schemes"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "3b0d2e589f54",
+   "date": "2027-01-02",
+   "pubDate": "2027-01-02",
+   "time": "18:24",
+   "title": "Awareness workshop on census and caste enumeration in Shivamogga on January 5",
+   "summary": "",
+   "facts": [],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/karnataka/awareness-workshop-on-census-and-caste-enumeration-in-shivamogga-on-january-5/article71883425.ece",
+   "bucket": "dynamic",
+   "scope": "dynamic",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography",
+    "Economy",
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-C2",
+     "exam": "G1",
+     "label": "National Income and its Concepts; India's National Accounts; Demographic Issues; Poverty and Inequalities; Occupational Structure and Unemployment; Employment and Poverty Eradication Schemes; Rural and Urban Development"
+    },
+    {
+     "code": "G1-D3",
+     "exam": "G1",
+     "label": "Social Geography of the World, India and Andhra Pradesh - Distribution, Density, Growth, Sex Ratio, Literacy, Occupational Structure, SC/ST Population, Rural-Urban Components, Racial/Tribal/Religious/Linguistic Groups, Urbanisation, Migration and Metropolitan Regions"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Caste",
+    "Census"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "89d8c1b09271",
+   "date": "2027-01-02",
+   "pubDate": "2027-01-02",
+   "time": "19:32",
+   "title": "Big bills, bitter battles: How Parliament's stormy 2026 sets up an explosive 2027",
+   "summary": "",
+   "facts": [],
+   "source": "Times of India — India",
+   "sourceId": "toi-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://timesofindia.indiatimes.com/india/big-bills-bitter-battles-how-parliaments-stormy-2026-sets-up-an-explosive-2027/articleshow/137249917.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Bill",
+    "Bills"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
   },
   {
    "id": "45cb1252a895",
@@ -744,6 +1617,221 @@
     "reuse": 15
    },
    "digest": true
+  },
+  {
+   "id": "561662b7bc69",
+   "date": "2027-01-02",
+   "pubDate": "2027-01-02",
+   "time": "19:33",
+   "title": "Earthquake of 3.2 magnitude jolts Sikkim's Mangan district",
+   "summary": "The epicentre was located at latitude 27.447°N and longitude 88.641°E, about 12 km north-northeast of the State capital, Gangtok",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "The epicentre was located at latitude 27.447°N and longitude 88.641°E, about 12 km north-northeast of the State capital, Gangtok"
+    }
+   ],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/sikkim/earthquake-of-32-magnitude-jolts-sikkims-mangan-district/article71883845.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G1-D2",
+     "exam": "G1",
+     "label": "Physical Geography of the World, India and Andhra Pradesh - Physical Divisions, Earthquakes, Landslides, Drainage, Climate and Monsoon, Vegetation, Parks and Sanctuaries, Soils, Rocks and Minerals"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Latitude",
+    "Longitude"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "0dac7294229b",
+   "date": "2027-01-02",
+   "pubDate": "2027-01-02",
+   "time": "18:54",
+   "title": "Government cuts windfall tax on diesel exports to nil from ₹0.5 per litre; petrol, ATF duties unchanged",
+   "summary": "With the January 1 revision, all three petroleum products exported from India are now exempt from windfall gains tax.",
+   "facts": [],
+   "source": "Mint — Economy",
+   "sourceId": "mint-economy",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.livemint.com/economy/government-cuts-windfall-tax-on-diesel-exports-to-nil-from-rs-0-5-per-litre-petrol-atf-duties-unchanged-11798895048186.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U3",
+     "exam": "G2",
+     "label": "Agricultural, Industrial and Services Sectors of the Indian Economy - Cropping Pattern, Agricultural Finance and Marketing, MSP and Procurement, Industrial Development, New Industrial Policy 1991, Disinvestment, Industrial Sickness, Services and IT"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Export",
+    "Exports"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "7274bc4a79e0",
+   "date": "2027-01-02",
+   "pubDate": "2027-01-02",
+   "time": "19:29",
+   "title": "Gurez avalanches: J&K Lieutenant Governor orders 24x7 joint operations centre to coordinate rescue efforts",
+   "summary": "",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Gurez avalanches: J&K Lieutenant Governor orders 24x7 joint operations centre to coordinate rescue efforts"
+    }
+   ],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/gurez-avalanches-jk-lieutenant-governor-orders-24x7-joint-operations-centre-to-coordinate-rescue-efforts/article71883690.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Governor",
+    "rescue"
+   ],
+   "score": 49,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 10,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "0c309771d6c4",
+   "date": "2027-01-02",
+   "pubDate": "2027-01-02",
+   "time": "18:34",
+   "title": "Guntur railway station ROB will be completed by July 2027: Pemmasani",
+   "summary": "Ramp and approach road works to begin within a week; only one pillar remains to be completed, says Union Minister",
+   "facts": [],
+   "source": "The Hindu — Andhra Pradesh",
+   "sourceId": "hindu-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [
+    "The Hindu — National"
+   ],
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/guntur-railway-station-rob-will-be-completed-by-july-2027-pemmasani/article71883429.ece",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G1-D4",
+     "exam": "G1",
+     "label": "Economic Geography of the World, India and Andhra Pradesh - Major Sectors, Agriculture, Industry and Services, Basic Industries, Transport and Trade"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Remains",
+    "Union Minister"
+   ],
+   "score": 47,
+   "band": "medium",
+   "why": {
+    "syllabus": 12,
+    "angles": 10,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   }
   },
   {
    "id": "da9520c5841f",
@@ -866,6 +1954,119 @@
    }
   },
   {
+   "id": "5d513db4f000",
+   "date": "2027-01-02",
+   "pubDate": "2027-01-02",
+   "time": "19:43",
+   "title": "Bihar reverses order to fill women's quota vacancies with men, retains 35% reservation",
+   "summary": "",
+   "facts": [],
+   "source": "Times of India — India",
+   "sourceId": "toi-india",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [
+    "Times of India — Top stories"
+   ],
+   "url": "https://timesofindia.indiatimes.com/india/bihar-reverses-order-to-fill-womens-quota-vacancies-with-men-retains-35-reservation/articleshow/137247738.cms",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    },
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [],
+   "score": 45,
+   "band": "medium",
+   "why": {
+    "syllabus": 30,
+    "angles": 0,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "a7a93645be94",
+   "date": "2027-01-02",
+   "pubDate": "2027-01-02",
+   "time": "18:37",
+   "title": "El Nino: AP to provide cattle feed at 75% subsidy in drought-hit districts",
+   "summary": "The Finance Department has given in-principle approval for the release of ₹42 crore towards the initiative",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "The Finance Department has given in-principle approval for the release of ₹42 crore towards the initiative"
+    }
+   ],
+   "source": "BusinessLine — Economy",
+   "sourceId": "bl-economy",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindubusinessline.com/economy/agri-business/el-nino-ap-to-provide-cattle-feed-at-75-subsidy-in-drought-hit-districts/article71883499.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Geography",
+   "subjects": [
+    "Geography",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-D1",
+     "exam": "G1",
+     "label": "General Geography - Earth in the Solar System, Motions, Time, Seasons, Interior of the Earth, Landforms, Atmosphere, Climate, Oceans, Hydrological Disasters, Marine and Continental Resources"
+    },
+    {
+     "code": "G1-D2",
+     "exam": "G1",
+     "label": "Physical Geography of the World, India and Andhra Pradesh - Physical Divisions, Earthquakes, Landslides, Drainage, Climate and Monsoon, Vegetation, Parks and Sanctuaries, Soils, Rocks and Minerals"
+    },
+    {
+     "code": "G2-S2",
+     "exam": "G2",
+     "label": "Screening S2. Geography"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 45,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 0,
+    "ap": 0,
+    "importance": 6,
+    "reuse": 15
+   }
+  },
+  {
    "id": "b11c9f2e2805",
    "date": "2027-01-02",
    "pubDate": "2027-01-02",
@@ -915,6 +2116,160 @@
     "reuse": 15
    },
    "digest": true
+  },
+  {
+   "id": "901b680e3cfa",
+   "date": "2027-01-02",
+   "pubDate": "2027-01-02",
+   "time": "19:44",
+   "title": "Disputed entries on Keralam govt. calendar replicated by Left cooperative banks too",
+   "summary": "Printers lifted the government calendar PDF and overlaid the bank’s name and contact details, says one bank secretary. Oversight came to light only the copies were circulated. He says new calendar will be printed in a week",
+   "facts": [],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/kerala/disputed-entries-on-keralam-govt-calendar-replicated-by-left-cooperative-banks-too/article71883514.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Economy",
+   "subjects": [
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-C3",
+     "exam": "G1",
+     "label": "Indian Agriculture, Irrigation, Inputs, Policy, Land Reforms, Credit, MSP, Food Security; Indian Industry, Industrial Policy, Make in India, SEZs, Energy; Economic Reforms; International Trade, BoP and WTO"
+    },
+    {
+     "code": "G2-M2A-U5",
+     "exam": "G2",
+     "label": "Agriculture and Allied, Industrial and Services Sectors of Andhra Pradesh - Production Trends, Cropping Pattern, Rural Credit, Agricultural Marketing, Schemes, Industry Policy and Incentives, MSMEs, Industrial Corridors, IT and Electronics"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Banks"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "17ac520ad8f0",
+   "date": "2027-01-02",
+   "pubDate": "2027-01-02",
+   "time": "19:20",
+   "title": "Tamil Nadu Archaeology dept. seeks ASI nod for excavations at Keeladi, seven other sites this year",
+   "summary": "It is also planning another phase of underwater archaeological exploration off the coast of Poompuhar in Mayiladuthurai district",
+   "facts": [],
+   "source": "The Hindu — National",
+   "sourceId": "hindu-national",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-archaeology-dept-seeks-asi-nod-for-excavations-at-keeladi-seven-other-sites-this-year/article71883140.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "History & Culture",
+   "subjects": [
+    "History & Culture",
+    "Geography"
+   ],
+   "units": [
+    {
+     "code": "G2-S1",
+     "exam": "G2",
+     "label": "Screening S1. Indian History"
+    },
+    {
+     "code": "G1-A1",
+     "exam": "G1",
+     "label": "Indus Valley Civilization, Vedic Age, Mahajanapadas, Jainism & Buddhism, Magadha, Mauryas, Foreign Invasions, Kushanas, Satavahanas, Sangam Age, Sungas, Gupta Empire"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Excavation"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
+  },
+  {
+   "id": "b95c62ee4784",
+   "date": "2027-01-02",
+   "pubDate": "2027-01-02",
+   "time": "19:11",
+   "title": "Who is PC Mody? Why did the former CBDT chief leave office as Rajya Sabha Secretary General after over five years?",
+   "summary": "PC Mody's departure closes a run of more than five years spanning three successive Rajya Sabha Chairmen, M Venkaiah Naidu, Jagdeep Dhankhar, and CP Radhakrishnan.",
+   "facts": [],
+   "source": "Mint — News",
+   "sourceId": "mint-news",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.livemint.com/news/india/who-is-pc-mody-why-did-the-former-cbdt-chief-leave-office-as-rajya-sabha-secretary-general-after-over-five-years-11798895382942.html",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Years"
+   ],
+   "score": 44,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 15
+   }
   },
   {
    "id": "cc5c96f96635",
@@ -1114,6 +2469,144 @@
    }
   },
   {
+   "id": "cf8ed78220ad",
+   "date": "2027-01-02",
+   "pubDate": "2027-01-02",
+   "time": "14:33",
+   "title": "Vice-President inaugurates ‘Nari Shakti Varsh 2027’ and State-wide Drug De-Addiction Campaign in Madhya Pradesh",
+   "summary": "₹1,808 crore transferred to over 1.23 crore beneficiaries under Ladli Behna Yojana in the presence of Vice-President “Women are not merely participants in history; they are its creators”: Vice-President calls for strengthening Nari Shakti as a key pillar of Viksit Bharat @2047. Drug addiction threatens the future of youth; Vice-President urges people to join the fight against substance abuse.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "₹1,808 crore transferred to over 1.23 crore beneficiaries under Ladli Behna Yojana in the presence of Vice-President “Women are not merely participants in history; they are its creators”: Vice-President calls for strengthening Nari Shakti as a key pillar of Viksit Bharat @2047."
+    },
+    {
+     "angle": "Figures",
+     "text": "On the occasion, ₹1,808 crore was transferred to the accounts of over 1.23 crore beneficiaries under the Ladli Behna Yojana as the January 2027 instalment."
+    },
+    {
+     "angle": "Figures",
+     "text": "It is deeply rooted in our history and traditions.” Referring to Rani Durgavati, he observed that women were not merely participants in history but its creators."
+    },
+    {
+     "angle": "Figures",
+     "text": "Appreciating the Ladli Behna Yojana, the Vice-President noted that more than 1.23 crore women were benefiting from the scheme in the state."
+    }
+   ],
+   "source": "PIB",
+   "sourceId": "pib",
+   "official": true,
+   "ministry": "Vice President's Secretariat",
+   "alsoIn": [],
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358477&reg=3&lang=1",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Economy",
+    "Geography",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G2-M1B-U7",
+     "exam": "G2",
+     "label": "Structure and Functions of Indian Government - Legislature, Executive and Judiciary; Types of Legislatures; Parliamentary System; Judicial Review and Judicial Activism"
+    },
+    {
+     "code": "G1-B3",
+     "exam": "G1",
+     "label": "Constitutional Authorities - Powers, Functions and Responsibilities; Panchayati Raj; Public Policy and Governance"
+    },
+    {
+     "code": "G1-B2",
+     "exam": "G1",
+     "label": "Functions and Responsibilities of the Union and States; Parliament and State Legislatures; Federal Structure, Devolution of Powers and Finances up to Local Levels"
+    },
+    {
+     "code": "G1-B5",
+     "exam": "G1",
+     "label": "Rights Issues - Human Rights, Women's Rights, SC/ST Rights, Child Rights"
+    }
+   ],
+   "topics": [
+    "Reservation and social justice"
+   ],
+   "angles": [
+    "Yojana"
+   ],
+   "score": 41,
+   "band": "medium",
+   "why": {
+    "syllabus": 26,
+    "angles": 5,
+    "ap": 0,
+    "importance": 5,
+    "reuse": 5
+   }
+  },
+  {
+   "id": "d8124ccaf18b",
+   "date": "2027-01-02",
+   "pubDate": "2027-01-02",
+   "time": "14:06",
+   "title": "Warangal Division Commercial Tax officials held by Telangana ACB over ₹1 lakh bribe",
+   "summary": "",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Warangal Division Commercial Tax officials held by Telangana ACB over ₹1 lakh bribe"
+    }
+   ],
+   "source": "The Hindu — Telangana",
+   "sourceId": "hindu-telangana",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehindu.com/news/national/telangana/warangal-division-commercial-tax-officials-held-by-telangana-acb-over-1-lakh-bribe/article71883001.ece",
+   "bucket": "national",
+   "scope": "national",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "History & Culture",
+   "subjects": [
+    "History & Culture",
+    "Economy"
+   ],
+   "units": [
+    {
+     "code": "G1-A2",
+     "exam": "G1",
+     "label": "Kanauj and their Contributions; South Indian Dynasties - Badami Chalukyas, Eastern Chalukyas, Rashtrakutas, Kalyani Chalukyas, Cholas, Hoysalas, Yadavas, Kakatiyas, Reddis"
+    },
+    {
+     "code": "G2-M1A-U2",
+     "exam": "G2",
+     "label": "Major and Minor Dynasties of Andhradesa between the 11th and 16th Centuries A.D. - Socio-Religious and Economic Conditions, Growth of Telugu Language and Literature, Art and Architecture"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 41,
+   "band": "medium",
+   "why": {
+    "syllabus": 24,
+    "angles": 0,
+    "ap": 0,
+    "importance": 2,
+    "reuse": 15
+   }
+  },
+  {
    "id": "f5ce2e7fa38f",
    "date": "2027-01-02",
    "pubDate": "2027-01-02",
@@ -1167,6 +2660,54 @@
     "reuse": 15
    },
    "digest": true
+  },
+  {
+   "id": "ff0e9d6314f1",
+   "date": "2027-01-02",
+   "pubDate": "2027-01-02",
+   "time": "15:42",
+   "title": "Nadendla Manohar announces pilot project for steamed rice ration scheme",
+   "summary": "Speaking to the media during a visit to Pithapuram in Kakinada district on Saturday, Manohar said steamed rice was being supplied through 2,078 ration shops to 3.6 million beneficiaries.",
+   "facts": [
+    {
+     "angle": "Figures",
+     "text": "Speaking to the media during a visit to Pithapuram in Kakinada district on Saturday, Manohar said steamed rice was being supplied through 2,078 ration shops to 3.6 million beneficiaries."
+    }
+   ],
+   "source": "The Hans India — Andhra Pradesh",
+   "sourceId": "hans-ap",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.thehansindia.com/andhra-pradesh/nadendla-manohar-announces-pilot-project-for-steamed-rice-ration-scheme-1158734",
+   "bucket": "ap",
+   "scope": "national",
+   "ap": true,
+   "exams": [
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR"
+   ],
+   "units": [
+    {
+     "code": "G2-S3",
+     "exam": "G2",
+     "label": "Screening S3. Indian Society"
+    }
+   ],
+   "topics": [],
+   "angles": [],
+   "score": 37,
+   "band": "low",
+   "why": {
+    "syllabus": 12,
+    "angles": 0,
+    "ap": 20,
+    "importance": 0,
+    "reuse": 5
+   }
   },
   {
    "id": "04603ec8f607",
@@ -1673,6 +3214,53 @@
    "topics": [],
    "angles": [
     "Applications"
+   ],
+   "score": 13,
+   "band": "low",
+   "why": {
+    "syllabus": 6,
+    "angles": 5,
+    "ap": 0,
+    "importance": 0,
+    "reuse": 2
+   },
+   "digest": true
+  },
+  {
+   "id": "093283dad319",
+   "date": "2027-01-02",
+   "pubDate": "2027-01-02",
+   "title": "India and Pakistan Exchange Nuclear Installation Lists",
+   "summary": "India and Pakistan exchanged lists of their nuclear installations and facilities on January 1, 2027, through diplomatic channels in New Delhi and Islamabad.",
+   "facts": [],
+   "source": "GKToday",
+   "sourceId": "gktoday",
+   "official": false,
+   "ministry": "",
+   "alsoIn": [],
+   "url": "https://www.gktoday.in/india-and-pakistan-exchange-nuclear-installation-lists/",
+   "bucket": "international",
+   "scope": "international",
+   "ap": false,
+   "exams": [
+    "G1",
+    "G2"
+   ],
+   "subject": "Polity, Society & IR",
+   "subjects": [
+    "Polity, Society & IR",
+    "Science, Tech & Environment"
+   ],
+   "units": [
+    {
+     "code": "G1-B6",
+     "exam": "G1",
+     "label": "India's Foreign Policy and International Relations; Important Institutions, Agencies and Fora; Important Policies and Programmes of Central and State Governments"
+    }
+   ],
+   "topics": [],
+   "angles": [
+    "Channel"
    ],
    "score": 13,
    "band": "low",
@@ -2202,125 +3790,6 @@
    "subject": "Polity, Society & IR",
    "subjects": [
     "Polity, Society & IR"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [],
-   "score": 0,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "6ef7f318507b",
-   "date": "2027-01-02",
-   "pubDate": "2027-01-02",
-   "title": "Medical Device Regulation in India: Key Institutions and Approval Processes",
-   "summary": "Medical device regulation in India combines statutory oversight, risk-based classification and technical review to protect patients while allowing medical technologies to",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/medical-device-regulation-in-india-key-institutions-and-approval-processes/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [],
-   "score": 0,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "25d02db77503",
-   "date": "2027-01-02",
-   "pubDate": "2027-01-02",
-   "title": "Rare Mother-of-Pearl Clouds Appear Over Northern Europe",
-   "summary": "Iridescent nacreous clouds, also called mother-of-pearl clouds, have appeared over parts of Northern Europe, including Scandinavia and Scotland.",
-   "facts": [],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/rare-mother-of-pearl-clouds-appear-over-northern-europe/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
-   ],
-   "units": [],
-   "topics": [],
-   "angles": [],
-   "score": 0,
-   "band": "low",
-   "why": {
-    "syllabus": 0,
-    "angles": 0,
-    "ap": 0,
-    "importance": 0,
-    "reuse": 0
-   },
-   "digest": true
-  },
-  {
-   "id": "5ca5335e9a4f",
-   "date": "2027-01-02",
-   "pubDate": "2027-01-02",
-   "title": "Uttarakhand launches Drug-Free campaign in five districts",
-   "summary": "Uttarakhand launched the Drug-Free Uttarakhand campaign at the Chief Minister&rsquo;s official residence in Dehradun on 30 December 2026.",
-   "facts": [
-    {
-     "angle": "Scheme / launch",
-     "text": "Uttarakhand launched the Drug-Free Uttarakhand campaign at the Chief Minister&rsquo;s official residence in Dehradun on 30 December 2026."
-    }
-   ],
-   "source": "GKToday",
-   "sourceId": "gktoday",
-   "official": false,
-   "ministry": "",
-   "alsoIn": [],
-   "url": "https://www.gktoday.in/uttarakhand-launches-drug-free-campaign-in-five-districts/",
-   "bucket": "national",
-   "scope": "national",
-   "ap": false,
-   "exams": [
-    "G1",
-    "G2"
-   ],
-   "subject": "Current Affairs",
-   "subjects": [
-    "Current Affairs"
    ],
    "units": [],
    "topics": [],
